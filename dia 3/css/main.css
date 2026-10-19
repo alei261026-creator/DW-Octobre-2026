@@ -1,0 +1,30 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+
+div {
+    border: 1px solid rgb(92, 115, 230);
+}
+
+.padre {
+    width: 250px;
+    height: 250px;
+    background-color: rgb(205, 240, 252);
+    padding: 50px;
+    margin: 50px auto;
+    border: 3px solid;
+    border: dashed rgb(37, 67, 125);
+}
+
+.hijo {
+    width: 50%;
+    height: 50%;
+    background-color: rgb(149, 152, 231);
+    margin: 25% auto;
+    border: 3px dotted;
+    border: double rgb(37, 84, 170);
+}
