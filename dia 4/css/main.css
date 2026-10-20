@@ -5,3 +5,75 @@
     outline: 0;
     box-sizing: border-box;
 }
+
+
+.textejemplo {
+    padding: 30px;
+    margin: 30px auto;
+}
+
+.red {
+    color: red;
+    display: block;
+}
+
+.div01 {
+    width: 150px;
+    height: 150px;
+    background-color: rgb(205, 240, 252);
+    padding: 50px;
+    margin: 50px auto;
+    border: 3px solid rgb(41, 141, 190);
+    display: none;
+}
+
+.div02 {
+    width: 150px;
+    height: 150px;
+    background-color: rgb(193, 166, 245);
+    padding: 50px;
+    margin: 50px auto;
+    border: 3px solid rgb(118, 61, 210);
+
+}
+
+.div03 {
+    width: 150px;
+    height: 150px;
+    background-color: rgb(246, 147, 229);
+    padding: 50px;
+    margin: 50px auto;
+    border: 3px solid rgb(174, 74, 164);
+
+}
+
+
+.div04 {
+    width: 50px;
+    height: 50px;
+    background-color: rgb(179, 207, 254);
+    padding: 50px;
+    margin: 50px auto;
+    border: 3px solid rgb(85, 162, 207);
+    display: inline-block;
+}
+
+.div05 {
+    width: 50px;
+    height: 50px;
+    background-color: rgb(204, 202, 253);
+    padding: 50px;
+    margin: 50px auto;
+    border: 3px solid rgb(173, 133, 235);
+    display: inline-block;
+}
+
+.div06 {
+    width: 50px;
+    height: 50px;
+    background-color: rgb(245, 178, 234);
+    padding: 50px;
+    margin: 50px auto;
+    border: 3px solid rgb(217, 111, 206);
+    display: inline-block;
+}
