@@ -1,0 +1,327 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #411901;
+    background-color: rgb(255, 246, 243);
+    height: 100vh;
+
+}
+
+/*PÁGINA INICIO*/
+/*cabecera*/
+header {
+    height: 80px;
+    background-color: #926a49;
+    color: rgb(255, 243, 241);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+
+
+}
+
+header h1 {
+    font-size: 2.1em;
+}
+
+ul li a {
+    color: rgb(255, 250, 249);
+    text-decoration: none;
+    font-size: 1.2em;
+
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    transition: color 0.2s ease;
+
+}
+
+ul a:hover {
+    text-decoration: underline;
+    color: #ffcaab;
+}
+
+ul a:active {
+    color: #ffc09c;
+    text-decoration: underline;
+}
+
+nav .cabecera-activa {
+    color: #f0cdb7;
+    text-decoration: underline;
+
+}
+
+/*Datos generales*/
+
+main {
+    padding: 30px 45px 50px;
+    flex: auto;
+}
+
+section {
+    padding: 30px 15px 30px;
+
+}
+
+h2 {
+    padding: 10px 0px 23px;
+    color: #7a3a17;
+    font-size: 2.2em;
+}
+
+p {
+    margin: 10px 0px 16px;
+    line-height: 1.5;
+    font-size: 15px;
+}
+
+img {
+    width: 40%;
+    max-width: 90%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+
+}
+
+/*Pagina Inicio*/
+
+.titulo_galeria {
+    text-align: center;
+
+}
+
+.ImgGrupo {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+}
+
+.GrupoImg {
+    padding: 19px 0px 38px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.GrupoImg img {
+    width: 33%;
+}
+
+
+/*Footer o pie de página*/
+footer {
+    background-color: #7b583a;
+    color: #fee1ba;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 15px;
+
+}
+
+.enlaces-footer a {
+    display: block;
+    color: #ffd8a6;
+    padding: 10px 10px;
+    border-radius: 5px;
+    transition: color 0.3s ease;
+}
+
+.enlaces-footer a:hover {
+    text-decoration: underline;
+}
+
+.enlaces-footer a:active {
+    color: #fce7d6;
+}
+
+
+/*PAGINA MENÚ*/
+/*introduccion*/
+
+.presentacion_menu {
+    display: flex;
+    justify-content: space-between;
+    display: inline;
+    text-align: center;
+}
+
+.texto_bold_menu {
+    font-weight: bolder;
+    font-size: 20px;
+    margin: 5px auto;
+    color: #814917;
+}
+
+
+
+/*sección menú, recomendados*/
+
+.seccion_recomendados {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+
+}
+
+.productos_recomendados {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+
+
+}
+
+.producto_recomendado {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    gap: 25px;
+
+
+}
+
+.info_recomendados {
+    margin-bottom: 20px;
+    text-transform: uppercase;
+
+}
+
+.productos_recomendados img {
+    width: 35%;
+}
+
+/*seccion especialidad*/
+
+.seccion_especialidades {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    gap: 66px;
+
+}
+
+.especialidad_menu {
+    width: 70%;
+    display: flex;
+
+    flex-direction: row;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    gap: 45px;
+}
+
+.info_especialidad {
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    margin-inline: 20px;
+
+}
+
+/* Datos generales Menú*/
+
+span {
+    display: flex;
+    justify-content: center;
+    color: #17932e;
+    font-size: 22px;
+    margin: 10px 10px;
+}
+
+.titulo_seccion_menu {
+    color: #a0593a;
+    font-size: 1.7em;
+    margin: 10px 0px 10px;
+}
+
+.titulos_productos {
+    color: #893c20;
+    font-size: 19px;
+    padding: 14px;
+    line-height: 1.4;
+}
+
+
+/*PÁGINA NOSOTROS*/
+/*introduccion*/
+
+.presentacion_nosotros {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+}
+
+.textos_nosotros {
+    padding: 30px;
+    align-items: center;
+    text-align: left;
+
+}
+
+.presentacion_nosotros img {
+    width: 30%;
+}
+
+/*seccion filosofia*/
+
+.filosofía_nosotros {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+
+}
+
+.filosofía_nosotros img {
+    width: 30%;
+
+}
+
+/* Seccion Un lugar paratodos*/
+
+.unlugar_nosotros {
+    padding: 20px;
+    text-align: center;
+    align-items: center;
+}
+
+.texto_despedida_nosotros {
+    font-size: 18px;
+
+}
+
+/*datos generales nosotros*/
+
+.texto_bold_nosotros {
+    font-weight: bolder;
+    font-size: 18px;
+    color: #7b4719;
+
+}
