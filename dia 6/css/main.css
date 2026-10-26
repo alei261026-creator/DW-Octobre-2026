@@ -190,28 +190,30 @@ footer {
 .productos_recomendados {
     display: flex;
     justify-content: center;
-    gap: 60px;
-
-
+    gap: 50px;
 }
 
 .producto_recomendado {
     display: flex;
     align-items: center;
     text-align: center;
-    gap: 25px;
-
+    gap: 30px;
 
 }
 
 .info_recomendados {
-    margin-bottom: 20px;
+    margin-bottom: 20px 20px;
     text-transform: uppercase;
 
 }
 
-.productos_recomendados img {
-    width: 35%;
+.producto_recomendado img {
+    width: 40%;
+}
+
+.productos_recomendados p {
+    line-height: 1.6;
+
 }
 
 /*seccion especialidad*/
