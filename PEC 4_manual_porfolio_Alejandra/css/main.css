@@ -1,0 +1,1214 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+
+/*-----Estilos reutilizables----*/
+:root {
+    /* Colores genrales */
+    --color-claro-fondo: #F5FBFF;
+    /* azul clro del fondo, texto de la anvegación */
+
+    /* --- Azules --- */
+    --color-celeste-titulares: #85ABD7;
+    /* Figma: celeste-pastel osc. titulares */
+
+    --color-azul-titulo-seccion-principal: #1A7693;
+    /* Figma: celeste verdoso oscuro (botones, enlaces) */
+    --color-azul-titulo-seccion-secundario: #3b79af;
+    /* Figma: azul oscuro titulares */
+
+
+    --color-azul-grisaceo: #87B1BF;
+    /* Figma: azul girsaceo - para texto de enumeracion de proyectos detalles  */
+    --color-cabecera: #27394A;
+    /*  cabecera y footer  */
+
+
+    /* -----Rosas---- */
+    --color-rosa-titular: #ECA9C1;
+    /* rosa principal para titulares y para las lineas */
+    --color-rosa-texto: #F58CB2;
+    /* color rosa para texto o para titular secundario con fondo de color */
+    --color-rosa-pastel-fondo-seccion: #f9ebee;
+
+    --color-rosa-fondo-icono: #ffe0e799;
+    --sombra-icono-cards: 0.1rem 0.1rem 0.6rem 0.01rem var(--sombra-color-tarjeta);
+
+    /* --- TIPOGRAFÍAS --- */
+    /* titulares grades y logo uso Elsie Swash Caps */
+    --fuente-decorativa: "Elsie Swash Caps", serif;
+    /* titulos uso Playfair Display. */
+    --fuente-titulos: "Playfair", serif;
+    /* textos Poppins. */
+    --fuente-texto: "Poppins", sans-serif;
+
+
+    /* ------ Tamaños---> de TITULO y TEXTO ------ */
+    /* --titulaes--GRANDES-- */
+    --tamaño-titular-muy-grande: clamp(3.1rem, 8vw, 9rem);
+    --tamaño-titular-footer: clamp(3rem, 5.8vw, 6.3rem);
+
+    --tamaño-titular-numero-grande: clamp(3.1rem, 16vw, 23rem);
+
+    --color-verde-numero: #D7FAE8;
+    --color-rosado-numero: #FCDCDF;
+    --color-morado-numero: #E4D9FB;
+    /*--- titulos--MEDIOS --- */
+
+    --tamaño-titulo-seccion: clamp(2.4rem, 4.12vw, 4.24rem);
+    /* 70px 47px */
+
+    --tamaño-titulo-seccion-cursiva: clamp(2.4rem, 3.70vw, 4.25rem);
+    /*68px 40px: cursivas rosas , son titulos de seccion o internos */
+    --tamaño-titulo-seccion-medio-cursiva: clamp(1.85rem, 2.8vw, 3rem);
+    /* 47px -> 28px · cursivas rosas */
+
+    /* ----titulos--> cards----- */
+    --tamaño-titulo-card-grande: clamp(1.24rem, 1.35rem + 1.06vw, 2.16rem);
+    /* 34px 21.6px 19.84px titulos de card mas grande o secciones informacion*/
+    --tamaño-titulo-card-medio: clamp(1.17rem, 1.28rem + 0.75vw, 1.6rem);
+    /* 25.6px 20.48px 18.72px titulo normal de crads  */
+
+    /*--- texto--> tamaños --- */
+    --tamaño-texto-grande: clamp(1rem, 1.02rem + 0.30vw, 1.11rem);
+    /* 22px, 18px texto estanndar  para seccion entre otros //clamp(1.12rem, 1.03rem + 0.38vw, 1.370rem) */
+    --tamaño-texto-medio: 1.109rem;
+    /* 17px 18 para card*/
+    --tamaño-texto-normal: 1.01rem;
+    /* 16x  para cards*/
+
+
+    --tamaño-texto-card-pequeño: clamp(0.65rem, 0.89vw, 0.99rem);
+    /* 15.8 10.4 px */
+    --tamaño-texto-card-normal: clamp(0.73rem, 0.93vw, 1.19rem);
+    /* 18 11 px*/
+
+    /*-- GROSOR---> textos--- */
+    --grosor-fuente-decorativa: 490;
+    --grosor-fuente-titulos: 200;
+    --grosor-textos-enlaces: 400;
+
+
+    /* TEXTO--> boton */
+    --tamaño-texto-boton-enlaces: clamp(1rem, 0.82rem + 0.25vw, 1.10rem);
+    /* 19px, 16px */
+    --tamaño-texto-boton: clamp(1.10rem, 0.85rem + 0.40vw, 1.2rem);
+    /* 24px ,18px*/
+
+
+    /* ----COLOR --- TEXTO--- */
+    --color-texto-principal: #013B5E;
+    --color-texto-secundario: #64748B;
+    --color-titulo-card: #053858;
+
+    /*------SOMRAS-------- */
+    /* Sombra navegador */
+    --sombra-color-navegador: #04133335;
+    --sombra-cabecera: 0 0.50rem 0.93rem 0.70rem var(--sombra-color-navegador);
+
+    /* ---sombra --> tarjetas-- */
+    --sombra-color-tarjeta: #010f2140;
+    --sombra-tarjeta: 0 0.15rem 1.30rem 0.2rem var(--sombra-color-tarjeta);
+    --color-fondo-tarjeta: #ebf5f990;
+    /* fondo de las tarjetas de proyecto */
+
+    --radio-tarjeta: 1.5rem;
+
+    --color-gris-fondo-imagen: #dbdee699;
+
+    --sombra-fondo-imagen-tarjetas: 0.1rem 0.1rem 0.6rem 0.01rem var(--sombra-color-tarjeta);
+    /* fondo gris detrás de las capturas */
+
+    /* MARCOS --> de fotos */
+    --borde-marco: 0.80rem;
+    /* grosor del borde blanco -- DE LA FOTO(el padding) */
+    --radio-marco: 2.5rem;
+    /* Borde o redondeo-->marco foto */
+
+    --sombra-marco-foto: 0 0.1rem 1.90rem 0.49rem var(--sombra-color-tarjeta);
+
+    /* BORDE Y COLOR ETIQUETA TARJETA PROYECTO */
+    --radio-etiqueta: 2.9rem 1.3rem clamp(2.5rem, 3vw, 5rem);
+    --color-etiqueta-fondo: #ebf4ff95;
+    --sombra-etiqueta-tarjeta: 0.04rem 0.07rem 0.5rem 0.01rem var(--sombra-color-tarjeta);
+
+
+    /* ---ESPACIADOS DE para margin, padding y gap--- */
+
+    --espacio-xs: 0.5rem;
+    /*  8px */
+    --espacio-s: 1rem;
+    /* 16px */
+    --espacio-m: 1.5rem;
+    /* 24px */
+    --espacio-l: 3rem;
+    /* 48px */
+    --espacio-xl: 5rem;
+    /* 80px */
+    --espacio-xxl: 8rem;
+    /* 128px */
+
+    /* --- INTERNILEADOSS --- */
+    --interlineado-boton: 1.37;
+    /* 26/19 */
+    --interlineado-boton-enlace: 1.08;
+    /* 26/24 */
+}
+
+
+
+
+/*-- general de la pagina--*/
+body {
+
+    background-color: var(--color-fondo);
+    color: var(--color-texto-principal);
+    font-family: var(--fuente-texto);
+    font-size: var(--tamaño-texto-normal);
+    line-height: 1.3;
+    display: flex;
+
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+
+img {
+    max-width: 100%;
+    min-width: 35%;
+}
+
+p {
+    line-height: 1.74rem;
+    inline-size: auto;
+    margin-bottom: 0.6rem;
+    font-weight: 400;
+}
+
+section {
+    margin: 6rem 3.5rem 6rem;
+    display: flex;
+    gap: var(--espacio-xxl);
+}
+
+
+
+/* ---CLASES REUTILIZABLES */
+
+
+.contenedor {
+    width: min(100% - 3rem, 82.5rem);
+    margin-inline: auto;
+}
+
+.titulo__seccion {
+    font-family: var(--fuente-titulos);
+    font-size: var(--tamaño-titulo-seccion);
+}
+
+.intro__texto__seccion {
+    font-family: var(--fuente-texto);
+    font-size: var(--tamaño-texto-grande);
+}
+
+
+/* -----Cabecera----*/
+.cabecera {
+    background-color: var(--color-cabecera);
+    box-shadow: var(--sombra-cabecera);
+}
+
+.cabecera__contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    /* flex-wrap: wrap -> si no caben, el menú baja a otra línea */
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 1.8rem;
+    margin: 0 1.3rem auto;
+}
+
+.cabecera__logo {
+    display: block;
+}
+
+.cabecera__logo-imagen {
+    width: clamp(11rem, 22vw, 20rem);
+    height: auto;
+}
+
+.cabecera__lista {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 1.2rem;
+}
+
+.cabecera__enlace {
+    font-family: var(--fuente-texto);
+    font-size: var(--tamaño-texto-normal);
+    font-weight: var(--grosor-textos-enlaces);
+    color: var(--color-claro-fondo);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+/*----- Footer ------*/
+.footer {
+    background-color: var(--color-cabecera);
+    color: var(--color-fondo);
+    box-shadow: 0 -0.5rem 0.9rem 0.30rem var(--sombra-color-navegador);
+    padding: 3.2rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.footer__contenedor {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    align-content: center;
+    gap: 5rem;
+}
+
+.footer__titular {
+
+    font-family: var(--fuente-decorativa);
+    font-size: var(--tamaño-titular-footer);
+    color: var(--color-claro-fondo);
+    width: 50%;
+    line-height: 4rem;
+    padding: 0 1rem 5rem 4rem;
+}
+
+.footer__titular--rosa {
+    color: var(--color-rosa-titular);
+
+
+}
+
+.footer__navegacion {
+    display: flex;
+    justify-content: space-evenly;
+
+    gap: 2rem;
+    width: 50%;
+}
+
+.footer__menu__titulo {
+    font-family: var(--fuente-texto);
+    font-size: var(--tamaño-texto-grande);
+    color: var(--color-claro-fondo);
+    margin: 0 0 .5rem;
+}
+
+.footer__lista {
+    list-style: none;
+    font-family: var(--fuente-texto);
+    font-size: var(--tamaño-texto-medio);
+}
+
+.footer__enlace {
+    text-decoration: none;
+    color: var(--color-claro-fondo);
+}
+
+.footer__copy {
+    text-align: center;
+    font-family: var(--fuente-texto);
+    font-size: var(--tamaño-texto-normal);
+    color: var(--color-claro-fondo);
+    margin: 10rem 0 0 0;
+}
+
+.footer__last {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+/* --PAGINA INICIO--*/
+/* ----CONTENIDO PRINCIPAL-->INICIO-- */
+
+
+/*--- PRESENTACION O SALUDO---> inicio --- */
+
+.presentacion {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 6rem 3.3rem 5rem;
+}
+
+.presentacion__contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6.5rem;
+}
+
+.presentacion__textos {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    width: 52%;
+}
+
+.presentacion__saludo {
+    font-family: var(--fuente-titulos);
+    font-size: var(--tamaño-titulo-card-medio);
+    color: var(--color-azul-titulo-seccion-secundario);
+    font-weight: 600;
+}
+
+.presentacion__titulo {
+    font-family: var(--fuente-decorativa);
+    font-size: var(--tamaño-titular-muy-grande);
+    font-weight: var(--grosor-fuente-decorativa);
+    line-height: 0.8;
+    width: auto;
+    color: var(--color-celeste-titulares);
+}
+
+.presentacion__titulo_rosa {
+    color: var(--color-rosa-titular);
+    display: inline-block;
+    width: auto;
+
+}
+
+.presentacion__marco {
+    /* justify-self: end;
+    width: min(50%, 26rem);
+    height: auto;
+    padding: 0.75rem;
+    border-radius: 3rem;
+    object-fit: cover; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-self: end;
+    object-fit: cover;
+    width: min(65%, 25rem);
+    height: auto;
+    padding: var(--borde-marco);
+    border-radius: var(--radio-marco);
+    background-color: var(--color-fondo-tarjeta);
+    box-shadow: var(--sombra-marco-foto);
+}
+
+.presentacion__foto {
+    /* width: 100%;
+    justify-self: end;
+    object-fit: cover; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3/ 4.6;
+    object-fit: cover;
+    border-radius: calc(var(--radio-marco) - var(--borde-marco));
+}
+
+
+/* -- PROYECTOS O TRABAJOS - introduccion--> inicio --- */
+
+
+.proyectos__inicio {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.proyectos__inicio-titulo {
+    margin: 0 0 2.5rem;
+}
+
+.titulo-seccion--subrayado {
+    font-family: var(--fuente-titulos);
+    font-size: var(--tamaño-titulo-seccion);
+    color: var(--color-azul-titulo-seccion-principal);
+}
+
+.line {
+    width: clamp(18rem, 29vw, 32rem);
+    height: 9px;
+    background-color: var(--color-rosa-titular);
+    border-radius: 12px;
+
+}
+
+.proyectos__intro {
+    width: clamp(20rem, 70vw, 55rem);
+    font-size: var(--tamaño-texto-grande);
+    line-height: 1rem;
+    align-items: center;
+
+}
+
+/*--- Proyectos - TARJETAS PROYECTOS -->inicio */
+
+.proyectos__seleccion-trabajos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 3.4rem;
+    margin: 0rem;
+    padding: 1rem 3rem 1rem;
+
+}
+
+.tarjeta-proyecto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: var(--color-fondo-tarjeta);
+    box-shadow: var(--sombra-tarjeta);
+
+    padding: var(--espacio-m);
+    border-radius: var(--radio-tarjeta);
+    margin: 0;
+}
+
+.proyectos__item {
+    width: 70%;
+    height: 75%;
+
+    justify-content: center;
+    align-items: center;
+}
+
+.proyectos__item--desplazado {
+    align-items: center;
+    justify-content: center;
+
+    padding-top: 10rem;
+}
+
+
+.tarjeta-proyecto__marco-imagen {
+    position: relative;
+    aspect-ratio: 7 / 7.5;
+    overflow: hidden;
+    /* ajustar imagen */
+    border-radius: var(--espacio-s);
+    background-color: var(--color-gris-fondo-imagen);
+
+}
+
+/* .imagen-tarjeta {
+   /* box-shadow: lightslategray;
+    box-shadow: var(--sombra-fondo-imagen-tarjetas); */
+
+
+.tarjeta-proyecto__imagen {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+
+}
+
+
+.tarjeta-proyecto__cuerpo {
+    padding: 1.2rem 1rem 1rem;
+    font-family: var(--fuente-texto);
+    font-size: var(--tamaño-texto-normal);
+}
+
+
+.etiqueta {
+    display: inline-block;
+    object-fit: contain;
+    padding: 0.6rem 1.42rem;
+    border-radius: var(--radio-etiqueta);
+    background-color: var(--color-etiqueta-fondo);
+    color: var(--color-titulo-card);
+    font-size: var(--tamaño-texto-normal);
+    box-shadow: var(--sombra-etiqueta-tarjeta);
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.tarjeta-proyecto__etiqueta {
+    position: absolute;
+    top: var(--espacio-m);
+    left: var(--espacio-m);
+}
+
+.tarjeta-proyecto__cuerpo {
+    padding: 1.1rem 0.3rem 1.1rem;
+
+    justify-content: center;
+    align-items: center;
+
+}
+
+.tarjeta-proyecto__titulo {
+    font-family: var(--fuente-titulos);
+    font-size: var(--tamaño-titulo-card-medio);
+    color: var(--color-titulo-card);
+    padding: 0.2rem 0 0.7rem;
+}
+
+.tarjeta-proyecto__texto {
+    font-family: var(--fuente-texto);
+    font-size: var(--tamaño-texto-card);
+    color: var(--color-texto-secundario);
+    font-weight: 400;
+    line-height: 1.7rem;
+    display: -webkit-box;
+    -webkit-line-clamps: 3;
+    /* Número máximo de líneas visibles */
+    -webkit-box-orient: vertical;
+    text-overflow: ellipsis;
+
+
+}
+
+/* --- enlace y BOTÓN proyectos-->inicio */
+.enlace__card {
+    display: inline-flex;
+
+    border-bottom: 0.17rem solid var(--color-azul-titulo-seccion-principal);
+    /* la línea de abajo */
+    color: var(--color-azul-titulo-seccion-principal);
+    font-size: var(--tamaño-texto-boton-enlaces);
+    font-weight: 700;
+    text-decoration: none;
+    text-transform: uppercase;
+    margin: 1rem 0 0.5rem;
+}
+
+
+.proyectos__btn__accion {
+    display: flex;
+    justify-content: center;
+    padding: var(--espacio-xl);
+    color: var(--color-azul-titulo-seccion-principal);
+    text-decoration: none;
+}
+
+.boton {
+    display: inline-block;
+    text-align: center;
+    padding: var(--espacio-s) 2.4rem;
+    /* arriba-abajo | izquierda-derecha */
+    border: 0.19rem solid var(--color-azul-titulo-seccion-principal);
+    border-radius: solid var(--radio-pildora);
+    font-size: var(--tamaño-texto-boton);
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    box-shadow: var(--sombra-icono-cards);
+}
+
+.boton--relleno {
+    background-color: var(--color-azul-titulo-seccion-principal);
+    color: var(--color-fondo-tarjeta);
+}
+
+.boton--contorno {
+    background-color: transparent var(--color-fondo-tarjeta);
+    color: var(--color-azul-titulo-seccion-principal);
+    border-radius: 2rem;
+}
+
+
+
+
+/* SECCION SERVICIOS --> inicio */
+
+.servicios {
+    display: flex;
+    margin: 0;
+    padding: 4rem 3rem 4rem;
+    background-color: var(--color-rosa-pastel-fondo-seccion);
+    /* franja lila de fondo */
+    box-shadow: var(--sombra-tarjeta);
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+.contenedor__servicios {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3.8rem;
+}
+
+.servicio {
+    width: 31%;
+    gap: 1.3rem;
+    padding: 1rem 0.3rem 1rem;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.servicios__lista {
+    display: inline-flex;
+    padding: 0 2.3rem 0;
+    gap: 2.7rem;
+
+    justify-content: center;
+    align-items: center;
+
+}
+
+.sevicios__titulos {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+
+}
+
+.titulo__seccion--servicios {
+    color: var(--color-azul-titulo-seccion-secundario);
+}
+
+.servicios__subtitulo {
+    font-family: var(--fuente-titulos);
+    font-size: var(--tamaño-titulo-seccion-medio-cursiva);
+    font-style: italic;
+    font-weight: 540;
+    color: var(--color-rosa-texto);
+}
+
+
+
+.servicio__icono {
+    width: 37%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.servicio__icono-marco {
+    border-radius: 80px;
+    border: 2.9px solid var(--color-rosa-fondo-icono);
+    background-color: var(--color-rosa-fondo-icono);
+    box-shadow: var(--sombra-icono-cards);
+    height: 3.4rem;
+    width: 3.4rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.servicio__cards__titulo {
+    font-family: var(--fuente-titulos);
+    font-size: var(--tamaño-titulo-card-medio);
+    color: var(--color-titulo-card);
+}
+
+.servicios__contenido_textos {
+    font-family: var(--fuente-texto);
+    font-size: var(--tamaño-texto-card-normal);
+    display: inline-flex;
+    flex-direction: column;
+    gap: 1.1rem;
+    text-wrap: inherit;
+    text-overflow: inherit;
+}
+
+.servicio__cards__texto {
+
+    line-height: 1.63rem;
+    text-align-last: center;
+}
+
+
+
+/* ---- METODOLOGIA--> INICIO ----*/
+.metodologia {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor__metodologia {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 1rem 3.5rem;
+    gap: 3.2rem;
+}
+
+.metodologia__linea {
+    margin: 0;
+
+    width: 10px;
+    height: 180px;
+    border-radius: 3rem;
+    background-color: var(--color-rosa-titular);
+
+}
+
+.metodologia__intro {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 2.1rem;
+    margin: 1.1rem 0 1.9rem;
+}
+
+.titulo__intro__metodologia {
+    color: var(--color-azul-titulo-seccion-principal);
+}
+
+.metodologia__intro__texto {
+    font-family: var(--fuente-texto);
+    padding: 0.5rem 4.2rem 0.5rem;
+
+}
+
+/* SECCIONES O PASOS DE LA METODOLOGIA-->INICIO */
+
+.metodologia__pasos {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5rem;
+    max-width: 95%;
+
+}
+
+.paso {
+    display: flex;
+
+    gap: 2.1rem;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+}
+
+.paso__titulo {
+    font-family: var(--fuente-titulos);
+    font-size: var(--tamaño-titulo-seccion-cursiva);
+    font-style: italic;
+    font-weight: 400;
+    color: var(--color-rosa-titular);
+
+}
+
+.paso__texto {
+
+    font-size: var(--tamaño-texto-card);
+    color: var(--color-texto-secundario);
+}
+
+.paso__contenido {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+}
+
+.paso--izquierda {
+    text-align: right;
+    justify-self: start;
+    padding: 0.5rem 18rem 0 0;
+    margin: 0rem;
+    width: 100%;
+    /* justify-content: center;
+
+    justify-self: center;
+    width: 99%;
+    padding: 0 23rem 0 0;
+    margin: 0; */
+}
+
+.paso--derecha {
+    text-align: left;
+    justify-self: end;
+    width: 100%;
+    padding: 0 0.5rem 0 18rem;
+    /* justify-content: center;
+
+    justify-self: center;
+    width: 99%;
+    padding: 0 23rem 0 0;
+    margin: 0; */
+}
+
+.paso__numero {
+    font-family: var(--fuente-decorativa);
+    font-size: var(--tamaño-titular-numero-grande);
+    font-weight: 720;
+}
+
+.paso__numero--verde {
+    color: var(--color-verde-numero);
+}
+
+.paso__numero--rosa {
+    color: var(--color-rosado-numero);
+}
+
+.paso__numero--lila {
+    color: var(--color-morado-numero);
+}
+
+
+
+
+/* == --- PAGINA PROYECTOS GENERALES--- == */
+
+.proyectos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 6rem 3.3rem 5rem;
+}
+
+.presentacion__contenedor__proyectos {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 2rem;
+}
+
+.titulo__seccion--proyectos {
+    color: var(--color-azul-titulo-seccion-secundario);
+
+}
+
+.titulo__proyectos__tarjetas {
+    color: var(--color-azul-titulo-seccion-principal);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.proyectos__seleccion-trabajos--fila2 {
+    color: var(--color-azul-titulo-seccion-principal);
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
+
+/* ===============RESPONSIVE GENERAL=============== */
+
+
+/* ==========================================================================
+   ≤ 1100px · PORTÁTIL PEQUEÑO / TABLET HORIZONTAL
+   ========================================================================== */
+@media (max-width: 1100px) {
+
+    /* VARIABLES: cambio el valor de dos variables solo dentro de este @media.
+       Como están en :root, cambian en TODOS los sitios donde se usan.
+       Así los textos de las cards y de los servicios no bajan de 15-16px. */
+    :root {
+        --tamaño-texto-card-pequeño: 0.9375rem;
+        /* 15px */
+        --tamaño-texto-card-normal: 1rem;
+        /* 16px */
+    }
+
+    .contenedor {
+        padding: 2rem 2rem;
+    }
+
+    /* PRESENTACIÓN: menos margen y menos hueco entre texto y foto */
+    .presentacion {
+        margin: 2rem 2rem;
+    }
+
+    .presentacion__contenedor {
+        gap: 3rem;
+    }
+
+    /* METODOLOGÍA: bajo el padding de 18rem a 8rem para que el texto tenga sitio
+       (solo cambio el lado que importa: padding-right / padding-left) */
+    .paso--izquierda {
+        padding-right: 8rem;
+    }
+
+    .paso--derecha {
+        padding-left: 8rem;
+    }
+
+    /* FOOTER: menos sangría a la izquierda del titular */
+    .footer__titular {
+        padding-left: 1rem;
+    }
+}
+
+
+/* ==========================================================================
+   ≤ 900px · TABLET VERTICAL Y MÓVIL (todo se apila en una columna)
+   ========================================================================== */
+@media (max-width: 900px) {
+
+    /* VARIABLE: los números 01 / 02 / 03 son enormes (hasta 23rem).
+       Aquí los limito a un tamaño razonable. */
+    :root {
+        --tamaño-titular-numero-grande: clamp(4.5rem, 20vw, 8rem);
+    }
+
+    .contenedor {
+        padding: 1rem 1rem;
+
+    }
+
+    /* ---- PRESENTACIÓN ---- */
+    /* El <section> tenía 3.3rem de margen a los lados; el .contenedor ya
+       deja su propio margen, así que lo quito (margin-inline = izquierda y derecha) */
+    .presentacion {
+        margin: 3rem 0 3.5rem;
+    }
+
+    /* flex-direction: column → texto arriba y foto debajo (antes iban en fila) */
+    .presentacion__contenedor {
+        flex-direction: column;
+        gap: 3rem;
+    }
+
+    /* Textos centrados; width 100% porque antes ocupaban el 52% */
+    .presentacion__textos {
+        width: 100%;
+        align-items: center;
+        text-align: center;
+        gap: 1.5rem;
+    }
+
+    .presentacion__marco {
+        width: min(80%, 22rem);
+    }
+
+    /* ---- PROYECTOS (vista previa) ---- */
+    .proyectos__inicio {
+        margin: 3rem 0;
+
+    }
+
+    /* Antes: ancho mínimo de 20rem. Ahora ocupa todo el ancho disponible */
+    .proyectos__intro {
+        width: 100%;
+    }
+
+    /* Las 2 tarjetas pasan de estar en fila a estar una debajo de otra */
+    .proyectos__seleccion-trabajos {
+        flex-direction: column;
+        gap: 2.8rem;
+        padding: 1.8rem 0 1.6rem;
+    }
+
+    /* Cada tarjeta ocupa todo el ancho pero nunca más de 32rem (para que no
+       se vea gigante en una tablet) */
+    .proyectos__item {
+        width: 100%;
+        max-width: 32rem;
+        height: auto;
+    }
+
+    /* El efecto escalonado (padding-top de 10rem) solo tiene sentido en 2 columnas */
+    .proyectos__item--desplazado {
+        padding-top: 0;
+    }
+
+    .proyectos__btn__accion {
+        padding: 3rem 0 1rem;
+    }
+
+    .boton {
+        width: 40%;
+        height: 30%;
+        font-size: 0.8rem;
+    }
+
+    /* ---- SERVICIOS ---- */
+    .servicios {
+        padding: 3rem 1rem;
+    }
+
+    .contenedor__servicios {
+        gap: 2.5rem;
+    }
+
+    /* Los 3 servicios pasan de fila a columna.
+       display: flex (en vez de inline-flex) para que ocupe todo el ancho */
+    .servicios__lista {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        padding: 0;
+        gap: 1.5rem;
+    }
+
+    .servicio {
+        width: 100%;
+        max-width: 30rem;
+    }
+
+    /* ---- METODOLOGÍA ---- */
+    .metodologia {
+        margin: 3rem 0;
+    }
+
+    .contenedor__metodologia {
+        padding: 1rem 0 2rem;
+        gap: 2.5rem;
+    }
+
+    .metodologia__linea {
+        height: 7rem;
+    }
+
+    /* Antes: 4.2rem a cada lado (casi la mitad de un móvil) */
+    .metodologia__intro__texto {
+        padding: 0.5rem 0;
+    }
+
+    .metodologia__pasos {
+        max-width: 100%;
+        gap: 3.5rem;
+    }
+
+    /* Cada paso: número arriba y texto debajo, todo centrado.
+       - paso--derecha tiene el número PRIMERO en el HTML → column lo deja arriba.
+       - paso--izquierda tiene el número ÚLTIMO → column-reverse lo sube arriba.
+       padding: 0 quita los 18rem / 8rem de las reglas anteriores. */
+    .paso--izquierda,
+    .paso--derecha {
+        flex-direction: column;
+        text-align: center;
+        padding: 0;
+        gap: 0.5rem;
+    }
+
+    .paso--izquierda {
+        flex-direction: column-reverse;
+    }
+
+    /* ---- FOOTER ---- */
+    .footer {
+        padding: 2.5rem 1.5rem;
+    }
+
+    /* Titular arriba y menús debajo (antes en fila). align-items: stretch
+       hace que los hijos ocupen todo el ancho */
+    .footer__contenedor {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        gap: 2.5rem;
+    }
+
+    /* line-height sin unidad (1.15) → se adapta al tamaño de letra.
+       Antes era 4rem fijo. */
+    .footer__titular {
+        width: 100%;
+        padding: 0;
+        line-height: 1.15;
+    }
+
+    .footer__navegacion {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .footer__copy {
+        margin: 2rem 0 0;
+        text-align: left;
+    }
+}
+
+
+/* ==========================================================================
+   ≤ 600px · MÓVIL
+   ========================================================================== */
+@media (max-width: 600px) {
+
+    /* VARIABLES: titulares un poco más pequeños para que no se corten palabras */
+    :root {
+        --tamaño-titular-muy-grande: 2.9rem;
+        --tamaño-titular-footer: 2.6rem;
+    }
+
+    .contenedor {
+        padding: 1rem 1.3rem 1rem;
+    }
+
+    /* CABECERA: logo y menú centrados, uno debajo del otro */
+    .cabecera__contenedor {
+        justify-content: center;
+        margin: 0;
+        padding: 1.2rem 1rem;
+        gap: 1rem;
+    }
+
+    .cabecera__lista {
+        justify-content: center;
+        gap: 0.4rem 1.3rem;
+        /* 0.4rem entre filas, 1.3rem entre columnas */
+    }
+
+    /* Padding vertical = zona de toque más grande para el dedo (accesibilidad) */
+    .cabecera__enlace {
+        display: inline-block;
+        padding: 0.4rem 0;
+    }
+
+    /* PRESENTACIÓN */
+    .presentacion__marco {
+        width: min(85%, 20rem);
+    }
+
+    /* PROYECTOS: la línea rosa no puede medir más que la pantalla */
+    .line {
+        width: min(70%, 18rem);
+    }
+
+    .tarjeta-proyecto {
+        padding: 1rem;
+    }
+
+    .etiqueta {
+        padding: 0.4rem 1rem;
+    }
+
+    .boton {
+        padding: 0.9rem 1.8rem;
+    }
+}
