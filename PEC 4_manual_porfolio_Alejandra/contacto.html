@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto | Alejandra Design</title>
+
+    <!-- Tipografías del portfolio -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Elsie+Swash+Caps&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS compartido -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <!-- cabecera -->
+
+    <header class="cabecera">
+        <div class="cabecera__contenedor">
+            <a class="cabecera__logo" href="index.html">
+                <img class="cabecera__logo-imagen" src="imagenes/logo_porfolio.png"
+                    aria-label="Logo de la navegacion y enlace para volver a inico">
+            </a>
+
+            <!-- boton amburgesa formato movil -->
+            <!-- ICONO HAMBURGUESA -->
+
+            <input type="checkbox" id="menu-toggle" class="cabecera__menu-checkbox" aria-label="Abrir o cerrar menú">
+
+            <label for="menu-toggle" class="cabecera__menu-boton" aria-label="Abrir o cerrar menú">
+                <span class="cabecera__menu-linea"></span>
+
+                <span class="cabecera__menu-linea"></span>
+                <span class="cabecera__menu-linea"></span>
+            </label>
+
+
+            <nav class="cabecera__nav" aria-label="Navegación principal">
+                <ul class="cabecera__lista">
+                    <li><a class="cabecera__enlace cabecera__enlace " href="index.html" aria-current="page">Inicio</a>
+                    </li>
+                    <li><a class="cabecera__enlace " href="proyectos.html">Proyectos</a></li>
+                    <li><a class="cabecera__enlace" href="sobremi.html">Sobre mi</a></li>
+                    <li><a class="cabecera__enlace cabecera__enlace--activo" href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- contenido principal -->
+
+    <main class="contacto">
+
+        <section class="contenedor contacto__contenido ">
+
+            <div class="contacto__presentacion">
+                <h1 class="contacto__titulo">
+
+                    <span>¿Empezamos</span>
+
+                    <span class="contacto__titulo-rosa">
+                        algo nuevo?
+                    </span>
+
+                </h1>
+                <p class="contacto__intro intro__texto__seccion">
+                    ¿Tienes un proyecto en mente? Estoy disponible
+                    para conocer nuevas ideas, colaboraciones creativas
+                    y desafíos de diseño.
+                </p>
+
+
+                <!-- Datos de contacto -->
+                <div class="contacto__datos">
+
+
+                    <div class="contacto__dato">
+
+                        <h2>Email</h2>
+
+                        <a href="mailto:alei261026@gmail.com">
+                            alei261026@gmail.com
+                        </a>
+
+                    </div>
+
+
+                    <div class="contacto__dato">
+
+                        <h2>LinkedIn</h2>
+
+                        <!-- Sustituye # por la dirección de tu perfil -->
+                        <a href="https://www.linkedin.com/in/alejandra-hern%C3%A1ndez-garc%C3%ADa-41b541381/"
+                            target="_blank" rel="noopener noreferrer">
+                            Alejandra Hernández García
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- -------------------------------------------------- -->
+            <!-- COLUMNA DERECHA: FORMULARIO -->
+            <!-- NUEVA: formulario de contacto -->
+            <!-- -------------------------------------------------- -->
+
+            <div class="contacto__columna-formulario">
+
+                <form class="contacto__formulario" action="mailto:alei261026@gmail.com" method="post"
+                    enctype="text/plain">
+
+
+                    <!-- Nombre y correo en dos columnas -->
+                    <div class="contacto__campos-superiores">
+
+
+                        <div class="contacto__campo">
+
+                            <label for="nombre">
+                                Nombre
+                            </label>
+
+                            <input type="text" id="nombre" name="Nombre" placeholder="Ej. Juan Pérez" required>
+
+                        </div>
+
+
+                        <div class="contacto__campo">
+
+                            <label for="email">
+                                Email
+                            </label>
+
+                            <input type="email" id="email" name="Email" placeholder="hola@ejemplo.com" required>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- Selección del tipo de proyecto -->
+                    <fieldset class="contacto__seleccion">
+
+                        <legend>Asunto del proyecto</legend>
+
+
+                        <div class="contacto__opciones">
+
+                            <label class="contacto__opcion">
+
+                                <input type="radio" name="Asunto" value="Rediseño web">
+
+                                <span>Rediseño web</span>
+
+                            </label>
+
+
+                            <label class="contacto__opcion">
+
+                                <input type="radio" name="Asunto" value="Identidad visual">
+
+                                <span>Identidad visual</span>
+
+                            </label>
+
+
+                            <label class="contacto__opcion">
+
+                                <input type="radio" name="Asunto" value="Consultoría UX">
+
+                                <span>Consultoría UX</span>
+
+                            </label>
+
+
+                            <label class="contacto__opcion">
+
+                                <input type="radio" name="Asunto" value="Otro">
+
+                                <span>Otro</span>
+
+                            </label>
+
+                        </div>
+                        <!-- Mensaje -->
+                        <div class="contacto__campo contacto__campo-mensaje">
+
+                            <label for="mensaje">
+                                Mensaje
+                            </label>
+
+                            <textarea id="mensaje" name="Mensaje" rows="5" placeholder="Cuéntame sobre tu visión..."
+                                required></textarea>
+
+                        </div>
+                        <!-- Botón de envío -->
+                        <button type="submit" class="contacto__boton boton-formualrio">
+
+                            Enviar mensaje
+
+                        </button>
+                    </fieldset>
+
+
+
+                </form>
+
+
+                <!-- Frase decorativa debajo del formulario -->
+                <p class="contacto__frase">
+
+                    "El diseño no es solo lo que se ve,
+                    es cómo funciona la conexión entre nosotros."
+
+                </p>
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+    <footer class="footer">
+        <div class=" footer__contenedor">
+            <p class="footer__titular">
+                Hablemos de tu
+                <span class="footer__titular--rosa">próximo </span> proyecto
+            </p>
+            <div class="footer__navegacion">
+                <nav aria-label="enlaces de la cabecra en el footer de página">
+                    <h2 class="footer__menu__titulo">Navegación</h2>
+                    <ul class="footer__lista">
+                        <li><a class="footer__enlace" href="index.html">Inicio</a></li>
+                        <li><a class="footer__enlace" href="proyectos.html">Proyectos</a></li>
+                        <li><a class="footer__enlace" href="sobre-mi.html">Sobre mi</a></li>
+                        <li><a class="footer__enlace" href="contacto.html">Contacto</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer__last">
+                    <nav aria-label="enlaces de contacto en el footer">
+                        <h2 class="footer__menu__titulo">Conctacto</h2>
+                        <ul class="footer__lista">
+                            <li><a class="footer__enlace" href="https://www.linkedin.com/" target="_blank"
+                                    rel="noopener">linkedin</a>
+                            </li>
+                            <li><a class="footer__enlace" href="mailto:alei261026@gmail.com">Correo</a></li>
+                        </ul>
+                    </nav>
+                    <p class="footer__copy">Alejandra ©2026</p>
+                </div>
+            </div>
+            <!-- Fila de abajo: frase muy tenue (como en Figma) y copyright -->
+        </div>
+    </footer>
+
+
+
+
+
+</body>
+
+</html>

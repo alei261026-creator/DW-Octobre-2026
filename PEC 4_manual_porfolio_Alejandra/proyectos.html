@@ -35,16 +35,30 @@
     <header class="cabecera">
         <div class="cabecera__contenedor">
             <a class="cabecera__logo" href="index.html">
-                <img class="cabecera__logo-imagen" src="/PEC 4_manual_porfolio_Alejandra/imagenes/logo_porfolio.png"
+                <img class="cabecera__logo-imagen" src="imagenes/logo_porfolio.png"
                     aria-label="Logo de la navegacion y enlace para volver a inico">
             </a>
+            <!-- boton amburgesa formato movil -->
+            <!-- ICONO HAMBURGUESA -->
+            <!-- Al pulsarlo, activamos o desactivamos el checkbox -->
+            <input type="checkbox" id="menu-toggle" class="cabecera__menu-checkbox" aria-label="Abrir o cerrar menú">
 
+            <label for="menu-toggle" class="cabecera__menu-boton" aria-label="Abrir o cerrar menú">
+                <span class="cabecera__menu-linea"></span>
+
+                <span class="cabecera__menu-linea"></span>
+                <span class="cabecera__menu-linea"></span>
+            </label>
+
+
+
+            <!--navegacion normal -->
             <nav class="cabecera__nav" aria-label="Navegación principal">
                 <ul class="cabecera__lista">
-                    <li><a class="cabecera__enlace cabecera__enlace--activo" href="index.html"
-                            aria-current="page">Inicio</a></li>
-                    <li><a class="cabecera__enlace" href="proyectos.html">Proyectos</a></li>
-                    <li><a class="cabecera__enlace" href="sobre-mi.html">Sobre mi</a></li>
+                    <li><a class="cabecera__enlace " href="index.html" aria-current="page">Inicio</a>
+                    </li>
+                    <li><a class="cabecera__enlace cabecera__enlace--activo" href="proyectos.html">Proyectos</a></li>
+                    <li><a class="cabecera__enlace" href="sobremi.html">Sobre mi</a></li>
                     <li><a class="cabecera__enlace" href="contacto.html">Contacto</a></li>
                 </ul>
             </nav>
@@ -52,149 +66,160 @@
     </header>
 
     <main>
-        <section class="proyectos">
-            <div class="contenedor presentacion__contenedor__proyectos">
-                <h1 class="titulo__seccion titulo__seccion--proyectos">Explorando <span
-                        class="presentacion__titulo_rosa">Soluciones</span></h1>
-                <p class="intro__texto__seccion">Una selección de proyectos en los que doy forma a ideas a través del
-                    diseño digital. Cada trabajo
-                    refleja mi interés por
-                    crear experiencias visuales cuidadas, funcionales y pensadas para las personas
-                </p>
+
+        <section class="proyectos poryectos__proyectos">
+            <div class="contenedor ">
+                <div class="proyectos__intro">
+
+                    <h1 class="titulo__seccion proyectos__intro__titulo">
+                        Explorando
+                        <span class="proyecto__intro__titulo--rosa">Soluciones</span>
+                    </h1>
+
+                    <p class="intro__texto__seccion">
+                        Una selección de proyectos en los que doy forma a ideas a través del diseño digital. Cada
+                        trabajo
+                        refleja mi interés por
+                        crear experiencias visuales cuidadas, funcionales y pensadas para las personas.
+                    </p>
+                </div>
             </div>
-
         </section>
+        <!-- /FIN BLOQUE 2 -->
 
-        <!--TARJETAS PROYECTO-->
 
-        <section class="proyectos__seleccion-trabajos">
-            <div>
-                <h2 class="titulo__seccion titulo__proyectos__tarjetas">Mis Proyectos</h2>
+        <!-- ============================================================
+                 BLOQUE 3 · PROYECTOS (listado completo)
+                 Título "Mis Proyectos" y la rejilla con las 4 tarjetas
+                 (2 columnas; las de la derecha van más bajas, como en Figma).
+                 CSS: proyectos.css → BLOQUE 3
+                 ============================================================ -->
+        <section class="proyectos  poryectos__proyectos  poryectos__proyectos--tarjetas">
+            <div class="contenedor">
 
-                <div class=" proyectos__seleccion-trabajos">
+                <h2 class="titulo__seccion proyectos__titulo-trabajos">Mis Proyectos</h2>
+
+                <!-- PEC 5 (JS): si se añade un filtro por categoría (App / Diseño web),
+                         iría justo aquí, entre el título y las tarjetas. -->
+
+                <!-- Rejilla: un div que agrupa las 4 tarjetas -->
+                <div class="proyectos__seleccion-tarjetas">
 
                     <!-- ---- Tarjeta 1 ---- -->
-                    <div class="proyectos__item">
-                        <article class="tarjeta-proyecto">
+                    <div class=" proyectos__seleccion-trabajos">
 
-                            <div class="tarjeta-proyecto__marco-imagen">
+                        <div class="proyectos__item">
+                            <article class="tarjeta-proyecto">
 
-                                <span class="etiqueta tarjeta-proyecto__etiqueta">Diseieño App</span>
-                                <img class="tarjeta-proyecto__imagen"
-                                    src="/PEC 4_manual_porfolio_Alejandra/imagenes/img_pagio_portada.png"
-                                    alt="Pantalla de bienvenida de la app Pagio" loading="lazy">
-                            </div>
+                                <div class="tarjeta-proyecto__marco-imagen">
+                                    <span class="etiqueta tarjeta-proyecto__etiqueta">diseño App</span>
+                                    <img class="tarjeta-proyecto__imagen" src="imagenes/img_pagio_portada.png"
+                                        alt="Pantalla de bienvenida de la app Pagio" loading="lazy">
+                                </div>
 
-                            <div class="tarjeta-proyecto__cuerpo">
-                                <h3 class="tarjeta-proyecto__titulo">Pagio: Registro de lecturas</h3>
-                                <p class="tarjeta-proyecto__texto">Lorem ipsum dolor sit amet, consectetur adipiscing
-                                    elit. Aliquam at
-                                    porttitor sem. Aliquam ex nisl, accumsan et id, varius at neque.</p>
+                                <div class="tarjeta-proyecto__cuerpo">
+                                    <h3 class="tarjeta-proyecto__titulo">Pagio: Registro de lecturas</h3>
+                                    <p class="tarjeta-proyecto__texto tarjeta-proyecto__texto--adaptado">Una aplicación
+                                        móvil diseñada para organizar y
+                                        registrar los hábitos de lectura. Combina una interfaz intuitiva con una
+                                        estética visual delicada, haciendo que el seguimiento de cada lectura sea una
+                                        experiencia agradable y personal.</p>
 
-                                <a class="enlace__card" href="proyectos.html">Ver proyecto </a>
-                            </div>
+                                    <a class="enlace__card" href="proyectospagio.html">Ver proyecto </a>
+                                </div>
 
-                        </article>
+                            </article>
+                        </div>
+
+                        <!-- ---- Tarjeta 2 ---->
+
+                        <div class="proyectos__item proyectos__item--desplazado">
+                            <article class="tarjeta-proyecto">
+
+                                <div class="tarjeta-proyecto__marco-imagen">
+                                    <span class="etiqueta tarjeta-proyecto__etiqueta">Diseño web</span>
+                                    <img class="tarjeta-proyecto__imagen imagen-tarjeta"
+                                        src="imagenes/img_mis-memorias_portada.png"
+                                        alt="Página web Mis memorias del Museo Reina Sofía" loading="lazy">
+                                </div>
+
+                                <div class="tarjeta-proyecto__cuerpo">
+                                    <h3 class="tarjeta-proyecto__titulo">Mis memorias: Museo Reina Sofía.</h3>
+                                    <p class="tarjeta-proyecto__texto tarjeta-proyecto__texto--adaptado">Propuesta de
+                                        exposición digital para el Museo
+                                        Reina Sofía sobre la historia de Auschwitz. A través de fotografías
+                                        históricas, testimonios e imágenes generadas con IA, busca acercar al visitante
+                                        a la memoria de las víctimas, ofreciendo
+                                        una forma diferente de conocer, comprender y reflexionar sobre lo ocurrido.</p>
+                                    <a class="enlace__card" href="proyectos.html">Ver proyecto</a>
+                                </div>
+
+                            </article>
+                        </div>
+                    </div>
+                    <!-- tarjeta 3 -->
+                    <div class=" proyectos__seleccion-trabajos">
+                        <div class="proyectos__item">
+                            <article class="tarjeta-proyecto">
+
+                                <div class="tarjeta-proyecto__marco-imagen">
+                                    <span class="etiqueta tarjeta-proyecto__etiqueta">diseño App</span>
+                                    <img class="tarjeta-proyecto__imagen tarjeta-proyecto__imagen--fila2"
+                                        src="imagenes/img_cashly_portada.png"
+                                        alt="Pantalla de bienvenida de la app Pagio" loading="lazy">
+                                </div>
+
+                                <div class="tarjeta-proyecto__cuerpo">
+                                    <h3 class="tarjeta-proyecto__titulo">Cashly: Registro de gastos</h3>
+                                    <p class="tarjeta-proyecto__texto tarjeta-proyecto__texto--adaptado">Diseño de una
+                                        aplicación móvil para facilitar el
+                                        control de los gastos personales. Su propuesta visual busca hacer más
+                                        sencilla la gestión del dinero mediante una interfaz accesible, organizada y
+                                        visualmente atractiva.</p>
+
+                                    <a class="enlace__card" href="proyectos.html">Ver proyecto </a>
+                                </div>
+
+                            </article>
+                        </div>
+
+                        <!-- ---- Tarjeta 4 ---->
+
+                        <div class="proyectos__item proyectos__item--desplazado">
+                            <article class="tarjeta-proyecto">
+
+                                <div class="tarjeta-proyecto__marco-imagen">
+                                    <span class="etiqueta tarjeta-proyecto__etiqueta">Diseño web</span>
+                                    <img class="tarjeta-proyecto__imagen  tarjeta-proyecto__imagen--fila2 "
+                                        src="imagenes/img_instituto_portada.png"
+                                        alt="Página web Mis memorias del Museo Reina Sofía" loading="lazy">
+                                </div>
+
+                                <div class="tarjeta-proyecto__cuerpo">
+                                    <h3 class="tarjeta-proyecto__titulo">Instituto Triana Sevilla</h3>
+                                    <p class="tarjeta-proyecto__texto tarjeta-proyecto__texto--adaptado">Propuesta de
+                                        diseño web para un centro educativo,
+                                        con una estructura pensada para facilitar el acceso a la información
+                                        académica. Una interfaz organizada que reúne contenidos, servicios y novedades
+                                        del centro de forma clara e intuitiva.</p>
+                                    <a class="enlace__card" href="proyectos.html">Ver proyecto</a>
+                                </div>
+
+                            </article>
+                        </div>
                     </div>
 
-                    <!-- ---- Tarjeta 2 ---->
 
-                    <div class="proyectos__item proyectos__item--desplazado">
-                        <article class="tarjeta-proyecto">
-
-                            <div class="tarjeta-proyecto__marco-imagen">
-                                <span class="etiqueta tarjeta-proyecto__etiqueta">Diseño web</span>
-                                <img class="tarjeta-proyecto__imagen imagen-tarjeta"
-                                    src="/PEC 4_manual_porfolio_Alejandra/imagenes/img_mis-memorias_portada.png"
-                                    alt="Página web Mis memorias del Museo Reina Sofía" loading="lazy">
-                            </div>
-
-                            <div class="tarjeta-proyecto__cuerpo">
-                                <h3 class="tarjeta-proyecto__titulo">Mis memorias: Museo Reina Sofía.</h3>
-                                <p class="tarjeta-proyecto__texto">Lorem ipsum dolor sit amet, consectetur adipiscing
-                                    elit. Aliquam at
-                                    porttitor sem. Aliquam ex nisl, accumsan et id, varius at neque.</p>
-                                <a class="enlace__card" href="proyectos.html">Ver proyecto</a>
-                            </div>
-
-                        </article>
-                    </div>
 
                 </div>
-
-                <div class=" proyectos__seleccion-trabajos--fila2">
-                    <!-- ---- Tarjeta 3 ---- -->
-                    <div class="proyectos proyectos__item">
-                        <article class="tarjeta-proyecto">
-
-                            <div class="tarjeta-proyecto__marco-imagen">
-
-                                <span class="etiqueta tarjeta-proyecto__etiqueta">App</span>
-                                <img class="tarjeta-proyecto__imagen"
-                                    src="/PEC 4_manual_porfolio_Alejandra/imagenes/img_pagio_portada.png"
-                                    alt="Pantalla de bienvenida de la app Pagio" loading="lazy">
-                            </div>
-
-                            <div class="tarjeta-proyecto__cuerpo">
-                                <h3 class="tarjeta-proyecto__titulo">Pagio: Registro de lecturas</h3>
-                                <p class="tarjeta-proyecto__texto">Lorem ipsum dolor sit amet, consectetur adipiscing
-                                    elit. Aliquam at
-                                    porttitor sem. Aliquam ex nisl, accumsan et id, varius at neque.</p>
-
-                                <a class="enlace__card" href="proyectos.html">Ver proyecto </a>
-                            </div>
-
-                        </article>
-                    </div>
-
-                    <!-- ---- Tarjeta 4 ---->
-
-                    <div class="proyectos proyectos__item proyectos__item--desplazado">
-                        <article class="tarjeta-proyecto">
-
-                            <div class="tarjeta-proyecto__marco-imagen">
-                                <span class="etiqueta tarjeta-proyecto__etiqueta">Diseño web</span>
-                                <img class="tarjeta-proyecto__imagen imagen-tarjeta"
-                                    src="/PEC 4_manual_porfolio_Alejandra/imagenes/img_mis-memorias_portada.png"
-                                    alt="Página web Mis memorias del Museo Reina Sofía" loading="lazy">
-                            </div>
-
-                            <div class="tarjeta-proyecto__cuerpo">
-                                <h3 class="tarjeta-proyecto__titulo">Mis memorias: Museo Reina Sofía.</h3>
-                                <p class="tarjeta-proyecto__texto">Lorem ipsum dolor sit amet, consectetur adipiscing
-                                    elit. Aliquam at
-                                    porttitor sem. Aliquam ex nisl, accumsan et id, varius at neque.</p>
-                                <a class="enlace__card" href="proyectos.html">Ver proyecto</a>
-                            </div>
-
-                        </article>
-                    </div>
-                </div>
-
-
-            </div>
-
-
-
         </section>
-
-
-        </section>
-
-
-
-
-
-
-
-
 
 
 
 
         <!--Footer-->
         <footer class="footer">
-            <div class="footer__contenedor">
+            <div class=" footer__contenedor">
                 <p class="footer__titular">
                     Hablemos de tu
                     <span class="footer__titular--rosa">próximo </span> proyecto

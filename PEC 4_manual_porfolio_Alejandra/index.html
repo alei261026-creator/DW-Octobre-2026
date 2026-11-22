@@ -26,7 +26,7 @@
         rel="stylesheet">
 
     <!--imgen logo-->
-    <link rel="icon" href="/PEC 4_manual_porfolio_Alejandra/imagenes/logo_porfolio.png" type="image/png">
+    <link rel="icon" href="imagenes/logo_porfolio.png" type="image/png">
 
 
     <link rel='stylesheet' href='css/main.css'>
@@ -34,22 +34,35 @@
 
 </head>
 
-
 <body>
 
     <header class="cabecera">
         <div class="cabecera__contenedor">
             <a class="cabecera__logo" href="index.html">
-                <img class="cabecera__logo-imagen" src="/PEC 4_manual_porfolio_Alejandra/imagenes/logo_porfolio.png"
+                <img class="cabecera__logo-imagen" src="imagenes/logo_porfolio.png"
                     aria-label="Logo de la navegacion y enlace para volver a inico">
             </a>
 
+            <!-- boton amburgesa formato movil -->
+            <!-- ICONO HAMBURGUESA -->
+            >
+            <input type="checkbox" id="menu-toggle" class="cabecera__menu-checkbox" aria-label="Abrir o cerrar menú">
+
+            <label for="menu-toggle" class="cabecera__menu-boton" aria-label="Abrir o cerrar menú">
+                <span class="cabecera__menu-linea"></span>
+
+                <span class="cabecera__menu-linea"></span>
+                <span class="cabecera__menu-linea"></span>
+            </label>
+
+
             <nav class="cabecera__nav" aria-label="Navegación principal">
                 <ul class="cabecera__lista">
-                    <li><a class="cabecera__enlace cabecera__enlace--activo" href="index.html"
-                            aria-current="page">Inicio</a></li>
-                    <li><a class="cabecera__enlace" href="proyectos.html">Proyectos</a></li>
-                    <li><a class="cabecera__enlace" href="sobre-mi.html">Sobre mi</a></li>
+                    <li><a class="cabecera__enlace cabecera__enlace cabecera__enlace--activo" href="index.html"
+                            aria-current="page">Inicio</a>
+                    </li>
+                    <li><a class="cabecera__enlace " href="proyectos.html">Proyectos</a></li>
+                    <li><a class="cabecera__enlace" href="sobremi.html">Sobre mi</a></li>
                     <li><a class="cabecera__enlace" href="contacto.html">Contacto</a></li>
                 </ul>
             </nav>
@@ -71,8 +84,7 @@
                 </div>
 
                 <figure class="presentacion__marco">
-                    <img class="presentacion__foto"
-                        src="/PEC 4_manual_porfolio_Alejandra/imagenes/inicio_foto_presentacion.jpe"
+                    <img class="presentacion__foto" src="imagenes/inicio_foto_presentacion.jpe"
                         alt="foto retrato de Alejandra, diseñadora UX/UI" loading="lazy">
                 </figure>
             </div>
@@ -87,7 +99,7 @@
                     <h2 class="titulo__seccion  titulo-seccion--subrayado">Proyectos Destacados</h2>
                     <div class="line"></div>
                 </div>
-                <div class="proyectos__intro">
+                <div class="proyectos__inicio__intro">
                     <p>
                         Creo experiencias digitales que combinan creatividad, estética y funcionalidad. Me gusta cuidar
                         cada
@@ -101,6 +113,7 @@
                         cuidadas y funcionales.</p>
                 </div>
 
+                <!-- tarjetas proyectos inicio 2 ffilas -->
                 <div class=" proyectos__seleccion-trabajos">
 
                     <!-- ---- Tarjeta 1 ---- -->
@@ -109,18 +122,19 @@
 
                             <div class="tarjeta-proyecto__marco-imagen">
                                 <span class="etiqueta tarjeta-proyecto__etiqueta">diseño App</span>
-                                <img class="tarjeta-proyecto__imagen"
-                                    src="/PEC 4_manual_porfolio_Alejandra/imagenes/img_pagio_portada.png"
+                                <img class="tarjeta-proyecto__imagen" src="imagenes/img_pagio_portada.png"
                                     alt="Pantalla de bienvenida de la app Pagio" loading="lazy">
                             </div>
 
                             <div class="tarjeta-proyecto__cuerpo">
                                 <h3 class="tarjeta-proyecto__titulo">Pagio: Registro de lecturas</h3>
-                                <p class="tarjeta-proyecto__texto">Lorem ipsum dolor sit amet, consectetur adipiscing
-                                    elit. Aliquam at
-                                    porttitor sem. Aliquam ex nisl, accumsan et id, varius at neque.</p>
+                                <p class="tarjeta-proyecto__texto  tarjeta-proyecto__texto--adaptado">Una aplicación
+                                    móvil diseñada para organizar y
+                                    registrar los hábitos de lectura. Combina una interfaz intuitiva con una
+                                    estética visual delicada, haciendo que el seguimiento de cada lectura sea una
+                                    experiencia agradable y personal.</p>
 
-                                <a class="enlace__card" href="proyectos.html">Ver proyecto </a>
+                                <a class="enlace__card" href="proyectospagio.html">Ver proyecto </a>
                             </div>
 
                         </article>
@@ -134,15 +148,18 @@
                             <div class="tarjeta-proyecto__marco-imagen">
                                 <span class="etiqueta tarjeta-proyecto__etiqueta">Diseño web</span>
                                 <img class="tarjeta-proyecto__imagen imagen-tarjeta"
-                                    src="/PEC 4_manual_porfolio_Alejandra/imagenes/img_mis-memorias_portada.png"
+                                    src="imagenes/img_mis-memorias_portada.png"
                                     alt="Página web Mis memorias del Museo Reina Sofía" loading="lazy">
                             </div>
 
                             <div class="tarjeta-proyecto__cuerpo">
                                 <h3 class="tarjeta-proyecto__titulo">Mis memorias: Museo Reina Sofía.</h3>
-                                <p class="tarjeta-proyecto__texto">Lorem ipsum dolor sit amet, consectetur adipiscing
-                                    elit. Aliquam at
-                                    porttitor sem. Aliquam ex nisl, accumsan et id, varius at neque.</p>
+                                <p class="tarjeta-proyecto__texto tarjeta-proyecto__texto--adaptado">Propuesta de
+                                    exposición digital para el Museo Reina
+                                    Sofía sobre la historia de Auschwitz. A través de fotografías
+                                    históricas, testimonios e imágenes generadas con IA, busca acercar al visitante a la
+                                    memoria de las víctimas, ofreciendo
+                                    una forma diferente de conocer, comprender y reflexionar sobre lo ocurrido.</p>
                                 <a class="enlace__card" href="proyectos.html">Ver proyecto</a>
                             </div>
 
@@ -178,11 +195,9 @@
                     <article class="servicio">
                         <div class="servicio__icono-marco">
 
-                            <img class="servicio__icono"
-                                src="/PEC 4_manual_porfolio_Alejandra/imagenes/icono1_inicio_sevicios.png"
-                                loading="lazy">
+                            <img class="servicio__icono" src="imagenes/icono1_inicio_sevicios.png" loading="lazy">
                         </div>
-                        <div class="servicios__contenido_textos">
+                        <div class="servicios__contenido__textos">
                             <h3 class="servicio__cards__titulo">UX Research</h3>
                             <p class="servicio__cards__texto">Conocer a las personas es el primer paso para diseñar
                                 bien.
@@ -194,11 +209,9 @@
                     <!-- Servicio 2 -->
                     <article class="servicio">
                         <div class="servicio__icono-marco">
-                            <img class="servicio__icono"
-                                src="/PEC 4_manual_porfolio_Alejandra/imagenes/icono2_inicio_servicios.png"
-                                loading="lazy">
+                            <img class="servicio__icono" src="imagenes/icono2_inicio_servicios.png" loading="lazy">
                         </div>
-                        <div class="servicios__contenido_textos">
+                        <div class="servicios__contenido__textos">
                             <h3 class="servicio__cards__titulo">Visual UI Design</h3>
                             <p class="servicio__cards__texto">Transformo ideas en interfaces visualmente atractivas y
                                 funcionales. Trabajo con la composición, el color, la tipografía
@@ -209,11 +222,9 @@
                     <!-- Servicio 3 -->
                     <article class="servicio">
                         <div class="servicio__icono-marco">
-                            <img class="servicio__icono"
-                                src="/PEC 4_manual_porfolio_Alejandra/imagenes/icono3_inicio_servicios.png"
-                                loading="lazy ">
+                            <img class="servicio__icono" src="imagenes/icono3_inicio_servicios.png" loading="lazy ">
                         </div>
-                        <div class="servicios__contenido_textos">
+                        <div class="servicios__contenido__textos">
                             <h3 class="servicio__cards__titulo">Estrategia Digital</h3>
                             <p class="servicio__cards__texto">Busco que cada decisión de diseño tenga un propósito.
                                 Organizo
@@ -236,14 +247,14 @@
 
                 <div class="metodologia__intro">
                     <h2 class="titulo__seccion titulo__intro__metodologia">Mi Metodología</h2>
-                    <div>
+                    <div class=" metodologia__intro__texto">
                         <p class="metodologia__intro__texto  intro__texto__seccion">Cada proyecto sigue un proceso de
                             diseño en el que la
                             investigación,
                             la planificación y la creatividad se unen para dar
                             forma a una experiencia coherente.
                         </p>
-                        <p class="metodologia__intro__texto intro__texto__seccion">
+                        <p class="metodologia__intro__texto  intro__texto__seccion">
                             Creo en el diseño como una combinación de creatividad, análisis y atención al detalle. Cada
                             proyecto es una oportunidad
                             para explorar nuevas ideas y encontrar soluciones que conecten la estética con una
