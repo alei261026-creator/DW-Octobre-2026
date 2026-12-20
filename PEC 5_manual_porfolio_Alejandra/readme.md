@@ -190,6 +190,6 @@ De cara a la entrega final del portfolio, prevista para el 3 de enero, quedan po
 
 ## 10. Referencias y enlaces
 
-**Diseño original en Figma:** [ [https://www.figma.com/design/vyty7JKdIeqdUPjqbuk036/PEC-02.-Wireframes_Alejandra?node-id=1-2&t=aCp9IKXXLeLLVgYG-1](https://www.figma.com/design/vyty7JKdIeqdUPjqbuk036/PEC-02.-Wireframes_Alejandra?node-id=1-2\&t=aCp9IKXXLeLLVgYG-1) ]
+**Diseño original en Figma:** [ [https://www.figma.com/design/vyty7JKdIeqdUPjqbuk036/PEC-02.-Wireframes_Alejandra?node-id=1-2&t=aCp9IKXXLeLLVgYG-1]
 
-**Repositorio en GitHub:** [Añadir enlace al repositorio de GitHub]
+
