@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conoce la historia, los valores y el taller detrás de Joyería Rubí: artesanía, diseño y sostenibilidad desde 2026.">
+  <title>Sobre nosotros | Joyería Rubí</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/catalog-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!-- CABECERA COMPARTIDA -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" data-nav="inicio" aria-label="Joyería Rubí - Inicio">
+          <img class="brand__logo" src="assets/img/ui/logo-rubi.svg" alt="Joyería Rubí">
+          <span class="brand__sub">Joyería &amp; Accesorios</span>
+        </a>
+
+      <button class="hamburger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="tienda.html" data-nav="joyeria">Joyería</a></li>
+          <li><a class="nav-link" href="tienda.html?cat=accesorios" data-nav="accesorios">Accesorios</a></li>
+          <li><a class="nav-link" href="sobre-nosotros.html" data-nav="sobre-nosotros">Sobre nosotros</a></li>
+          <li><a class="nav-link" href="contacto.html" data-nav="ayuda">Ayuda</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" type="button" aria-label="Buscar productos" data-search-trigger>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <a class="icon-btn account-button" href="cuenta.html" aria-label="Mi cuenta">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>
+        </a>
+
+        <a class="icon-btn cart-button" href="carrito.html" aria-label="Carrito de compra, 0 artículos">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count" hidden>0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO: mismos tonos claros que el resto del sitio -->
+    <section class="section section--white">
+      <div class="container about-hero">
+        <div class="about-hero__content">
+          <nav class="breadcrumb" aria-label="Ruta de navegación">
+            <a href="index.html">Inicio</a><span aria-hidden="true">/</span><span aria-current="page">Sobre nosotros</span>
+          </nav>
+          <span class="eyebrow">Nuestra casa</span>
+          <h1>Un universo de elegancia e inspiración</h1>
+          <p class="lead">Descubre nuestra selección de joyas y accesorios diseñados para perdurar.</p>
+          <p>Creemos que una pieza especial no necesita gritar para ser recordada. Por eso trabajamos cada detalle con calma: desde la primera idea hasta el último pulido.</p>
+          <a class="btn btn--primary" href="tienda.html">Ver la colección</a>
+        </div>
+        <div class="about-hero__media">
+          <img src="assets/img/colecciones/boceto-joya.png" alt="Boceto original de una joya de la casa">
+        </div>
+      </div>
+    </section>
+
+    <!-- HISTORIA -->
+    <section class="section section--light" id="historia">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Nuestra historia</span>
+          <h2 class="section-title">Hecho a mano, pensado para ti</h2>
+        </div>
+        <div class="landing-intro">
+          <p class="text-italic">“La belleza auténtica está en lo que permanece.”</p>
+          <p>Joyería Rubí nació de una idea sencilla: crear piezas que acompañen la vida real. Sin excesos, sin prisas y sin renunciar a la calidad. Cada collar, anillo o pañuelo se selecciona para que tenga un lugar en tu día a día y también en tus grandes momentos.</p>
+          <p>Trabajamos con metales nobles, piedras cuidadosamente elegidas y tejidos de tacto suave. Nuestro taller combina técnicas artesanales con un diseño contemporáneo, para que cada pieza sea fácil de llevar y difícil de olvidar.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILARES -->
+    <section class="section section--soft" id="valores">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Nuestros pilares</span>
+          <h2 class="section-title">Valores que nos definen</h2>
+          <p>Cuatro compromisos que guían cada decisión del estudio.</p>
+        </div>
+        <div class="pillars">
+          <article class="pillar-card">
+            <span class="pillar-card__number">01</span>
+            <h3>Artesanía</h3>
+            <p>Cada pieza pasa por manos expertas que cuidan el acabado, la proporción y el brillo hasta el último detalle.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-card__number">02</span>
+            <h3>Diseño y calidad</h3>
+            <p>Formas limpias, materiales honestos y una selección de piedras que aporta carácter sin recurrir al exceso.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-card__number">03</span>
+            <h3>Sostenibilidad</h3>
+            <p>Trabajamos con proveedores responsables y metales de origen sostenible para reducir cada huella innecesaria.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-card__number">04</span>
+            <h3>Atemporal</h3>
+            <p>Diseñamos joyas que no siguen una sola temporada: piezas que siguen teniendo sentido cinco años después.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA suave, sin bloque rojo -->
+    <section class="cta-band" id="coleccion">
+      <div class="container">
+        <span class="eyebrow">Descubre más</span>
+        <h2>Empieza tu colección</h2>
+        <p>Explora las piezas que mejor combinan con tu estilo. Si necesitas ayuda para elegir, nuestro equipo está a un mensaje de distancia.</p>
+        <a class="btn btn--primary" href="tienda.html">Ver todos los productos</a>
+      </div>
+    </section>
+    <!-- IMAGEN FINAL: el taller -->
+    <section class="section section--soft about-final">
+      <div class="container">
+        <figure class="about-final__figure">
+          <img src="assets/img/colecciones/nuestra-historia.jpg" alt="Equipo trabajando en el taller de Joyería Rubí" loading="lazy">
+          <figcaption>El taller donde nace cada pieza</figcaption>
+        </figure>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PIE COMPARTIDO -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand" href="index.html" aria-label="Joyería Rubí - Inicio">
+        <img class="brand__logo" src="assets/img/ui/logo-rubi.svg" alt="Joyería Rubí">
+        <span class="brand__sub">Joyería &amp; Accesorios</span>
+      </a>
+          <p>Joyería artesanal y accesorios de autor. Piezas creadas para perdurar con el tiempo y acompañar tus momentos especiales.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Ayuda</h3>
+          <ul>
+            <li><a href="contacto.html#envios">Envíos y Devoluciones</a></li>
+            <li><a href="contacto.html#tallas">Guía de tallas</a></li>
+            <li><a href="contacto.html#cuidados">Cuidado de joyas</a></li>
+            <li><a href="contacto.html#faq">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contacto</h3>
+          <ul>
+            <li><a href="contacto.html">Escríbenos</a></li>
+            <li><a href="cuenta.html">Mi cuenta y pedidos</a></li>
+            <li><a href="contacto.html#whatsapp">WhatsApp</a></li>
+            <li><a href="contacto.html#tiendas">Tiendas físicas</a></li>
+            <li><a href="contacto.html#prensa">Prensa</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Newsletter</h3>
+          <p class="newsletter-text">Suscríbete para recibir noticias sobre nuevas colecciones y eventos exclusivos.</p>
+          <form class="newsletter-form" data-newsletter novalidate>
+            <label class="sr-only" for="newsletter-email-about">Tu email</label>
+            <input id="newsletter-email-about" type="email" placeholder="Tu email" required>
+            <button class="btn btn--primary btn--small" type="submit">Unirse</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <ul>
+          <li><a href="contacto.html#legal">Aviso Legal</a></li>
+          <li><a href="contacto.html#privacidad">Política de Privacidad</a></li>
+          <li><a href="contacto.html#cookies">Política de Cookies</a></li>
+          <li><a href="contacto.html#venta">Condiciones de Venta</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Joyería Rubí. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

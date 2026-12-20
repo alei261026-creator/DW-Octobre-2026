@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Centro de soporte y contacto de Joyería Rubí: preguntas frecuentes, envíos, devoluciones y formulario de consulta.">
+  <title>Contacto y Ayuda | Joyería Rubí</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/catalog-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!-- CABECERA COMPARTIDA -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" data-nav="inicio" aria-label="Joyería Rubí - Inicio">
+          <img class="brand__logo" src="assets/img/ui/logo-rubi.svg" alt="Joyería Rubí">
+          <span class="brand__sub">Joyería &amp; Accesorios</span>
+        </a>
+
+      <button class="hamburger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="tienda.html" data-nav="joyeria">Joyería</a></li>
+          <li><a class="nav-link" href="tienda.html?cat=accesorios" data-nav="accesorios">Accesorios</a></li>
+          <li><a class="nav-link" href="sobre-nosotros.html" data-nav="sobre-nosotros">Sobre nosotros</a></li>
+          <li><a class="nav-link" href="contacto.html" data-nav="ayuda">Ayuda</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" type="button" aria-label="Buscar productos" data-search-trigger>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <a class="icon-btn account-button" href="cuenta.html" aria-label="Mi cuenta">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>
+        </a>
+
+        <a class="icon-btn cart-button" href="carrito.html" aria-label="Carrito de compra, 0 artículos">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count" hidden>0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- CENTRO DE SOPORTE -->
+    <section class="support-hero" aria-labelledby="soporte-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <a href="index.html">Inicio</a><span aria-hidden="true">/</span><span aria-current="page">Ayuda</span>
+        </nav>
+        <span class="eyebrow">Centro de soporte</span>
+        <h1 id="soporte-title">¿Qué podemos ayudarte?</h1>
+        <p>Busca un tema, pedido o guía en nuestras preguntas frecuentes.</p>
+        <form class="support-search" id="support-search" role="search">
+          <label class="sr-only" for="faq-search">Buscar en preguntas frecuentes</label>
+          <input id="faq-search" type="search" placeholder="Busca un tema, pedido o guía..." autocomplete="off">
+          <button class="btn btn--primary" type="submit">Buscar</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- PREGUNTAS FRECUENTES -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Respuestas rápidas</span>
+          <h2 class="section-title" id="faq-title">Preguntas frecuentes</h2>
+        </div>
+        <div class="faq-list" id="faq-list">
+          <article class="faq-item is-open">
+            <h3>
+              <button class="faq-question" type="button" aria-expanded="true">
+                ¿Cómo puedo rastrear mi pedido?
+                <span class="faq-question__icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-answer">
+              <p>Una vez que tu joya sea enviada, recibirás un correo electrónico con el número de seguimiento de la agencia de transporte correspondiente.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <h3>
+              <button class="faq-question" type="button" aria-expanded="false">
+                ¿Ofrecen garantía en las piezas?
+                <span class="faq-question__icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-answer">
+              <p>Todas nuestras piezas cuentan con una garantía de 2 años contra defectos de fabricación. No cubre el desgaste natural por el uso.</p>
+            </div>
+          </article>
+          <article class="faq-item" id="cuidados">
+            <h3>
+              <button class="faq-question" type="button" aria-expanded="false">
+                ¿Cómo cuido mis joyas de plata?
+                <span class="faq-question__icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-answer">
+              <p>Recomendamos limpiar tus piezas con un paño suave y seco. Evita el contacto con perfumes, cremas y cloro de piscina.</p>
+            </div>
+          </article>
+          <article class="faq-item" id="tallas">
+            <h3>
+              <button class="faq-question" type="button" aria-expanded="false">
+                ¿Cómo elijo la talla correcta?
+                <span class="faq-question__icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-answer">
+              <p>Para anillos, mide el diámetro interior de una joya que te quede bien. Para collares, consulta la longitud indicada en cada ficha: 45 cm y 50 cm son nuestras medidas más habituales.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENVÍOS Y DEVOLUCIONES -->
+    <section class="section section--light" id="envios" aria-labelledby="envios-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Compra con confianza</span>
+          <h2 class="section-title" id="envios-title">Envíos y Devoluciones</h2>
+        </div>
+        <div class="shipping-grid">
+          <article class="shipping-card">
+            <h3>Tiempos de entrega</h3>
+            <p>Envíos estándar de 2 a 4 días laborables. Envíos express disponibles (24 h) para pedidos antes de las 12:00 h.</p>
+            <p><strong>Gratis desde 80 €.</strong></p>
+          </article>
+          <article class="shipping-card">
+            <h3>Política de devolución</h3>
+            <p>Dispones de 30 días desde la recepción de tu pedido para solicitar una devolución. El producto debe estar en su embalaje original.</p>
+            <p><strong>30 días para cambios.</strong></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMULARIO Y CONTACTO -->
+    <section class="section" id="formulario" aria-labelledby="contacto-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Estamos aquí</span>
+          <h2 class="section-title" id="contacto-title">Escríbenos</h2>
+          <p>Nuestro equipo de atención al cliente está disponible de lunes a viernes, de 09:00 a 18:00 h. Te responderemos en un plazo máximo de 24 horas.</p>
+        </div>
+
+        <div class="contact-layout">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-field">
+              <label for="nombre">Nombre completo</label>
+              <input id="nombre" name="nombre" type="text" placeholder="Ej. Sofía García" required>
+              <span class="error-msg">Indica tu nombre completo.</span>
+            </div>
+            <div class="form-field">
+              <label for="asunto">Asunto</label>
+              <select class="form-select" id="asunto" name="asunto" required>
+                <option value="">Selecciona un asunto</option>
+                <option value="pedido">Estado del pedido</option>
+                <option value="devolucion">Devolución</option>
+                <option value="producto">Información de producto</option>
+                <option value="otro">Otro</option>
+              </select>
+              <span class="error-msg">Selecciona un asunto.</span>
+            </div>
+            <div class="form-field">
+              <label for="email-contacto">Correo electrónico</label>
+              <input id="email-contacto" name="email" type="email" placeholder="sofia@ejemplo.com" required>
+              <span class="error-msg">Introduce un correo electrónico válido.</span>
+            </div>
+            <div class="form-field">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" placeholder="¿En qué podemos ayudarte?" required></textarea>
+              <span class="error-msg">Escribe tu mensaje.</span>
+            </div>
+            <div class="checkbox-field">
+              <input id="privacidad" name="privacidad" type="checkbox" required>
+              <label for="privacidad">Acepto la <a href="#privacidad">Política de Privacidad</a> y el tratamiento de mis datos para la resolución de mi consulta.</label>
+            </div>
+            <span class="error-msg" id="privacidad-error">Debes aceptar la política de privacidad.</span>
+            <button class="btn btn--primary btn--block" type="submit" style="margin-top:1rem;">Enviar mensaje</button>
+            <p class="form-feedback" id="form-feedback" role="status"></p>
+          </form>
+
+          <aside aria-label="Datos de contacto">
+            <div class="info-card" id="correo">
+              <h3>Correo</h3>
+              <p><a href="mailto:hola@joyeriarubi.com">hola@joyeriarubi.com</a></p>
+              <p>Respuesta en menos de 24 h.</p>
+            </div>
+            <div class="info-card" id="whatsapp">
+              <h3>WhatsApp</h3>
+              <p><a href="https://wa.me/34600000000" target="_blank" rel="noopener">+34 600 000 000</a></p>
+              <p>Lunes a viernes, 09:00–18:00 h.</p>
+            </div>
+            <div class="info-card" id="tiendas">
+              <h3>Tiendas físicas</h3>
+              <p>Madrid · Barcelona · Sevilla</p>
+              <p>Visítanos sin cita previa.</p>
+            </div>
+            <div class="info-card" id="prensa">
+              <h3>Prensa</h3>
+              <p><a href="mailto:prensa@joyeriarubi.com">prensa@joyeriarubi.com</a></p>
+              <p>Solicitudes de entrevistas y colaboraciones.</p>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Bloque legal: destinos de los enlaces del pie -->
+        <div class="info-card" id="legal" style="margin-top:3rem;">
+          <h3>Enlaces legales</h3>
+          <p id="privacidad"><strong>Política de Privacidad.</strong> Tratamos tus datos solo para responder a tus consultas y gestionar tus pedidos.</p>
+          <p id="cookies"><strong>Política de Cookies.</strong> Este sitio no utiliza cookies de terceros con fines publicitarios.</p>
+          <p id="venta"><strong>Condiciones de Venta.</strong> Los pedidos se confirman una vez recibido el pago y se envían en 24/48 h laborables.</p>
+          <p><strong>Aviso Legal.</strong> Joyería Rubí · CIF B-00000000 · hola@joyeriarubi.com.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE COMPARTIDO -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand" href="index.html" aria-label="Joyería Rubí - Inicio">
+        <img class="brand__logo" src="assets/img/ui/logo-rubi.svg" alt="Joyería Rubí">
+        <span class="brand__sub">Joyería &amp; Accesorios</span>
+      </a>
+          <p>Joyería artesanal y accesorios de autor. Piezas creadas para perdurar con el tiempo y acompañar tus momentos especiales.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Ayuda</h3>
+          <ul>
+            <li><a href="contacto.html#envios">Envíos y Devoluciones</a></li>
+            <li><a href="contacto.html#tallas">Guía de tallas</a></li>
+            <li><a href="contacto.html#cuidados">Cuidado de joyas</a></li>
+            <li><a href="contacto.html#faq">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contacto</h3>
+          <ul>
+            <li><a href="contacto.html#formulario">Escríbenos</a></li>
+            <li><a href="cuenta.html">Mi cuenta y pedidos</a></li>
+            <li><a href="contacto.html#whatsapp">WhatsApp</a></li>
+            <li><a href="contacto.html#tiendas">Tiendas físicas</a></li>
+            <li><a href="contacto.html#prensa">Prensa</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Newsletter</h3>
+          <p class="newsletter-text">Suscríbete para recibir noticias sobre nuevas colecciones y eventos exclusivos.</p>
+          <form class="newsletter-form" data-newsletter novalidate>
+            <label class="sr-only" for="newsletter-email-contacto">Tu email</label>
+            <input id="newsletter-email-contacto" type="email" placeholder="Tu email" required>
+            <button class="btn btn--primary btn--small" type="submit">Unirse</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <ul>
+          <li><a href="contacto.html#legal">Aviso Legal</a></li>
+          <li><a href="contacto.html#privacidad">Política de Privacidad</a></li>
+          <li><a href="contacto.html#cookies">Política de Cookies</a></li>
+          <li><a href="contacto.html#venta">Condiciones de Venta</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Joyería Rubí. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

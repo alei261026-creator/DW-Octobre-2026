@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Área de usuario de Joyería Rubí: perfil, pedidos, estado de envío y compras simuladas.">
+  <title>Mi cuenta | Joyería Rubí</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/catalog-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!-- CABECERA COMPARTIDA -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" data-nav="inicio" aria-label="Joyería Rubí - Inicio">
+          <img class="brand__logo" src="assets/img/ui/logo-rubi.svg" alt="Joyería Rubí">
+          <span class="brand__sub">Joyería &amp; Accesorios</span>
+        </a>
+
+      <button class="hamburger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="tienda.html" data-nav="joyeria">Joyería</a></li>
+          <li><a class="nav-link" href="tienda.html?cat=accesorios" data-nav="accesorios">Accesorios</a></li>
+          <li><a class="nav-link" href="sobre-nosotros.html" data-nav="sobre-nosotros">Sobre nosotros</a></li>
+          <li><a class="nav-link" href="contacto.html" data-nav="ayuda">Ayuda</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" type="button" aria-label="Buscar productos" data-search-trigger>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <a class="icon-btn account-button" href="cuenta.html" aria-label="Mi cuenta">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>
+        </a>
+
+        <a class="icon-btn cart-button" href="carrito.html" aria-label="Carrito de compra, 0 artículos">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count" hidden>0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div id="account-app">
+      <section class="page-hero">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Ruta de navegación">
+            <a href="index.html">Inicio</a><span aria-hidden="true">/</span><span aria-current="page">Mi cuenta</span>
+          </nav>
+          <span class="eyebrow">Área privada de demostración</span>
+          <h1>Mi cuenta</h1>
+          <p>Consulta tus datos, tus pedidos y el estado de cada envío. Todo se guarda solo en este navegador.</p>
+        </div>
+      </section>
+
+      <section class="section" id="perfil">
+        <div class="container account-layout">
+          <article class="account-card">
+            <span class="eyebrow">Acceso</span>
+            <h2>Tu perfil</h2>
+            <div class="google-box">
+              <span class="google-mark" aria-hidden="true">G</span>
+              <div><strong id="google-status">Cuenta Google conectada (demo)</strong><span>Joyería Rubí · acceso de demostración</span></div>
+            </div>
+            <button class="btn btn--outline btn--small btn--block" id="google-toggle" type="button">Desconectar Google (demo)</button>
+            <form class="contact-form account-form" id="account-form" novalidate>
+              <div class="form-field"><label for="account-name">Nombre y apellidos</label><input id="account-name" name="name" type="text" autocomplete="name"><span class="error-msg">Indica tu nombre.</span></div>
+              <div class="form-field"><label for="account-email">Correo electrónico</label><input id="account-email" name="email" type="email" autocomplete="email"><span class="error-msg">Introduce un correo válido.</span></div>
+              <div class="form-field"><label for="account-phone">Teléfono (opcional)</label><input id="account-phone" name="phone" type="tel" autocomplete="tel"><span class="error-msg">Teléfono no válido.</span></div>
+              <div class="form-field"><label for="account-address">Dirección de envío</label><input id="account-address" name="address" type="text" autocomplete="street-address"><span class="error-msg">Indica la dirección.</span></div>
+              <button class="btn btn--primary btn--block" type="submit">Guardar datos (demo)</button>
+            </form>
+          </article>
+
+          <div>
+            <div class="account-stats" aria-label="Resumen de la cuenta">
+              <article class="stat-card"><span>Pedidos</span><strong id="stat-orders">0</strong></article>
+              <article class="stat-card"><span>Gastado</span><strong id="stat-spent">0,00 €</strong></article>
+              <article class="stat-card"><span>Último pedido</span><strong id="stat-last">—</strong></article>
+              <article class="stat-card"><span>Estado actual</span><strong id="stat-status">—</strong></article>
+            </div>
+            <article class="account-card account-welcome">
+              <span class="eyebrow">Información útil</span>
+              <h2>Compras y envíos</h2>
+              <p>Cuando confirmes una compra simulada en el carrito, el pedido aparecerá aquí con su número, los artículos, el importe y el estado del envío.</p>
+              <p>Puedes avanzar el estado paso a paso o marcar un pedido como llegado. También puedes editar tus datos y simular la conexión con una cuenta Google.</p>
+              <a class="btn btn--link" href="tienda.html">Explorar la tienda</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--light" id="pedidos">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Historial</span>
+            <h2 class="section-title">Mis pedidos</h2>
+            <p>Sigue el recorrido de cada compra: confirmado, preparando, enviado y entregado.</p>
+          </div>
+          <div class="orders-list" id="orders-list"></div>
+          <div class="account-empty" id="orders-empty" hidden>
+            <p>Todavía no tienes pedidos en esta cuenta de demostración.</p>
+            <a class="btn btn--primary" href="tienda.html">Hacer mi primera compra</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="informacion">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Datos básicos</span>
+            <h2 class="section-title">Información importante de la web</h2>
+          </div>
+          <div class="info-grid">
+            <article class="info-card"><h3>Envíos</h3><p>24/48 h peninsulares. Gratis a partir de 100 €; en caso contrario, 4,95 €.</p></article>
+            <article class="info-card"><h3>Devoluciones</h3><p>Dispones de 30 días desde la recepción para solicitar un cambio o devolución.</p></article>
+            <article class="info-card"><h3>Pago</h3><p>El pago es simulado: no se solicitan datos bancarios reales ni se procesa ningún cargo.</p></article>
+            <article class="info-card"><h3>Privacidad demo</h3><p>Perfil y pedidos se guardan únicamente en el almacenamiento local de tu navegador.</p></article>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+
+  <!-- PIE COMPARTIDO -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand" href="index.html" aria-label="Joyería Rubí - Inicio">
+            <img class="brand__logo" src="assets/img/ui/logo-rubi.svg" alt="Joyería Rubí">
+            <span class="brand__sub">Joyería &amp; Accesorios</span>
+          </a>
+          <p>Joyería artesanal y accesorios de autor. Piezas creadas para perdurar con el tiempo y acompañar tus momentos especiales.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Ayuda</h3>
+          <ul>
+            <li><a href="contacto.html#envios">Envíos y Devoluciones</a></li>
+            <li><a href="contacto.html#tallas">Guía de tallas</a></li>
+            <li><a href="contacto.html#cuidados">Cuidado de joyas</a></li>
+            <li><a href="contacto.html#faq">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contacto</h3>
+          <ul>
+            <li><a href="contacto.html">Escríbenos</a></li>
+            <li><a href="cuenta.html">Mi cuenta y pedidos</a></li>
+            <li><a href="contacto.html#whatsapp">WhatsApp</a></li>
+            <li><a href="contacto.html#tiendas">Tiendas físicas</a></li>
+            <li><a href="contacto.html#prensa">Prensa</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Newsletter</h3>
+          <p class="newsletter-text">Suscríbete para recibir noticias sobre nuevas colecciones y eventos exclusivos.</p>
+          <form class="newsletter-form" data-newsletter novalidate>
+            <label class="sr-only" for="newsletter-email-tienda">Tu email</label>
+            <input id="newsletter-email-tienda" type="email" placeholder="Tu email" required>
+            <button class="btn btn--primary btn--small" type="submit">Unirse</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <ul>
+          <li><a href="contacto.html#legal">Aviso Legal</a></li>
+          <li><a href="contacto.html#privacidad">Política de Privacidad</a></li>
+          <li><a href="contacto.html#cookies">Política de Cookies</a></li>
+          <li><a href="contacto.html#venta">Condiciones de Venta</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Joyería Rubí. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

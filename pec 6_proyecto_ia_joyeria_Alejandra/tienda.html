@@ -1,0 +1,2112 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Descubre la colección de joyería y accesorios de Joyería Rubí: anillos, collares, pendientes, pulseras, conjuntos y complementos artesanales.">
+  <title>Tienda | Joyería Rubí</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/catalog-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <!-- CABECERA COMPARTIDA -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" data-nav="inicio" aria-label="Joyería Rubí - Inicio">
+        <img class="brand__logo" src="assets/img/ui/logo-rubi.svg" alt="Joyería Rubí">
+        <span class="brand__sub">Joyería &amp; Accesorios</span>
+      </a>
+
+      <button class="hamburger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="tienda.html" data-nav="joyeria">Joyería</a></li>
+          <li><a class="nav-link" href="tienda.html?cat=accesorios" data-nav="accesorios">Accesorios</a></li>
+          <li><a class="nav-link" href="sobre-nosotros.html" data-nav="sobre-nosotros">Sobre nosotros</a></li>
+          <li><a class="nav-link" href="contacto.html" data-nav="ayuda">Ayuda</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" type="button" aria-label="Buscar productos" data-search-trigger>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
+        </button>
+        <a class="icon-btn account-button" href="cuenta.html" aria-label="Mi cuenta">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="8" r="4" />
+            <path d="M4 21c0-4 3.6-6 8-6s8 2 8 6" />
+          </svg>
+        </a>
+
+        <a class="icon-btn cart-button" href="carrito.html" aria-label="Carrito de compra, 0 artículos">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M6 8h12l-1 12H7L6 8Z" />
+            <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span class="cart-count" hidden>0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <a href="index.html">Inicio</a><span aria-hidden="true">/</span><span aria-current="page"
+            id="breadcrumb-current">Tienda</span>
+        </nav>
+        <span class="eyebrow" id="shop-eyebrow">Colección Rubí</span>
+        <h1 id="tienda-title">Nuestras piezas</h1>
+        <p id="shop-lead">Artesanía y diseño contemporáneo unidos en cada detalle para crear piezas únicas que perduran.
+        </p>
+      </div>
+    </section>
+
+    <section class="collection-note" id="collection-note" hidden>
+      <div class="container collection-note__inner">
+        <div>
+          <span class="eyebrow">Últimas colecciones</span>
+          <h2 class="section-title">Colección Floral Rubí</h2>
+          <p>Una colección inspirada en la naturaleza, donde el rubí —piedra emblemática de la casa— florece entre
+            pétalos, hojas y formas orgánicas. Cada pieza combina el rojo intenso del rubí con oro, plata o diamantes,
+            creando joyas que celebran la feminidad, la fuerza y la belleza que perdura.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="catalogo">
+      <div class="container shop-layout">
+        <aside class="filters shop-filters" aria-label="Filtros de productos">
+          <div class="filter-block" data-filter-block="joyas">
+            <div class="filter-group">
+              <h3>Tipo de joya</h3>
+              <label><input type="radio" name="jewelry-type" value="all" checked> Todas</label>
+              <label><input type="radio" name="jewelry-type" value="anillos"> Anillos</label>
+              <label><input type="radio" name="jewelry-type" value="collares"> Collares</label>
+              <label><input type="radio" name="jewelry-type" value="pendientes"> Pendientes</label>
+              <label><input type="radio" name="jewelry-type" value="pulseras"> Pulseras y brazaletes</label>
+              <label><input type="radio" name="jewelry-type" value="conjuntos"> Conjuntos / packs</label>
+            </div>
+            <div class="filter-group">
+              <h3>Material</h3>
+              <label><input type="radio" name="material-filter" value="all" checked> Todos</label>
+              <label><input type="radio" name="material-filter" value="oro"> Oro</label>
+              <label><input type="radio" name="material-filter" value="plata"> Plata</label>
+            </div>
+            <div class="filter-group">
+              <h3>Piedra o color</h3>
+              <label><input type="radio" name="stone-filter" value="all" checked> Todas</label>
+              <label><input type="radio" name="stone-filter" value="rubi"> Rubí</label>
+              <label><input type="radio" name="stone-filter" value="esmeralda"> Esmeralda</label>
+              <label><input type="radio" name="stone-filter" value="zafiro"> Zafiro</label>
+              <label><input type="radio" name="stone-filter" value="diamante"> Diamante</label>
+              <label><input type="radio" name="stone-filter" value="perla"> Perla / nácar</label>
+              <label><input type="radio" name="stone-filter" value="jade"> Jade</label>
+              <label><input type="radio" name="stone-filter" value="ninguna"> Sin piedra</label>
+            </div>
+            <div class="filter-group">
+              <h3>Colección</h3>
+              <label><input type="radio" name="collection-filter" value="all" checked> Todas</label>
+              <label><input type="radio" name="collection-filter" value="floral-rubi"> Colección Floral Rubí <span
+                  class="filter-hint">· últimas colecciones</span></label>
+              <label><input type="radio" name="collection-filter" value="conjuntos"> Conjuntos y packs</label>
+            </div>
+          </div>
+
+          <div class="filter-block" data-filter-block="accesorios" hidden>
+            <div class="filter-group">
+              <h3>Tipo de accesorio</h3>
+              <label><input type="radio" name="accessory-type" value="all" checked> Todos</label>
+              <label><input type="radio" name="accessory-type" value="bolsos"> Bolsos y carteras</label>
+              <label><input type="radio" name="accessory-type" value="panuelos"> Pañuelos</label>
+              <label><input type="radio" name="accessory-type" value="cabello"> Accesorios de cabello</label>
+              <label><input type="radio" name="accessory-type" value="relojes"> Relojes</label>
+              <label><input type="radio" name="accessory-type" value="charms"> Charms de bolso</label>
+            </div>
+            <div class="filter-group">
+              <h3>Color</h3>
+              <label><input type="radio" name="color-filter" value="all" checked> Todos</label>
+              <label><input type="radio" name="color-filter" value="rojo"> Rojo / rubí</label>
+              <label><input type="radio" name="color-filter" value="rosa"> Rosa</label>
+              <label><input type="radio" name="color-filter" value="negro"> Negro</label>
+              <label><input type="radio" name="color-filter" value="blanco"> Blanco</label>
+              <label><input type="radio" name="color-filter" value="azul"> Azul</label>
+              <label><input type="radio" name="color-filter" value="verde"> Verde</label>
+              <label><input type="radio" name="color-filter" value="marron"> Marrón</label>
+              <label><input type="radio" name="color-filter" value="dorado"> Dorado</label>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <h3>Precio</h3>
+            <label><input type="radio" name="price" value="all" checked> Todos los precios</label>
+            <label><input type="radio" name="price" value="under60"> Menos de 60 €</label>
+            <label><input type="radio" name="price" value="60to100"> 60 € – 100 €</label>
+            <label><input type="radio" name="price" value="over100"> Más de 100 €</label>
+          </div>
+          <button class="btn btn--outline btn--small btn--block" type="button" id="clear-filters">Limpiar
+            filtros</button>
+        </aside>
+
+        <div class="shop-content">
+          <div class="shop-toolbar">
+            <div class="filter-list" aria-label="Atajos rápidos">
+              <button class="chip is-active" type="button" data-quick="all">Todo</button>
+              <button class="chip" type="button" data-quick="joyas">Joyería</button>
+              <button class="chip" type="button" data-quick="accesorios">Accesorios</button>
+              <button class="chip" type="button" data-quick="floral-rubi">Colección Floral</button>
+              <button class="chip" type="button" data-quick="conjuntos">Conjuntos</button>
+              <button class="chip" type="button" data-quick="rubi">Rubí</button>
+            </div>
+            <label class="sort-control">Ordenar
+              <select id="sort-products" class="form-select">
+                <option value="destacados">Destacados</option>
+                <option value="precio-asc">Precio: menor a mayor</option>
+                <option value="precio-desc">Precio: mayor a menor</option>
+                <option value="nombre">Nombre A–Z</option>
+              </select>
+            </label>
+          </div>
+          <p class="shop-status" id="shop-status" aria-live="polite">Mostrando 115 productos</p>
+          <div class="product-grid" id="product-grid">
+            <article class="product-card" data-id="coleccionflorar-anillo-rosa" data-kind="joya" data-category="anillos"
+              data-subcategory="anillos" data-material="oro" data-stone="rubi" data-color="rosa"
+              data-collection="floral-rubi" data-set="false" data-price="105" data-name="Anillo Floral Rosa"
+              data-image="assets/img/colecciones/floral-anillo-rosa.jpg">
+              <div class="product-card__media"><span class="badge badge--floral">Colección Floral</span><img
+                  src="assets/img/colecciones/floral-anillo-rosa.jpg" alt="Anillo Floral Rosa" loading="lazy"
+                  style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Anillos · Rubí</span>
+                <h3 class="product-card__title">Anillo Floral Rosa</h3><span class="product-card__price">105,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccionflorar-anillo-rosa">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Anillo Floral Rosa al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccionflorar-anillo-rosa-minimal" data-kind="joya"
+              data-category="anillos" data-subcategory="anillos" data-material="oro" data-stone="rubi" data-color="rosa"
+              data-collection="floral-rubi" data-set="false" data-price="120" data-name="Anillo Floral Rosa Minimalista"
+              data-image="assets/img/colecciones/floral-anillo-rosa-minimal.jpg">
+              <div class="product-card__media"><span class="badge badge--floral">Colección Floral</span><img
+                  src="assets/img/colecciones/floral-anillo-rosa-minimal.jpg" alt="Anillo Floral Rosa Minimalista"
+                  loading="lazy" style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Anillos · Rubí</span>
+                <h3 class="product-card__title">Anillo Floral Rosa Minimalista</h3><span
+                  class="product-card__price">120,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccionflorar-anillo-rosa-minimal">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Anillo Floral Rosa Minimalista al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccionflorar-anillo-rosa-plata" data-kind="joya"
+              data-category="anillos" data-subcategory="anillos" data-material="plata" data-stone="rubi"
+              data-color="rosa" data-collection="floral-rubi" data-set="false" data-price="105"
+              data-name="Anillo Floral Rosa en Plata" data-image="assets/img/colecciones/floral-anillo-rosa-plata.jpg">
+              <div class="product-card__media"><span class="badge badge--floral">Colección Floral</span><img
+                  src="assets/img/colecciones/floral-anillo-rosa-plata.jpg" alt="Anillo Floral Rosa en Plata"
+                  loading="lazy" style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Anillos · Rubí</span>
+                <h3 class="product-card__title">Anillo Floral Rosa en Plata</h3><span class="product-card__price">105,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccionflorar-anillo-rosa-plata">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Anillo Floral Rosa en Plata al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="anillo-esmeralda" data-kind="joya" data-category="anillos"
+              data-subcategory="anillos" data-material="oro" data-stone="esmeralda" data-color="dorado"
+              data-collection="" data-set="false" data-price="110" data-name="Anillo Esmeralda en Oro"
+              data-image="assets/img/productos/anillo-esmeralda.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Esmeralda</span><img
+                  src="assets/img/productos/anillo-esmeralda.jpg" alt="Anillo Esmeralda en Oro" loading="lazy"
+                  style="--fx:50%;--fy:48%"></div>
+              <div class="product-card__body"><span class="product-card__category">Anillos · Esmeralda</span>
+                <h3 class="product-card__title">Anillo Esmeralda en Oro</h3><span class="product-card__price">110,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=anillo-esmeralda">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Anillo Esmeralda en Oro al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="anillo-nergo" data-kind="joya" data-category="anillos"
+              data-subcategory="anillos" data-material="oro" data-stone="ninguna" data-color="dorado" data-collection=""
+              data-set="false" data-price="100" data-name="Anillo Negro Minimalista"
+              data-image="assets/img/productos/anillo-nergo.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Oro</span><img
+                  src="assets/img/productos/anillo-nergo.jpg" alt="Anillo Negro Minimalista" loading="lazy"
+                  style="--fx:50%;--fy:49%"></div>
+              <div class="product-card__body"><span class="product-card__category">Anillos</span>
+                <h3 class="product-card__title">Anillo Negro Minimalista</h3><span class="product-card__price">100,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link" href="producto.html?prod=anillo-nergo">Ver
+                    detalles</a><button class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Anillo Negro Minimalista al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="anillo-plata-minimalista" data-kind="joya" data-category="anillos"
+              data-subcategory="anillos" data-material="plata" data-stone="ninguna" data-color="plateado"
+              data-collection="" data-set="false" data-price="90" data-name="Anillo Plata Minimalista"
+              data-image="assets/img/productos/anillo-plata-minimal.png">
+              <div class="product-card__media"><span class="badge badge--accent">Plata</span><img
+                  src="assets/img/productos/anillo-plata-minimal.png" alt="Anillo Plata Minimalista" loading="lazy"
+                  style="--fx:0%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Anillos</span>
+                <h3 class="product-card__title">Anillo Plata Minimalista</h3><span class="product-card__price">90,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=anillo-plata-minimalista">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Anillo Plata Minimalista al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="anillo-oro-diamanterubi" data-kind="joya" data-category="anillos"
+              data-subcategory="anillos" data-material="oro" data-stone="rubi" data-color="dorado" data-collection=""
+              data-set="false" data-price="105" data-name="Anillo Rubí y Diamantes"
+              data-image="assets/img/productos/anillo-rubi-diamante.png">
+              <div class="product-card__media"><span class="badge badge--stone">Rubí</span><img
+                  src="assets/img/productos/anillo-rubi-diamante.png" alt="Anillo Rubí y Diamantes" loading="lazy"
+                  style="--fx:50%;--fy:49%"></div>
+              <div class="product-card__body"><span class="product-card__category">Anillos · Rubí</span>
+                <h3 class="product-card__title">Anillo Rubí y Diamantes</h3><span class="product-card__price">105,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=anillo-oro-diamanterubi">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Anillo Rubí y Diamantes al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="anillo-zafiro" data-kind="joya" data-category="anillos"
+              data-subcategory="anillos" data-material="oro" data-stone="zafiro" data-color="dorado" data-collection=""
+              data-set="false" data-price="105" data-name="Anillo Zafiro en Oro"
+              data-image="assets/img/productos/anillo-zafiro.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Zafiro</span><img
+                  src="assets/img/productos/anillo-zafiro.jpg" alt="Anillo Zafiro en Oro" loading="lazy"
+                  style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Anillos · Zafiro</span>
+                <h3 class="product-card__title">Anillo Zafiro en Oro</h3><span class="product-card__price">105,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link" href="producto.html?prod=anillo-zafiro">Ver
+                    detalles</a><button class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Anillo Zafiro en Oro al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="anillo-ororosa" data-kind="joya" data-category="anillos"
+              data-subcategory="anillos" data-material="oro" data-stone="ninguna" data-color="rosa" data-collection=""
+              data-set="false" data-price="95" data-name="Anillo en Oro Rosado"
+              data-image="assets/img/productos/anillo-ororosa.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Oro</span><img
+                  src="assets/img/productos/anillo-ororosa.jpg" alt="Anillo en Oro Rosado" loading="lazy"
+                  style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Anillos</span>
+                <h3 class="product-card__title">Anillo en Oro Rosado</h3><span class="product-card__price">95,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link" href="producto.html?prod=anillo-ororosa">Ver
+                    detalles</a><button class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Anillo en Oro Rosado al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccionflorar-collar-rubi-derosa" data-kind="joya"
+              data-category="collares" data-subcategory="collares" data-material="oro" data-stone="rubi"
+              data-color="rosa" data-collection="floral-rubi" data-set="false" data-price="130"
+              data-name="Collar Floral Rubí y Rosa" data-image="assets/img/colecciones/floral-collar-rubi-derosa.jpg">
+              <div class="product-card__media"><span class="badge badge--floral">Colección Floral</span><img
+                  src="assets/img/colecciones/floral-collar-rubi-derosa.jpg" alt="Collar Floral Rubí y Rosa"
+                  loading="lazy" style="--fx:50%;--fy:47%"></div>
+              <div class="product-card__body"><span class="product-card__category">Collares · Rubí</span>
+                <h3 class="product-card__title">Collar Floral Rubí y Rosa</h3><span class="product-card__price">130,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccionflorar-collar-rubi-derosa">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Collar Floral Rubí y Rosa al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccionflorar-collar-hojas" data-kind="joya"
+              data-category="collares" data-subcategory="collares" data-material="oro" data-stone="rubi"
+              data-color="dorado" data-collection="floral-rubi" data-set="false" data-price="135"
+              data-name="Collar Floral de Hojas" data-image="assets/img/colecciones/floral-collar-hojas.jpg">
+              <div class="product-card__media"><span class="badge badge--floral">Colección Floral</span><img
+                  src="assets/img/colecciones/floral-collar-hojas.jpg" alt="Collar Floral de Hojas" loading="lazy"
+                  style="--fx:50%;--fy:42%"></div>
+              <div class="product-card__body"><span class="product-card__category">Collares · Rubí</span>
+                <h3 class="product-card__title">Collar Floral de Hojas</h3><span class="product-card__price">135,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccionflorar-collar-hojas">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Collar Floral de Hojas al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccionflorar-collar-plata" data-kind="joya"
+              data-category="collares" data-subcategory="collares" data-material="plata" data-stone="rubi"
+              data-color="plateado" data-collection="floral-rubi" data-set="false" data-price="120"
+              data-name="Collar Floral en Plata" data-image="assets/img/colecciones/floral-collar-plata.jpg">
+              <div class="product-card__media"><span class="badge badge--floral">Colección Floral</span><img
+                  src="assets/img/colecciones/floral-collar-plata.jpg" alt="Collar Floral en Plata" loading="lazy"
+                  style="--fx:50%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Collares · Rubí</span>
+                <h3 class="product-card__title">Collar Floral en Plata</h3><span class="product-card__price">120,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccionflorar-collar-plata">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Collar Floral en Plata al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="collar-diamante" data-kind="joya" data-category="collares"
+              data-subcategory="collares" data-material="oro" data-stone="diamante" data-color="dorado"
+              data-collection="" data-set="false" data-price="125" data-name="Collar Diamante en Oro"
+              data-image="assets/img/productos/collar-diamante.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Diamante</span><img
+                  src="assets/img/productos/collar-diamante.jpg" alt="Collar Diamante en Oro" loading="lazy"
+                  style="--fx:50%;--fy:48%"></div>
+              <div class="product-card__body"><span class="product-card__category">Collares · Diamante</span>
+                <h3 class="product-card__title">Collar Diamante en Oro</h3><span class="product-card__price">125,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=collar-diamante">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Collar Diamante en Oro al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="collar-esmeralda" data-kind="joya" data-category="collares"
+              data-subcategory="collares" data-material="oro" data-stone="esmeralda" data-color="dorado"
+              data-collection="" data-set="false" data-price="135" data-name="Collar Esmeralda en Oro"
+              data-image="assets/img/productos/collar-esmeralda.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Esmeralda</span><img
+                  src="assets/img/productos/collar-esmeralda.jpg" alt="Collar Esmeralda en Oro" loading="lazy"
+                  style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Collares · Esmeralda</span>
+                <h3 class="product-card__title">Collar Esmeralda en Oro</h3><span class="product-card__price">135,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=collar-esmeralda">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Collar Esmeralda en Oro al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="collar-flornegra" data-kind="joya" data-category="collares"
+              data-subcategory="collares" data-material="oro" data-stone="ninguna" data-color="negro" data-collection=""
+              data-set="false" data-price="105" data-name="Collar Flor Negra en Oro"
+              data-image="assets/img/productos/collar-flornegra.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Oro</span><img
+                  src="assets/img/productos/collar-flornegra.jpg" alt="Collar Flor Negra en Oro" loading="lazy"
+                  style="--fx:50%;--fy:47%"></div>
+              <div class="product-card__body"><span class="product-card__category">Collares</span>
+                <h3 class="product-card__title">Collar Flor Negra en Oro</h3><span class="product-card__price">105,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=collar-flornegra">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Collar Flor Negra en Oro al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="collar-diamante-lunaestrella" data-kind="joya"
+              data-category="collares" data-subcategory="collares" data-material="oro" data-stone="diamante"
+              data-color="dorado" data-collection="" data-set="false" data-price="135"
+              data-name="Collar Luna y Estrella" data-image="assets/img/productos/collar-diamante-lunaestrella.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Diamante</span><img
+                  src="assets/img/productos/collar-diamante-lunaestrella.jpg" alt="Collar Luna y Estrella"
+                  loading="lazy" style="--fx:50%;--fy:48%"></div>
+              <div class="product-card__body"><span class="product-card__category">Collares · Diamante</span>
+                <h3 class="product-card__title">Collar Luna y Estrella</h3><span class="product-card__price">135,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=collar-diamante-lunaestrella">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Collar Luna y Estrella al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="collar-oro-rombominimalista" data-kind="joya"
+              data-category="collares" data-subcategory="collares" data-material="oro" data-stone="ninguna"
+              data-color="dorado" data-collection="" data-set="false" data-price="110"
+              data-name="Collar Oro Rombo Minimalista" data-image="assets/img/productos/collar-oro-rombo-minimal.png">
+              <div class="product-card__media"><span class="badge badge--accent">Oro</span><img
+                  src="assets/img/productos/collar-oro-rombo-minimal.png" alt="Collar Oro Rombo Minimalista"
+                  loading="lazy" style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Collares</span>
+                <h3 class="product-card__title">Collar Oro Rombo Minimalista</h3><span
+                  class="product-card__price">110,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=collar-oro-rombominimalista">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Collar Oro Rombo Minimalista al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="collar-diamnteperla" data-kind="joya" data-category="collares"
+              data-subcategory="collares" data-material="oro" data-stone="perla" data-color="dorado" data-collection=""
+              data-set="false" data-price="105" data-name="Collar Perla y Diamante"
+              data-image="assets/img/productos/collar-diamnteperla.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Perla</span><img
+                  src="assets/img/productos/collar-diamnteperla.jpg" alt="Collar Perla y Diamante" loading="lazy"
+                  style="--fx:50%;--fy:48%"></div>
+              <div class="product-card__body"><span class="product-card__category">Collares · Perla</span>
+                <h3 class="product-card__title">Collar Perla y Diamante</h3><span class="product-card__price">105,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=collar-diamnteperla">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Collar Perla y Diamante al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="collar-productodetalle" data-kind="joya" data-category="collares"
+              data-subcategory="collares" data-material="oro" data-stone="ninguna" data-color="dorado"
+              data-collection="" data-set="false" data-price="135" data-name="Collar Rubí Minimalista"
+              data-image="assets/img/productos/collar-productodetalle.png">
+              <div class="product-card__media"><span class="badge badge--accent">Oro</span><img
+                  src="assets/img/productos/collar-productodetalle.png" alt="Collar Rubí Minimalista" loading="lazy"
+                  style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Collares</span>
+                <h3 class="product-card__title">Collar Rubí Minimalista</h3><span class="product-card__price">135,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=collar-productodetalle">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Collar Rubí Minimalista al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="collar-zafiro" data-kind="joya" data-category="collares"
+              data-subcategory="collares" data-material="oro" data-stone="zafiro" data-color="dorado" data-collection=""
+              data-set="false" data-price="130" data-name="Collar Zafiro en Oro"
+              data-image="assets/img/productos/collar-zafiro.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Zafiro</span><img
+                  src="assets/img/productos/collar-zafiro.jpg" alt="Collar Zafiro en Oro" loading="lazy"
+                  style="--fx:50%;--fy:47%"></div>
+              <div class="product-card__body"><span class="product-card__category">Collares · Zafiro</span>
+                <h3 class="product-card__title">Collar Zafiro en Oro</h3><span class="product-card__price">130,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link" href="producto.html?prod=collar-zafiro">Ver
+                    detalles</a><button class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Collar Zafiro en Oro al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccionflorar-pendientes-rosas" data-kind="joya"
+              data-category="pendientes" data-subcategory="pendientes" data-material="oro" data-stone="rubi"
+              data-color="rosa" data-collection="floral-rubi" data-set="false" data-price="100"
+              data-name="Pendientes Floral Rosas" data-image="assets/img/colecciones/floral-pendientes-rosas.jpg">
+              <div class="product-card__media"><span class="badge badge--floral">Colección Floral</span><img
+                  src="assets/img/colecciones/floral-pendientes-rosas.jpg" alt="Pendientes Floral Rosas" loading="lazy"
+                  style="--fx:49%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Pendientes · Rubí</span>
+                <h3 class="product-card__title">Pendientes Floral Rosas</h3><span class="product-card__price">100,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccionflorar-pendientes-rosas">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Pendientes Floral Rosas al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccionflorar-pendientes" data-kind="joya"
+              data-category="pendientes" data-subcategory="pendientes" data-material="oro" data-stone="rubi"
+              data-color="dorado" data-collection="floral-rubi" data-set="false" data-price="90"
+              data-name="Pendientes Floral Rubí" data-image="assets/img/colecciones/floral-pendientes.jpg">
+              <div class="product-card__media"><span class="badge badge--floral">Colección Floral</span><img
+                  src="assets/img/colecciones/floral-pendientes.jpg" alt="Pendientes Floral Rubí" loading="lazy"
+                  style="--fx:49%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Pendientes · Rubí</span>
+                <h3 class="product-card__title">Pendientes Floral Rubí</h3><span class="product-card__price">90,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccionflorar-pendientes">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Pendientes Floral Rubí al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="pendiente-plata-diamante-corazonminimal" data-kind="joya"
+              data-category="pendientes" data-subcategory="pendientes" data-material="plata" data-stone="diamante"
+              data-color="plateado" data-collection="" data-set="false" data-price="110"
+              data-name="Pendientes Corazón Minimalista" data-image="assets/img/productos/pendientes-plata-corazon.png">
+              <div class="product-card__media"><span class="badge badge--stone">Diamante</span><img
+                  src="assets/img/productos/pendientes-plata-corazon.png" alt="Pendientes Corazón Minimalista"
+                  loading="lazy" style="--fx:50%;--fy:32%"></div>
+              <div class="product-card__body"><span class="product-card__category">Pendientes · Diamante</span>
+                <h3 class="product-card__title">Pendientes Corazón Minimalista</h3><span
+                  class="product-card__price">110,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=pendiente-plata-diamante-corazonminimal">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Pendientes Corazón Minimalista al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="pendientes-negros-diamante-corazon" data-kind="joya"
+              data-category="pendientes" data-subcategory="pendientes" data-material="oro" data-stone="diamante"
+              data-color="negro" data-collection="" data-set="false" data-price="110"
+              data-name="Pendientes Corazón Negro"
+              data-image="assets/img/productos/pendientes-negros-diamante-corazon.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Diamante</span><img
+                  src="assets/img/productos/pendientes-negros-diamante-corazon.jpg" alt="Pendientes Corazón Negro"
+                  loading="lazy" style="--fx:50%;--fy:47%"></div>
+              <div class="product-card__body"><span class="product-card__category">Pendientes · Diamante</span>
+                <h3 class="product-card__title">Pendientes Corazón Negro</h3><span class="product-card__price">110,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=pendientes-negros-diamante-corazon">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Pendientes Corazón Negro al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="pendiete-esmeralda" data-kind="joya" data-category="pendientes"
+              data-subcategory="pendientes" data-material="oro" data-stone="esmeralda" data-color="dorado"
+              data-collection="" data-set="false" data-price="105" data-name="Pendientes Esmeralda en Oro"
+              data-image="assets/img/productos/pendientes-pendiete-esmeralda.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Esmeralda</span><img
+                  src="assets/img/productos/pendientes-pendiete-esmeralda.jpg" alt="Pendientes Esmeralda en Oro"
+                  loading="lazy" style="--fx:39%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Pendientes · Esmeralda</span>
+                <h3 class="product-card__title">Pendientes Esmeralda en Oro</h3><span class="product-card__price">105,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=pendiete-esmeralda">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Pendientes Esmeralda en Oro al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="pendiente-delunas-zafiro-diamante-oro" data-kind="joya"
+              data-category="pendientes" data-subcategory="pendientes" data-material="oro" data-stone="zafiro"
+              data-color="dorado" data-collection="" data-set="false" data-price="100"
+              data-name="Pendientes Luna, Zafiro y Diamante"
+              data-image="assets/img/productos/pendientes-luna-plata.png">
+              <div class="product-card__media"><span class="badge badge--stone">Zafiro</span><img
+                  src="assets/img/productos/pendientes-luna-plata.png" alt="Pendientes Luna, Zafiro y Diamante"
+                  loading="lazy" style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Pendientes · Zafiro</span>
+                <h3 class="product-card__title">Pendientes Luna, Zafiro y Diamante</h3><span
+                  class="product-card__price">100,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=pendiente-delunas-zafiro-diamante-oro">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Pendientes Luna, Zafiro y Diamante al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="pendientes-negros-lagrima-hojas" data-kind="joya"
+              data-category="pendientes" data-subcategory="pendientes" data-material="oro" data-stone="ninguna"
+              data-color="negro" data-collection="" data-set="false" data-price="75"
+              data-name="Pendientes Lágrima Negra"
+              data-image="assets/img/productos/pendientes-negros-lagrima-hojas.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Oro</span><img
+                  src="assets/img/productos/pendientes-negros-lagrima-hojas.jpg" alt="Pendientes Lágrima Negra"
+                  loading="lazy" style="--fx:50%;--fy:0%"></div>
+              <div class="product-card__body"><span class="product-card__category">Pendientes</span>
+                <h3 class="product-card__title">Pendientes Lágrima Negra</h3><span class="product-card__price">75,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=pendientes-negros-lagrima-hojas">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Pendientes Lágrima Negra al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="pendientes-oro-configuritaspez-rosa" data-kind="joya"
+              data-category="pendientes" data-subcategory="pendientes" data-material="oro" data-stone="ninguna"
+              data-color="rosa" data-collection="" data-set="false" data-price="85"
+              data-name="Pendientes Oro con Piedra Rosa"
+              data-image="assets/img/productos/pendientes-oro-configuritaspez-rosa.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Oro</span><img
+                  src="assets/img/productos/pendientes-oro-configuritaspez-rosa.jpg"
+                  alt="Pendientes Oro con Piedra Rosa" loading="lazy" style="--fx:50%;--fy:100%"></div>
+              <div class="product-card__body"><span class="product-card__category">Pendientes</span>
+                <h3 class="product-card__title">Pendientes Oro con Piedra Rosa</h3><span
+                  class="product-card__price">85,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=pendientes-oro-configuritaspez-rosa">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Pendientes Oro con Piedra Rosa al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="pendiente-zafiro" data-kind="joya" data-category="pendientes"
+              data-subcategory="pendientes" data-material="oro" data-stone="zafiro" data-color="dorado"
+              data-collection="" data-set="false" data-price="100" data-name="Pendientes Zafiro en Oro"
+              data-image="assets/img/productos/pendientes-pendiente-zafiro.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Zafiro</span><img
+                  src="assets/img/productos/pendientes-pendiente-zafiro.jpg" alt="Pendientes Zafiro en Oro"
+                  loading="lazy" style="--fx:50%;--fy:37%"></div>
+              <div class="product-card__body"><span class="product-card__category">Pendientes · Zafiro</span>
+                <h3 class="product-card__title">Pendientes Zafiro en Oro</h3><span class="product-card__price">100,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=pendiente-zafiro">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Pendientes Zafiro en Oro al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccionflorar-brazaletedecortaivo-hojas" data-kind="joya"
+              data-category="pulseras" data-subcategory="pulseras" data-material="oro" data-stone="rubi"
+              data-color="dorado" data-collection="floral-rubi" data-set="false" data-price="110"
+              data-name="Brazalete Decorativo de Hojas"
+              data-image="assets/img/colecciones/floral-brazaletedecortaivo-hojas.jpg">
+              <div class="product-card__media"><span class="badge badge--floral">Colección Floral</span><img
+                  src="assets/img/colecciones/floral-brazaletedecortaivo-hojas.jpg" alt="Brazalete Decorativo de Hojas"
+                  loading="lazy" style="--fx:50%;--fy:48%"></div>
+              <div class="product-card__body"><span class="product-card__category">Pulseras · Rubí</span>
+                <h3 class="product-card__title">Brazalete Decorativo de Hojas</h3><span
+                  class="product-card__price">110,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccionflorar-brazaletedecortaivo-hojas">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Brazalete Decorativo de Hojas al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccionflorar-brazaletedecorativo-rosas" data-kind="joya"
+              data-category="pulseras" data-subcategory="pulseras" data-material="oro" data-stone="rubi"
+              data-color="rosa" data-collection="floral-rubi" data-set="false" data-price="105"
+              data-name="Brazalete Decorativo de Rosas"
+              data-image="assets/img/colecciones/floral-brazaletedecorativo-rosas.jpg">
+              <div class="product-card__media"><span class="badge badge--floral">Colección Floral</span><img
+                  src="assets/img/colecciones/floral-brazaletedecorativo-rosas.jpg" alt="Brazalete Decorativo de Rosas"
+                  loading="lazy" style="--fx:47%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Pulseras · Rubí</span>
+                <h3 class="product-card__title">Brazalete Decorativo de Rosas</h3><span
+                  class="product-card__price">105,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccionflorar-brazaletedecorativo-rosas">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Brazalete Decorativo de Rosas al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccionflorar-brazalete" data-kind="joya" data-category="pulseras"
+              data-subcategory="pulseras" data-material="oro" data-stone="rubi" data-color="dorado"
+              data-collection="floral-rubi" data-set="false" data-price="110" data-name="Brazalete Floral Rubí"
+              data-image="assets/img/colecciones/floral-brazalete.jpg">
+              <div class="product-card__media"><span class="badge badge--floral">Colección Floral</span><img
+                  src="assets/img/colecciones/floral-brazalete.jpg" alt="Brazalete Floral Rubí" loading="lazy"
+                  style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Pulseras · Rubí</span>
+                <h3 class="product-card__title">Brazalete Floral Rubí</h3><span class="product-card__price">110,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccionflorar-brazalete">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Brazalete Floral Rubí al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccionflorar-brazalete-plata" data-kind="joya"
+              data-category="pulseras" data-subcategory="pulseras" data-material="plata" data-stone="rubi"
+              data-color="plateado" data-collection="floral-rubi" data-set="false" data-price="110"
+              data-name="Brazalete Floral en Plata" data-image="assets/img/colecciones/floral-brazalete-plata.jpg">
+              <div class="product-card__media"><span class="badge badge--floral">Colección Floral</span><img
+                  src="assets/img/colecciones/floral-brazalete-plata.jpg" alt="Brazalete Floral en Plata" loading="lazy"
+                  style="--fx:56%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Pulseras · Rubí</span>
+                <h3 class="product-card__title">Brazalete Floral en Plata</h3><span class="product-card__price">110,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccionflorar-brazalete-plata">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Brazalete Floral en Plata al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccionflorar-pulsera-rubi" data-kind="joya"
+              data-category="pulseras" data-subcategory="pulseras" data-material="oro" data-stone="rubi"
+              data-color="dorado" data-collection="floral-rubi" data-set="false" data-price="108"
+              data-name="Pulsera Floral Rubí" data-image="assets/img/colecciones/floral-pulsera-rubi.jpg">
+              <div class="product-card__media"><span class="badge badge--floral">Colección Floral</span><img
+                  src="assets/img/colecciones/floral-pulsera-rubi.jpg" alt="Pulsera Floral Rubí" loading="lazy"
+                  style="--fx:47%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Pulseras · Rubí</span>
+                <h3 class="product-card__title">Pulsera Floral Rubí</h3><span class="product-card__price">108,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccionflorar-pulsera-rubi">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Pulsera Floral Rubí al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccionflorar-pulsera-rubi-esmeralda" data-kind="joya"
+              data-category="pulseras" data-subcategory="pulseras" data-material="oro" data-stone="rubi"
+              data-color="dorado" data-collection="floral-rubi" data-set="false" data-price="118"
+              data-name="Pulsera Floral Rubí y Esmeralda"
+              data-image="assets/img/colecciones/floral-pulsera-rubi-esmeralda.jpg">
+              <div class="product-card__media"><span class="badge badge--floral">Colección Floral</span><img
+                  src="assets/img/colecciones/floral-pulsera-rubi-esmeralda.jpg" alt="Pulsera Floral Rubí y Esmeralda"
+                  loading="lazy" style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Pulseras · Rubí</span>
+                <h3 class="product-card__title">Pulsera Floral Rubí y Esmeralda</h3><span
+                  class="product-card__price">118,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccionflorar-pulsera-rubi-esmeralda">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Pulsera Floral Rubí y Esmeralda al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="brazalete-diamante-nacaradoflor-rosaclaro" data-kind="joya"
+              data-category="pulseras" data-subcategory="pulseras" data-material="oro" data-stone="diamante"
+              data-color="rosa" data-collection="" data-set="false" data-price="98"
+              data-name="Brazalete Diamante y Nácar Rosa"
+              data-image="assets/img/productos/pulsera-brazalete-diamante-nacaradoflor-rosaclaro.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Diamante</span><img
+                  src="assets/img/productos/pulsera-brazalete-diamante-nacaradoflor-rosaclaro.jpg"
+                  alt="Brazalete Diamante y Nácar Rosa" loading="lazy" style="--fx:49%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Pulseras · Diamante</span>
+                <h3 class="product-card__title">Brazalete Diamante y Nácar Rosa</h3><span
+                  class="product-card__price">98,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=brazalete-diamante-nacaradoflor-rosaclaro">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Brazalete Diamante y Nácar Rosa al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="brazalete-esmeralda" data-kind="joya" data-category="pulseras"
+              data-subcategory="pulseras" data-material="oro" data-stone="esmeralda" data-color="dorado"
+              data-collection="" data-set="false" data-price="100" data-name="Brazalete Esmeralda en Oro"
+              data-image="assets/img/productos/pulsera-brazalete-esmeralda.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Esmeralda</span><img
+                  src="assets/img/productos/pulsera-brazalete-esmeralda.jpg" alt="Brazalete Esmeralda en Oro"
+                  loading="lazy" style="--fx:50%;--fy:49%"></div>
+              <div class="product-card__body"><span class="product-card__category">Pulseras · Esmeralda</span>
+                <h3 class="product-card__title">Brazalete Esmeralda en Oro</h3><span class="product-card__price">100,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=brazalete-esmeralda">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Brazalete Esmeralda en Oro al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="brazalete-orodiamanterubi-2" data-kind="joya"
+              data-category="pulseras" data-subcategory="pulseras" data-material="oro" data-stone="rubi"
+              data-color="dorado" data-collection="" data-set="false" data-price="115"
+              data-name="Brazalete Oro, Rubí y Diamante"
+              data-image="assets/img/productos/pulsera-brazalete-orodiamanterubi-2.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Rubí</span><img
+                  src="assets/img/productos/pulsera-brazalete-orodiamanterubi-2.jpg"
+                  alt="Brazalete Oro, Rubí y Diamante" loading="lazy" style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Pulseras · Rubí</span>
+                <h3 class="product-card__title">Brazalete Oro, Rubí y Diamante</h3><span
+                  class="product-card__price">115,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=brazalete-orodiamanterubi-2">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Brazalete Oro, Rubí y Diamante al carrito">Añadir
+                    al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="brazalete-plata-diamenterubi" data-kind="joya"
+              data-category="pulseras" data-subcategory="pulseras" data-material="plata" data-stone="rubi"
+              data-color="plateado" data-collection="" data-set="false" data-price="110"
+              data-name="Brazalete Plata con Rubí" data-image="assets/img/productos/brazalete-plata-rubi.png">
+              <div class="product-card__media"><span class="badge badge--stone">Rubí</span><img
+                  src="assets/img/productos/brazalete-plata-rubi.png" alt="Brazalete Plata con Rubí" loading="lazy"
+                  style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Pulseras · Rubí</span>
+                <h3 class="product-card__title">Brazalete Plata con Rubí</h3><span class="product-card__price">110,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=brazalete-plata-diamenterubi">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Brazalete Plata con Rubí al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="brazalete-zafiro-plata" data-kind="joya" data-category="pulseras"
+              data-subcategory="pulseras" data-material="plata" data-stone="zafiro" data-color="plateado"
+              data-collection="" data-set="false" data-price="95" data-name="Brazalete Zafiro en Plata"
+              data-image="assets/img/productos/pulsera-brazalete-zafiro-plata.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Zafiro</span><img
+                  src="assets/img/productos/pulsera-brazalete-zafiro-plata.jpg" alt="Brazalete Zafiro en Plata"
+                  loading="lazy" style="--fx:61%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Pulseras · Zafiro</span>
+                <h3 class="product-card__title">Brazalete Zafiro en Plata</h3><span class="product-card__price">95,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=brazalete-zafiro-plata">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Brazalete Zafiro en Plata al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="pulsera-esmeralda-fantasy" data-kind="joya" data-category="pulseras"
+              data-subcategory="pulseras" data-material="oro" data-stone="esmeralda" data-color="dorado"
+              data-collection="" data-set="false" data-price="115" data-name="Pulsera Fantasy con Esmeralda"
+              data-image="assets/img/productos/pulsera-esmeralda-fantasy.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Esmeralda</span><img
+                  src="assets/img/productos/pulsera-esmeralda-fantasy.jpg" alt="Pulsera Fantasy con Esmeralda"
+                  loading="lazy" style="--fx:0%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Pulseras · Esmeralda</span>
+                <h3 class="product-card__title">Pulsera Fantasy con Esmeralda</h3><span
+                  class="product-card__price">115,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=pulsera-esmeralda-fantasy">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Pulsera Fantasy con Esmeralda al carrito">Añadir
+                    al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="pulsera-oro-flor-nacarada" data-kind="joya" data-category="pulseras"
+              data-subcategory="pulseras" data-material="oro" data-stone="perla" data-color="dorado" data-collection=""
+              data-set="false" data-price="80" data-name="Pulsera Oro Flor Nacarada"
+              data-image="assets/img/productos/pulsera-oro-flor-nacarada.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Perla</span><img
+                  src="assets/img/productos/pulsera-oro-flor-nacarada.jpg" alt="Pulsera Oro Flor Nacarada"
+                  loading="lazy" style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Pulseras · Perla</span>
+                <h3 class="product-card__title">Pulsera Oro Flor Nacarada</h3><span class="product-card__price">80,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=pulsera-oro-flor-nacarada">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Pulsera Oro Flor Nacarada al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="pulsera-zafiro" data-kind="joya" data-category="pulseras"
+              data-subcategory="pulseras" data-material="oro" data-stone="zafiro" data-color="dorado" data-collection=""
+              data-set="false" data-price="95" data-name="Pulsera Zafiro en Oro"
+              data-image="assets/img/productos/pulsera-zafiro.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Zafiro</span><img
+                  src="assets/img/productos/pulsera-zafiro.jpg" alt="Pulsera Zafiro en Oro" loading="lazy"
+                  style="--fx:50%;--fy:47%"></div>
+              <div class="product-card__body"><span class="product-card__category">Pulseras · Zafiro</span>
+                <h3 class="product-card__title">Pulsera Zafiro en Oro</h3><span class="product-card__price">95,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link" href="producto.html?prod=pulsera-zafiro">Ver
+                    detalles</a><button class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Pulsera Zafiro en Oro al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccionflorar-conjunto-rubi" data-kind="joya"
+              data-category="conjuntos" data-subcategory="conjuntos" data-material="oro" data-stone="rubi"
+              data-color="dorado" data-collection="floral-rubi" data-set="true" data-price="255"
+              data-name="Conjunto Floral Rubí" data-image="assets/img/colecciones/floral-conjunto-rubi.jpg">
+              <div class="product-card__media"><span class="badge badge--floral">Colección Floral</span><img
+                  src="assets/img/colecciones/floral-conjunto-rubi.jpg" alt="Conjunto Floral Rubí" loading="lazy"
+                  style="--fx:0%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Conjuntos · Rubí</span>
+                <h3 class="product-card__title">Conjunto Floral Rubí</h3><span class="product-card__price">255,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccionflorar-conjunto-rubi">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Conjunto Floral Rubí al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccionflorar-conjunto-rubi-perlas-plata" data-kind="joya"
+              data-category="conjuntos" data-subcategory="conjuntos" data-material="plata" data-stone="rubi"
+              data-color="plateado" data-collection="floral-rubi" data-set="true" data-price="240"
+              data-name="Conjunto Floral Rubí y Perlas"
+              data-image="assets/img/colecciones/floral-conjunto-rubi-perlas-plata.jpg">
+              <div class="product-card__media"><span class="badge badge--floral">Colección Floral</span><img
+                  src="assets/img/colecciones/floral-conjunto-rubi-perlas-plata.jpg" alt="Conjunto Floral Rubí y Perlas"
+                  loading="lazy" style="--fx:50%;--fy:42%"></div>
+              <div class="product-card__body"><span class="product-card__category">Conjuntos · Rubí</span>
+                <h3 class="product-card__title">Conjunto Floral Rubí y Perlas</h3><span
+                  class="product-card__price">240,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccionflorar-conjunto-rubi-perlas-plata">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Conjunto Floral Rubí y Perlas al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccion-conjunto-esmeralda" data-kind="joya"
+              data-category="conjuntos" data-subcategory="conjuntos" data-material="oro" data-stone="esmeralda"
+              data-color="dorado" data-collection="conjuntos" data-set="true" data-price="240"
+              data-name="Conjunto Esmeralda" data-image="assets/img/colecciones/conjunto-esmeralda.jpg">
+              <div class="product-card__media"><span class="badge badge--set">Conjunto</span><img
+                  src="assets/img/colecciones/conjunto-esmeralda.jpg" alt="Conjunto Esmeralda" loading="lazy"
+                  style="--fx:50%;--fy:48%"></div>
+              <div class="product-card__body"><span class="product-card__category">Conjuntos · Esmeralda</span>
+                <h3 class="product-card__title">Conjunto Esmeralda</h3><span class="product-card__price">240,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccion-conjunto-esmeralda">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Conjunto Esmeralda al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccion-conjunto-esmeralda2" data-kind="joya"
+              data-category="conjuntos" data-subcategory="conjuntos" data-material="oro" data-stone="esmeralda"
+              data-color="dorado" data-collection="conjuntos" data-set="true" data-price="240"
+              data-name="Conjunto Esmeralda Dúo" data-image="assets/img/colecciones/conjunto-esmeralda2.jpg">
+              <div class="product-card__media"><span class="badge badge--set">Conjunto</span><img
+                  src="assets/img/colecciones/conjunto-esmeralda2.jpg" alt="Conjunto Esmeralda Dúo" loading="lazy"
+                  style="--fx:47%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Conjuntos · Esmeralda</span>
+                <h3 class="product-card__title">Conjunto Esmeralda Dúo</h3><span class="product-card__price">240,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccion-conjunto-esmeralda2">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Conjunto Esmeralda Dúo al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccion-conjunto-brazalete-anillo-floral-esmeralda-piedra-rosa"
+              data-kind="joya" data-category="conjuntos" data-subcategory="conjuntos" data-material="oro"
+              data-stone="esmeralda" data-color="rosa" data-collection="conjuntos" data-set="true" data-price="255"
+              data-name="Conjunto Floral Esmeralda"
+              data-image="assets/img/colecciones/conjunto-brazalete-anillo-floral-esmeralda-piedra-rosa.jpg">
+              <div class="product-card__media"><span class="badge badge--set">Conjunto</span><img
+                  src="assets/img/colecciones/conjunto-brazalete-anillo-FormaFloral-esmeraldaConPiedraRosa.jpg"
+                  alt="Conjunto Floral Esmeralda" loading="lazy" style="--fx:50%;--fy:47%"></div>
+              <div class="product-card__body"><span class="product-card__category">Conjuntos · Esmeralda</span>
+                <h3 class="product-card__title">Conjunto Floral Esmeralda</h3><span class="product-card__price">255,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccion-conjunto-brazalete-anillo-floral-esmeralda-piedra-rosa">Ver
+                    detalles</a><button class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Conjunto Floral Esmeralda al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccion-conjunto-negras-diamante" data-kind="joya"
+              data-category="conjuntos" data-subcategory="conjuntos" data-material="oro" data-stone="diamante"
+              data-color="negro" data-collection="conjuntos" data-set="true" data-price="255"
+              data-name="Conjunto Negro con Diamantes" data-image="assets/img/colecciones/conjunto-negras-diamante.jpg">
+              <div class="product-card__media"><span class="badge badge--set">Conjunto</span><img
+                  src="assets/img/colecciones/conjunto-negras-diamante.jpg" alt="Conjunto Negro con Diamantes"
+                  loading="lazy" style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Conjuntos · Diamante</span>
+                <h3 class="product-card__title">Conjunto Negro con Diamantes</h3><span
+                  class="product-card__price">255,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccion-conjunto-negras-diamante">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Conjunto Negro con Diamantes al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccion-conjunto-oro-conjunto" data-kind="joya"
+              data-category="conjuntos" data-subcategory="conjuntos" data-material="oro" data-stone="ninguna"
+              data-color="dorado" data-collection="conjuntos" data-set="true" data-price="220"
+              data-name="Conjunto Oro Esencial" data-image="assets/img/colecciones/conjunto-oro-conjunto.png">
+              <div class="product-card__media"><span class="badge badge--set">Conjunto</span><img
+                  src="assets/img/colecciones/conjunto-oro-conjunto.png" alt="Conjunto Oro Esencial" loading="lazy"
+                  style="--fx:50%;--fy:49%"></div>
+              <div class="product-card__body"><span class="product-card__category">Conjuntos</span>
+                <h3 class="product-card__title">Conjunto Oro Esencial</h3><span class="product-card__price">220,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccion-conjunto-oro-conjunto">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Conjunto Oro Esencial al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccion-conjunto-oro-piedranegra" data-kind="joya"
+              data-category="conjuntos" data-subcategory="conjuntos" data-material="oro" data-stone="ninguna"
+              data-color="negro" data-collection="conjuntos" data-set="true" data-price="235"
+              data-name="Conjunto Oro y Piedra Negra" data-image="assets/img/colecciones/conjunto-oro-piedranegra.jpg">
+              <div class="product-card__media"><span class="badge badge--set">Conjunto</span><img
+                  src="assets/img/colecciones/conjunto-oro-piedranegra.jpg" alt="Conjunto Oro y Piedra Negra"
+                  loading="lazy" style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Conjuntos</span>
+                <h3 class="product-card__title">Conjunto Oro y Piedra Negra</h3><span class="product-card__price">235,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccion-conjunto-oro-piedranegra">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Conjunto Oro y Piedra Negra al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccion-conjunto-oro-rubi" data-kind="joya"
+              data-category="conjuntos" data-subcategory="conjuntos" data-material="oro" data-stone="rubi"
+              data-color="dorado" data-collection="conjuntos" data-set="true" data-price="255"
+              data-name="Conjunto Oro y Rubí" data-image="assets/img/colecciones/conjunto-oro-rubi.jpg">
+              <div class="product-card__media"><span class="badge badge--set">Conjunto</span><img
+                  src="assets/img/colecciones/conjunto-oro-rubi.jpg" alt="Conjunto Oro y Rubí" loading="lazy"
+                  style="--fx:50%;--fy:48%"></div>
+              <div class="product-card__body"><span class="product-card__category">Conjuntos · Rubí</span>
+                <h3 class="product-card__title">Conjunto Oro y Rubí</h3><span class="product-card__price">255,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccion-conjunto-oro-rubi">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Conjunto Oro y Rubí al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccion-conjunto-perlas-diamante" data-kind="joya"
+              data-category="conjuntos" data-subcategory="conjuntos" data-material="oro" data-stone="diamante"
+              data-color="dorado" data-collection="conjuntos" data-set="true" data-price="240"
+              data-name="Conjunto Perlas y Diamante" data-image="assets/img/colecciones/conjunto-perlas-diamante.jpg">
+              <div class="product-card__media"><span class="badge badge--set">Conjunto</span><img
+                  src="assets/img/colecciones/conjunto-perlas-diamante.jpg" alt="Conjunto Perlas y Diamante"
+                  loading="lazy" style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Conjuntos · Diamante</span>
+                <h3 class="product-card__title">Conjunto Perlas y Diamante</h3><span class="product-card__price">240,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccion-conjunto-perlas-diamante">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Conjunto Perlas y Diamante al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccion-conjunto-pulsera-reloj-diamante-piedranegra"
+              data-kind="joya" data-category="conjuntos" data-subcategory="conjuntos" data-material="oro"
+              data-stone="diamante" data-color="negro" data-collection="conjuntos" data-set="true" data-price="245"
+              data-name="Conjunto Pulsera y Reloj"
+              data-image="assets/img/colecciones/conjunto-pulsera-reloj-diamante-piedranegra.jpg">
+              <div class="product-card__media"><span class="badge badge--set">Conjunto</span><img
+                  src="assets/img/colecciones/conjunto-pulsera-reloj-diamante-piedranegra.jpg"
+                  alt="Conjunto Pulsera y Reloj" loading="lazy" style="--fx:50%;--fy:46%"></div>
+              <div class="product-card__body"><span class="product-card__category">Conjuntos · Diamante</span>
+                <h3 class="product-card__title">Conjunto Pulsera y Reloj</h3><span class="product-card__price">245,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccion-conjunto-pulsera-reloj-diamante-piedranegra">Ver
+                    detalles</a><button class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Conjunto Pulsera y Reloj al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="colleccion-conjunto-pulsera-reloj-zafiro" data-kind="joya"
+              data-category="conjuntos" data-subcategory="conjuntos" data-material="oro" data-stone="zafiro"
+              data-color="dorado" data-collection="conjuntos" data-set="true" data-price="245"
+              data-name="Conjunto Pulsera y Reloj Zafiro"
+              data-image="assets/img/colecciones/conjunto-pulsera-reloj-zafiro.jpg">
+              <div class="product-card__media"><span class="badge badge--set">Conjunto</span><img
+                  src="assets/img/colecciones/conjunto-pulsera-reloj-zafiro.jpg" alt="Conjunto Pulsera y Reloj Zafiro"
+                  loading="lazy" style="--fx:50%;--fy:49%"></div>
+              <div class="product-card__body"><span class="product-card__category">Conjuntos · Zafiro</span>
+                <h3 class="product-card__title">Conjunto Pulsera y Reloj Zafiro</h3><span
+                  class="product-card__price">245,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=colleccion-conjunto-pulsera-reloj-zafiro">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Conjunto Pulsera y Reloj Zafiro al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccion-conjunto-zafiro" data-kind="joya" data-category="conjuntos"
+              data-subcategory="conjuntos" data-material="oro" data-stone="zafiro" data-color="dorado"
+              data-collection="conjuntos" data-set="true" data-price="260" data-name="Conjunto Zafiro"
+              data-image="assets/img/colecciones/conjunto-zafiro.jpg">
+              <div class="product-card__media"><span class="badge badge--set">Conjunto</span><img
+                  src="assets/img/colecciones/conjunto-zafiro.jpg" alt="Conjunto Zafiro" loading="lazy"
+                  style="--fx:49%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Conjuntos · Zafiro</span>
+                <h3 class="product-card__title">Conjunto Zafiro</h3><span class="product-card__price">260,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccion-conjunto-zafiro">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Conjunto Zafiro al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccion-conjunto-zafiro-plata" data-kind="joya"
+              data-category="conjuntos" data-subcategory="conjuntos" data-material="plata" data-stone="zafiro"
+              data-color="plateado" data-collection="conjuntos" data-set="true" data-price="260"
+              data-name="Conjunto Zafiro en Plata" data-image="assets/img/colecciones/conjunto-zafiro-plata.jpg">
+              <div class="product-card__media"><span class="badge badge--set">Conjunto</span><img
+                  src="assets/img/colecciones/conjunto-zafiro-plata.jpg" alt="Conjunto Zafiro en Plata" loading="lazy"
+                  style="--fx:50%;--fy:48%"></div>
+              <div class="product-card__body"><span class="product-card__category">Conjuntos · Zafiro</span>
+                <h3 class="product-card__title">Conjunto Zafiro en Plata</h3><span class="product-card__price">260,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccion-conjunto-zafiro-plata">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Conjunto Zafiro en Plata al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="coleccion-conjunto-perlas" data-kind="joya" data-category="conjuntos"
+              data-subcategory="conjuntos" data-material="oro" data-stone="perla" data-color="dorado"
+              data-collection="conjuntos" data-set="true" data-price="220" data-name="Conjunto de Perlas Clásico"
+              data-image="assets/img/colecciones/conjunto-perlas.jpg">
+              <div class="product-card__media"><span class="badge badge--set">Conjunto</span><img
+                  src="assets/img/colecciones/conjunto-perlas.jpg" alt="Conjunto de Perlas Clásico" loading="lazy"
+                  style="--fx:50%;--fy:42%"></div>
+              <div class="product-card__body"><span class="product-card__category">Conjuntos · Perla</span>
+                <h3 class="product-card__title">Conjunto de Perlas Clásico</h3><span class="product-card__price">220,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=coleccion-conjunto-perlas">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Conjunto de Perlas Clásico al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-panuelo-blanco-diamante" data-kind="accesorio"
+              data-category="panuelos" data-subcategory="panuelos" data-material="mixto" data-stone="diamante"
+              data-color="blanco" data-collection="" data-set="false" data-price="79"
+              data-name="Pañuelo Blanco con Detalle Diamante"
+              data-image="assets/img/accesorios/panuelo-blanco-diamante.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Diamante</span><img
+                  src="assets/img/accesorios/panuelo-blanco-diamante.jpg" alt="Pañuelo Blanco con Detalle Diamante"
+                  loading="lazy" style="--fx:50%;--fy:44%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Pañuelos</span>
+                <h3 class="product-card__title">Pañuelo Blanco con Detalle Diamante</h3><span
+                  class="product-card__price">79,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-panuelo-blanco-diamante">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Pañuelo Blanco con Detalle Diamante al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-panuelo-rojo" data-kind="accesorio"
+              data-category="panuelos" data-subcategory="panuelos" data-material="mixto" data-stone="ninguna"
+              data-color="rojo" data-collection="" data-set="false" data-price="54" data-name="Pañuelo Rojo Clásico"
+              data-image="assets/img/accesorios/panuelo-rojo.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Seda</span><img
+                  src="assets/img/accesorios/panuelo-rojo.jpg" alt="Pañuelo Rojo Clásico" loading="lazy"
+                  style="--fx:50%;--fy:47%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Pañuelos</span>
+                <h3 class="product-card__title">Pañuelo Rojo Clásico</h3><span class="product-card__price">54,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-panuelo-rojo">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Pañuelo Rojo Clásico al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorio-panuelo-rojo" data-kind="accesorio"
+              data-category="panuelos" data-subcategory="panuelos" data-material="mixto" data-stone="ninguna"
+              data-color="rojo" data-collection="" data-set="false" data-price="59" data-name="Pañuelo Rojo de Seda"
+              data-image="assets/img/accesorios/panuelo-hero.png">
+              <div class="product-card__media"><span class="badge badge--accent">Seda</span><img
+                  src="assets/img/accesorios/panuelo-hero.png" alt="Pañuelo Rojo de Seda" loading="lazy"
+                  style="--fx:50%;--fy:44%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Pañuelos</span>
+                <h3 class="product-card__title">Pañuelo Rojo de Seda</h3><span class="product-card__price">59,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorio-panuelo-rojo">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Pañuelo Rojo de Seda al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorio-panuelo-rosablanco" data-kind="accesorio"
+              data-category="panuelos" data-subcategory="panuelos" data-material="mixto" data-stone="ninguna"
+              data-color="rosa" data-collection="" data-set="false" data-price="69" data-name="Pañuelo Rosa y Blanco"
+              data-image="assets/img/accesorios/panuelo-rosablanco.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Seda</span><img
+                  src="assets/img/accesorios/panuelo-rosablanco.jpg" alt="Pañuelo Rosa y Blanco" loading="lazy"
+                  style="--fx:50%;--fy:66%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Pañuelos</span>
+                <h3 class="product-card__title">Pañuelo Rosa y Blanco</h3><span class="product-card__price">69,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorio-panuelo-rosablanco">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Pañuelo Rosa y Blanco al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-panuelo-perlas" data-kind="accesorio"
+              data-category="panuelos" data-subcategory="panuelos" data-material="mixto" data-stone="perla"
+              data-color="mixto" data-collection="" data-set="false" data-price="54"
+              data-name="Pañuelo con Aplicación de Perlas" data-image="assets/img/accesorios/panuelo-perlas.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Perla</span><img
+                  src="assets/img/accesorios/panuelo-perlas.jpg" alt="Pañuelo con Aplicación de Perlas" loading="lazy"
+                  style="--fx:50%;--fy:42%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Pañuelos</span>
+                <h3 class="product-card__title">Pañuelo con Aplicación de Perlas</h3><span
+                  class="product-card__price">54,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-panuelo-perlas">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart
+                    aria-label="Añadir Pañuelo con Aplicación de Perlas al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorio-pelo" data-kind="accesorio" data-category="cabello"
+              data-subcategory="cabello" data-material="mixto" data-stone="ninguna" data-color="mixto"
+              data-collection="" data-set="false" data-price="39" data-name="Coletero Perla y Rubí"
+              data-image="assets/img/accesorios/cabello-hero.png">
+              <div class="product-card__media"><span class="badge badge--accent">Cabello</span><img
+                  src="assets/img/accesorios/cabello-hero.png" alt="Coletero Perla y Rubí" loading="lazy"
+                  style="--fx:50%;--fy:44%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Cabello</span>
+                <h3 class="product-card__title">Coletero Perla y Rubí</h3><span class="product-card__price">39,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link" href="producto.html?prod=accesorio-pelo">Ver
+                    detalles</a><button class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Coletero Perla y Rubí al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorio-pelo-diadema-floral" data-kind="accesorio"
+              data-category="cabello" data-subcategory="cabello" data-material="mixto" data-stone="ninguna"
+              data-color="mixto" data-collection="" data-set="false" data-price="74" data-name="Diadema Floral"
+              data-image="assets/img/accesorios/cabello-pelo-diadema-floral.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Cabello</span><img
+                  src="assets/img/accesorios/cabello-pelo-diadema-floral.jpg" alt="Diadema Floral" loading="lazy"
+                  style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Cabello</span>
+                <h3 class="product-card__title">Diadema Floral</h3><span class="product-card__price">74,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorio-pelo-diadema-floral">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Diadema Floral al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-cabello-diadema-hojas-rubi" data-kind="accesorio"
+              data-category="cabello" data-subcategory="cabello" data-material="mixto" data-stone="rubi"
+              data-color="mixto" data-collection="" data-set="false" data-price="59" data-name="Diadema Hojas con Rubí"
+              data-image="assets/img/accesorios/cabello-diadema-hojas-rubi.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Rubí</span><img
+                  src="assets/img/accesorios/cabello-diadema-hojas-rubi.jpg" alt="Diadema Hojas con Rubí" loading="lazy"
+                  style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Cabello</span>
+                <h3 class="product-card__title">Diadema Hojas con Rubí</h3><span class="product-card__price">59,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-cabello-diadema-hojas-rubi">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Diadema Hojas con Rubí al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-cabello-diadema-perlashojas" data-kind="accesorio"
+              data-category="cabello" data-subcategory="cabello" data-material="mixto" data-stone="perla"
+              data-color="mixto" data-collection="" data-set="false" data-price="54" data-name="Diadema Perlas y Hojas"
+              data-image="assets/img/accesorios/cabello-diadema-perlashojas.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Perla</span><img
+                  src="assets/img/accesorios/cabello-diadema-perlashojas.jpg" alt="Diadema Perlas y Hojas"
+                  loading="lazy" style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Cabello</span>
+                <h3 class="product-card__title">Diadema Perlas y Hojas</h3><span class="product-card__price">54,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-cabello-diadema-perlashojas">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Diadema Perlas y Hojas al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorio-pelo-diadema-zafiro" data-kind="accesorio"
+              data-category="cabello" data-subcategory="cabello" data-material="mixto" data-stone="zafiro"
+              data-color="mixto" data-collection="" data-set="false" data-price="79" data-name="Diadema Zafiro"
+              data-image="assets/img/accesorios/cabello-pelo-diadema-zafiro.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Zafiro</span><img
+                  src="assets/img/accesorios/cabello-pelo-diadema-zafiro.jpg" alt="Diadema Zafiro" loading="lazy"
+                  style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Cabello</span>
+                <h3 class="product-card__title">Diadema Zafiro</h3><span class="product-card__price">79,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorio-pelo-diadema-zafiro">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Diadema Zafiro al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-cabello-orquilla-flor" data-kind="accesorio"
+              data-category="cabello" data-subcategory="cabello" data-material="mixto" data-stone="ninguna"
+              data-color="mixto" data-collection="" data-set="false" data-price="49" data-name="Horquilla Floral"
+              data-image="assets/img/accesorios/cabello-orquilla-flor.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Cabello</span><img
+                  src="assets/img/accesorios/cabello-orquilla-flor.jpg" alt="Horquilla Floral" loading="lazy"
+                  style="--fx:50%;--fy:47%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Cabello</span>
+                <h3 class="product-card__title">Horquilla Floral</h3><span class="product-card__price">49,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-cabello-orquilla-flor">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Horquilla Floral al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-cabello-orquillas-perlasdiamante" data-kind="accesorio"
+              data-category="cabello" data-subcategory="cabello" data-material="mixto" data-stone="diamante"
+              data-color="mixto" data-collection="" data-set="false" data-price="79"
+              data-name="Horquillas Perlas y Diamante"
+              data-image="assets/img/accesorios/cabello-orquillas-perlasdiamante.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Diamante</span><img
+                  src="assets/img/accesorios/cabello-orquillas-perlasdiamante.jpg" alt="Horquillas Perlas y Diamante"
+                  loading="lazy" style="--fx:50%;--fy:48%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Cabello</span>
+                <h3 class="product-card__title">Horquillas Perlas y Diamante</h3><span class="product-card__price">79,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-cabello-orquillas-perlasdiamante">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Horquillas Perlas y Diamante al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorio-pelo-peinenta-negra" data-kind="accesorio"
+              data-category="cabello" data-subcategory="cabello" data-material="mixto" data-stone="ninguna"
+              data-color="negro" data-collection="" data-set="false" data-price="44" data-name="Peineta Negra"
+              data-image="assets/img/accesorios/cabello-pelo-peinenta-negra.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Cabello</span><img
+                  src="assets/img/accesorios/cabello-pelo-peinenta-negra.jpg" alt="Peineta Negra" loading="lazy"
+                  style="--fx:50%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Cabello</span>
+                <h3 class="product-card__title">Peineta Negra</h3><span class="product-card__price">44,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorio-pelo-peinenta-negra">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Peineta Negra al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-cabello-peineta-orodiamante" data-kind="accesorio"
+              data-category="cabello" data-subcategory="cabello" data-material="mixto" data-stone="diamante"
+              data-color="mixto" data-collection="" data-set="false" data-price="69" data-name="Peineta Oro y Diamante"
+              data-image="assets/img/accesorios/cabello-peineta-orodiamante.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Diamante</span><img
+                  src="assets/img/accesorios/cabello-peineta-orodiamante.jpg" alt="Peineta Oro y Diamante"
+                  loading="lazy" style="--fx:56%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Cabello</span>
+                <h3 class="product-card__title">Peineta Oro y Diamante</h3><span class="product-card__price">69,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-cabello-peineta-orodiamante">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Peineta Oro y Diamante al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-cabello-peineta-rubi" data-kind="accesorio"
+              data-category="cabello" data-subcategory="cabello" data-material="mixto" data-stone="rubi"
+              data-color="mixto" data-collection="" data-set="false" data-price="59" data-name="Peineta con Rubí"
+              data-image="assets/img/accesorios/cabello-peineta-rubi.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Rubí</span><img
+                  src="assets/img/accesorios/cabello-peineta-rubi.jpg" alt="Peineta con Rubí" loading="lazy"
+                  style="--fx:50%;--fy:48%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Cabello</span>
+                <h3 class="product-card__title">Peineta con Rubí</h3><span class="product-card__price">59,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-cabello-peineta-rubi">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Peineta con Rubí al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-cabello-conjunto-rubi" data-kind="accesorio"
+              data-category="cabello" data-subcategory="cabello" data-material="mixto" data-stone="rubi"
+              data-color="mixto" data-collection="" data-set="false" data-price="114" data-name="Set de Cabello Rubí"
+              data-image="assets/img/accesorios/cabello-conjunto-rubi.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Rubí</span><img
+                  src="assets/img/accesorios/cabello-conjunto-rubi.jpg" alt="Set de Cabello Rubí" loading="lazy"
+                  style="--fx:49%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Cabello</span>
+                <h3 class="product-card__title">Set de Cabello Rubí</h3><span class="product-card__price">114,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-cabello-conjunto-rubi">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Set de Cabello Rubí al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-bolso-mano-peueno-bordadoazul" data-kind="accesorio"
+              data-category="bolsos" data-subcategory="bolsos" data-material="mixto" data-stone="ninguna"
+              data-color="azul" data-collection="" data-set="false" data-price="89" data-name="Bolso Azul Bordado"
+              data-image="assets/img/accesorios/bolso-mano-peueno-bordadoazul.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Bolso</span><img
+                  src="assets/img/accesorios/bolso-mano-peueno-bordadoazul.jpg" alt="Bolso Azul Bordado" loading="lazy"
+                  style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Bolsos</span>
+                <h3 class="product-card__title">Bolso Azul Bordado</h3><span class="product-card__price">89,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-bolso-mano-peueno-bordadoazul">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Bolso Azul Bordado al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-bolso-mano-medio-blanco-bordado" data-kind="accesorio"
+              data-category="bolsos" data-subcategory="bolsos" data-material="mixto" data-stone="ninguna"
+              data-color="blanco" data-collection="" data-set="false" data-price="99" data-name="Bolso Blanco Bordado"
+              data-image="assets/img/accesorios/bolso-mano-medio-blanco-bordado.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Bolso</span><img
+                  src="assets/img/accesorios/bolso-mano-medio-blanco-bordado.jpg" alt="Bolso Blanco Bordado"
+                  loading="lazy" style="--fx:44%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Bolsos</span>
+                <h3 class="product-card__title">Bolso Blanco Bordado</h3><span class="product-card__price">99,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-bolso-mano-medio-blanco-bordado">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Bolso Blanco Bordado al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-bolso-cartera-medio-blancoazul-panuelo"
+              data-kind="accesorio" data-category="bolsos" data-subcategory="bolsos" data-material="mixto"
+              data-stone="ninguna" data-color="azul" data-collection="" data-set="false" data-price="104"
+              data-name="Bolso Blanco y Azul"
+              data-image="assets/img/accesorios/bolso-cartera-medio-blancoazul-panuelo.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Bolso</span><img
+                  src="assets/img/accesorios/bolso-cartera-medio-blancoazul-panuelo.jpg" alt="Bolso Blanco y Azul"
+                  loading="lazy" style="--fx:50%;--fy:47%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Bolsos</span>
+                <h3 class="product-card__title">Bolso Blanco y Azul</h3><span class="product-card__price">104,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-bolso-cartera-medio-blancoazul-panuelo">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Bolso Blanco y Azul al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-bolso-cartera-medio-cuero-negrorojo" data-kind="accesorio"
+              data-category="bolsos" data-subcategory="bolsos" data-material="mixto" data-stone="ninguna"
+              data-color="negro" data-collection="" data-set="false" data-price="99"
+              data-name="Bolso Cuero Negro y Rojo"
+              data-image="assets/img/accesorios/bolso-cartera-medio-cuero-negrorojo.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Bolso</span><img
+                  src="assets/img/accesorios/bolso-cartera-medio-cuero-negrorojo.jpg" alt="Bolso Cuero Negro y Rojo"
+                  loading="lazy" style="--fx:46%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Bolsos</span>
+                <h3 class="product-card__title">Bolso Cuero Negro y Rojo</h3><span class="product-card__price">99,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-bolso-cartera-medio-cuero-negrorojo">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Bolso Cuero Negro y Rojo al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-bolso-cartera-grande-negroblanco-lazo"
+              data-kind="accesorio" data-category="bolsos" data-subcategory="bolsos" data-material="mixto"
+              data-stone="ninguna" data-color="negro" data-collection="" data-set="false" data-price="104"
+              data-name="Bolso Grande Blanco y Negro"
+              data-image="assets/img/accesorios/bolso-cartera-grande-negroblanco-lazo.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Bolso</span><img
+                  src="assets/img/accesorios/bolso-cartera-grande-negroblanco-lazo.jpg"
+                  alt="Bolso Grande Blanco y Negro" loading="lazy" style="--fx:50%;--fy:48%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Bolsos</span>
+                <h3 class="product-card__title">Bolso Grande Blanco y Negro</h3><span class="product-card__price">104,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-bolso-cartera-grande-negroblanco-lazo">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Bolso Grande Blanco y Negro al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-bolso-cartera-media-marron" data-kind="accesorio"
+              data-category="bolsos" data-subcategory="bolsos" data-material="mixto" data-stone="ninguna"
+              data-color="marron" data-collection="" data-set="false" data-price="89" data-name="Bolso Mediano Marrón"
+              data-image="assets/img/accesorios/bolso-cartera-media-marron.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Bolso</span><img
+                  src="assets/img/accesorios/bolso-cartera-media-marron.jpg" alt="Bolso Mediano Marrón" loading="lazy"
+                  style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Bolsos</span>
+                <h3 class="product-card__title">Bolso Mediano Marrón</h3><span class="product-card__price">89,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-bolso-cartera-media-marron">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Bolso Mediano Marrón al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-bolso-cartera-media-marronblanco" data-kind="accesorio"
+              data-category="bolsos" data-subcategory="bolsos" data-material="mixto" data-stone="ninguna"
+              data-color="blanco" data-collection="" data-set="false" data-price="104"
+              data-name="Bolso Mediano Marrón y Blanco"
+              data-image="assets/img/accesorios/bolso-cartera-media-marronblanco.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Bolso</span><img
+                  src="assets/img/accesorios/bolso-cartera-media-marronblanco.jpg" alt="Bolso Mediano Marrón y Blanco"
+                  loading="lazy" style="--fx:0%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Bolsos</span>
+                <h3 class="product-card__title">Bolso Mediano Marrón y Blanco</h3><span
+                  class="product-card__price">104,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-bolso-cartera-media-marronblanco">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Bolso Mediano Marrón y Blanco al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-bolso-mano-pequeno-negro" data-kind="accesorio"
+              data-category="bolsos" data-subcategory="bolsos" data-material="mixto" data-stone="ninguna"
+              data-color="negro" data-collection="" data-set="false" data-price="99" data-name="Bolso Negro de Mano"
+              data-image="assets/img/accesorios/bolso-mano-pequeno-negro.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Bolso</span><img
+                  src="assets/img/accesorios/bolso-mano-pequeno-negro.jpg" alt="Bolso Negro de Mano" loading="lazy"
+                  style="--fx:50%;--fy:48%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Bolsos</span>
+                <h3 class="product-card__title">Bolso Negro de Mano</h3><span class="product-card__price">99,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-bolso-mano-pequeno-negro">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Bolso Negro de Mano al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-bolso-cartera-pequena-blanco-lazo" data-kind="accesorio"
+              data-category="bolsos" data-subcategory="bolsos" data-material="mixto" data-stone="ninguna"
+              data-color="blanco" data-collection="" data-set="false" data-price="94"
+              data-name="Bolso Pequeño Blanco con Lazo"
+              data-image="assets/img/accesorios/bolso-cartera-pequena-blanco-lazo.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Bolso</span><img
+                  src="assets/img/accesorios/bolso-cartera-pequena-blanco-lazo.jpg" alt="Bolso Pequeño Blanco con Lazo"
+                  loading="lazy" style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Bolsos</span>
+                <h3 class="product-card__title">Bolso Pequeño Blanco con Lazo</h3><span
+                  class="product-card__price">94,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-bolso-cartera-pequena-blanco-lazo">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Bolso Pequeño Blanco con Lazo al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-bolso-cartera-prquena-roja-bordadofloral"
+              data-kind="accesorio" data-category="bolsos" data-subcategory="bolsos" data-material="mixto"
+              data-stone="ninguna" data-color="mixto" data-collection="" data-set="false" data-price="119"
+              data-name="Bolso Rojo Bordado"
+              data-image="assets/img/accesorios/bolso-cartera-prquena-roja-bordadofloral.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Bolso</span><img
+                  src="assets/img/accesorios/bolso-cartera-prquena-roja-bordadofloral.jpg" alt="Bolso Rojo Bordado"
+                  loading="lazy" style="--fx:50%;--fy:47%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Bolsos</span>
+                <h3 class="product-card__title">Bolso Rojo Bordado</h3><span class="product-card__price">119,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-bolso-cartera-prquena-roja-bordadofloral">Ver
+                    detalles</a><button class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Bolso Rojo Bordado al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-bolso-demano-rojo-rubi" data-kind="accesorio"
+              data-category="bolsos" data-subcategory="bolsos" data-material="mixto" data-stone="rubi" data-color="rojo"
+              data-collection="" data-set="false" data-price="129" data-name="Bolso Rojo con Detalle Rubí"
+              data-image="assets/img/accesorios/bolso-demano-rojo-rubi.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Rubí</span><img
+                  src="assets/img/accesorios/bolso-demano-rojo-rubi.jpg" alt="Bolso Rojo con Detalle Rubí"
+                  loading="lazy" style="--fx:49%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Bolsos</span>
+                <h3 class="product-card__title">Bolso Rojo con Detalle Rubí</h3><span class="product-card__price">129,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-bolso-demano-rojo-rubi">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Bolso Rojo con Detalle Rubí al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-bolso-cartera-media-rojo-panuelo" data-kind="accesorio"
+              data-category="bolsos" data-subcategory="bolsos" data-material="mixto" data-stone="ninguna"
+              data-color="rojo" data-collection="" data-set="false" data-price="109" data-name="Bolso Rojo con Pañuelo"
+              data-image="assets/img/accesorios/bolso-cartera-media-rojo-panuelo.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Bolso</span><img
+                  src="assets/img/accesorios/bolso-cartera-media-rojo-panuelo.jpg" alt="Bolso Rojo con Pañuelo"
+                  loading="lazy" style="--fx:49%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Bolsos</span>
+                <h3 class="product-card__title">Bolso Rojo con Pañuelo</h3><span class="product-card__price">109,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-bolso-cartera-media-rojo-panuelo">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Bolso Rojo con Pañuelo al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesrorio-bolso-cartera-mediana-rosa-panuelo" data-kind="accesorio"
+              data-category="bolsos" data-subcategory="bolsos" data-material="mixto" data-stone="ninguna"
+              data-color="rosa" data-collection="" data-set="false" data-price="89" data-name="Bolso Rosa con Pañuelo"
+              data-image="assets/img/accesorios/bolso-cartera-mediana-rosa-panuelo.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Bolso</span><img
+                  src="assets/img/accesorios/bolso-cartera-mediana-rosa-panuelo.jpg" alt="Bolso Rosa con Pañuelo"
+                  loading="lazy" style="--fx:50%;--fy:47%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Bolsos</span>
+                <h3 class="product-card__title">Bolso Rosa con Pañuelo</h3><span class="product-card__price">89,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesrorio-bolso-cartera-mediana-rosa-panuelo">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Bolso Rosa con Pañuelo al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorio-bolso" data-kind="accesorio" data-category="bolsos"
+              data-subcategory="bolsos" data-material="mixto" data-stone="ninguna" data-color="mixto" data-collection=""
+              data-set="false" data-price="94" data-name="Bolso Rubí de Mano"
+              data-image="assets/img/accesorios/bolso-hero.png">
+              <div class="product-card__media"><span class="badge badge--accent">Bolso</span><img
+                  src="assets/img/accesorios/bolso-hero.png" alt="Bolso Rubí de Mano" loading="lazy"
+                  style="--fx:50%;--fy:42%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Bolsos</span>
+                <h3 class="product-card__title">Bolso Rubí de Mano</h3><span class="product-card__price">94,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorio-bolso">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Bolso Rubí de Mano al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-bolso-cartera-pequeno-verderojo" data-kind="accesorio"
+              data-category="bolsos" data-subcategory="bolsos" data-material="mixto" data-stone="ninguna"
+              data-color="rojo" data-collection="" data-set="false" data-price="89" data-name="Bolso Verde y Rojo"
+              data-image="assets/img/accesorios/bolso-cartera-pequeno-verderojo.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Bolso</span><img
+                  src="assets/img/accesorios/bolso-cartera-pequeno-verderojo.jpg" alt="Bolso Verde y Rojo"
+                  loading="lazy" style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Bolsos</span>
+                <h3 class="product-card__title">Bolso Verde y Rojo</h3><span class="product-card__price">89,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-bolso-cartera-pequeno-verderojo">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Bolso Verde y Rojo al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-bolso-cartera-mini-blanca-panuelo-blanco"
+              data-kind="accesorio" data-category="bolsos" data-subcategory="bolsos" data-material="mixto"
+              data-stone="ninguna" data-color="blanco" data-collection="" data-set="false" data-price="94"
+              data-name="Mini Bolso Blanco"
+              data-image="assets/img/accesorios/bolso-cartera-mini-blanca-panuelo-blanco.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Bolso</span><img
+                  src="assets/img/accesorios/bolso-cartera-mini-blanca-panuelo-blanco.jpg" alt="Mini Bolso Blanco"
+                  loading="lazy" style="--fx:50%;--fy:48%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Bolsos</span>
+                <h3 class="product-card__title">Mini Bolso Blanco</h3><span class="product-card__price">94,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-bolso-cartera-mini-blanca-panuelo-blanco">Ver
+                    detalles</a><button class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Mini Bolso Blanco al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-bolso-cartera-mini-rojo-cuero" data-kind="accesorio"
+              data-category="bolsos" data-subcategory="bolsos" data-material="mixto" data-stone="ninguna"
+              data-color="rojo" data-collection="" data-set="false" data-price="94" data-name="Mini Bolso Rojo de Cuero"
+              data-image="assets/img/accesorios/bolso-cartera-mini-rojo-cuero.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Bolso</span><img
+                  src="assets/img/accesorios/bolso-cartera-mini-rojo-cuero.jpg" alt="Mini Bolso Rojo de Cuero"
+                  loading="lazy" style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Bolsos</span>
+                <h3 class="product-card__title">Mini Bolso Rojo de Cuero</h3><span class="product-card__price">94,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-bolso-cartera-mini-rojo-cuero">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Mini Bolso Rojo de Cuero al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorio-reloj-cadenaoro-esferarosa" data-kind="accesorio"
+              data-category="relojes" data-subcategory="relojes" data-material="mixto" data-stone="ninguna"
+              data-color="rosa" data-collection="" data-set="false" data-price="140"
+              data-name="Reloj Cadena Oro y Esfera Rosa"
+              data-image="assets/img/accesorios/reloj-cadenaoro-esferarosa.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Reloj</span><img
+                  src="assets/img/accesorios/reloj-cadenaoro-esferarosa.jpg" alt="Reloj Cadena Oro y Esfera Rosa"
+                  loading="lazy" style="--fx:50%;--fy:48%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Relojes</span>
+                <h3 class="product-card__title">Reloj Cadena Oro y Esfera Rosa</h3><span
+                  class="product-card__price">140,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorio-reloj-cadenaoro-esferarosa">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Reloj Cadena Oro y Esfera Rosa al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorio-reloj-diamante-esferaroja" data-kind="accesorio"
+              data-category="relojes" data-subcategory="relojes" data-material="mixto" data-stone="diamante"
+              data-color="mixto" data-collection="" data-set="false" data-price="140"
+              data-name="Reloj Diamante Esfera Roja" data-image="assets/img/accesorios/reloj-diamante-esferaroja.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Diamante</span><img
+                  src="assets/img/accesorios/reloj-diamante-esferaroja.jpg" alt="Reloj Diamante Esfera Roja"
+                  loading="lazy" style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Relojes</span>
+                <h3 class="product-card__title">Reloj Diamante Esfera Roja</h3><span class="product-card__price">140,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorio-reloj-diamante-esferaroja">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Reloj Diamante Esfera Roja al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorio-reloj" data-kind="accesorio" data-category="relojes"
+              data-subcategory="relojes" data-material="mixto" data-stone="ninguna" data-color="mixto"
+              data-collection="" data-set="false" data-price="135" data-name="Reloj Dorado con Rubí"
+              data-image="assets/img/accesorios/reloj-hero.png">
+              <div class="product-card__media"><span class="badge badge--accent">Reloj</span><img
+                  src="assets/img/accesorios/reloj-hero.png" alt="Reloj Dorado con Rubí" loading="lazy"
+                  style="--fx:50%;--fy:49%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Relojes</span>
+                <h3 class="product-card__title">Reloj Dorado con Rubí</h3><span class="product-card__price">135,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorio-reloj">Ver detalles</a><button class="btn btn--mini"
+                    type="button" data-add-to-cart aria-label="Añadir Reloj Dorado con Rubí al carrito">Añadir al
+                    carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorio-reloj-esmeralda-esferaromboverde" data-kind="accesorio"
+              data-category="relojes" data-subcategory="relojes" data-material="mixto" data-stone="esmeralda"
+              data-color="verde" data-collection="" data-set="false" data-price="145"
+              data-name="Reloj Esmeralda Esfera Verde"
+              data-image="assets/img/accesorios/reloj-esmeralda-esferaromboverde.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Esmeralda</span><img
+                  src="assets/img/accesorios/reloj-esmeralda-esferaromboverde.jpg" alt="Reloj Esmeralda Esfera Verde"
+                  loading="lazy" style="--fx:50%;--fy:100%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Relojes</span>
+                <h3 class="product-card__title">Reloj Esmeralda Esfera Verde</h3><span
+                  class="product-card__price">145,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorio-reloj-esmeralda-esferaromboverde">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Reloj Esmeralda Esfera Verde al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorio-reloj-oro-diamante-esferanegra" data-kind="accesorio"
+              data-category="relojes" data-subcategory="relojes" data-material="mixto" data-stone="diamante"
+              data-color="negro" data-collection="" data-set="false" data-price="155" data-name="Reloj Oro y Diamante"
+              data-image="assets/img/accesorios/reloj-oro-diamante-esferanegra.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Diamante</span><img
+                  src="assets/img/accesorios/reloj-oro-diamante-esferanegra.jpg" alt="Reloj Oro y Diamante"
+                  loading="lazy" style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Relojes</span>
+                <h3 class="product-card__title">Reloj Oro y Diamante</h3><span class="product-card__price">155,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorio-reloj-oro-diamante-esferanegra">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Reloj Oro y Diamante al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorio-reloj-oro-jadeverde" data-kind="accesorio"
+              data-category="relojes" data-subcategory="relojes" data-material="mixto" data-stone="jade"
+              data-color="verde" data-collection="" data-set="false" data-price="125" data-name="Reloj Oro y Jade Verde"
+              data-image="assets/img/accesorios/reloj-oro-jadeverde.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Jade</span><img
+                  src="assets/img/accesorios/reloj-oro-jadeverde.jpg" alt="Reloj Oro y Jade Verde" loading="lazy"
+                  style="--fx:50%;--fy:47%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Relojes</span>
+                <h3 class="product-card__title">Reloj Oro y Jade Verde</h3><span class="product-card__price">125,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorio-reloj-oro-jadeverde">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Reloj Oro y Jade Verde al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorio-reloj-plata-esferarosa" data-kind="accesorio"
+              data-category="relojes" data-subcategory="relojes" data-material="mixto" data-stone="ninguna"
+              data-color="rosa" data-collection="" data-set="false" data-price="140" data-name="Reloj Plata Esfera Rosa"
+              data-image="assets/img/accesorios/reloj-plata-esferarosa.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Reloj</span><img
+                  src="assets/img/accesorios/reloj-plata-esferarosa.jpg" alt="Reloj Plata Esfera Rosa" loading="lazy"
+                  style="--fx:50%;--fy:47%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Relojes</span>
+                <h3 class="product-card__title">Reloj Plata Esfera Rosa</h3><span class="product-card__price">140,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorio-reloj-plata-esferarosa">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Reloj Plata Esfera Rosa al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorio-reloj-oro-diamante-tipopulsera" data-kind="accesorio"
+              data-category="relojes" data-subcategory="relojes" data-material="mixto" data-stone="diamante"
+              data-color="mixto" data-collection="" data-set="false" data-price="145"
+              data-name="Reloj Pulsera Oro y Diamante"
+              data-image="assets/img/accesorios/reloj-oro-diamante-tipopulsera.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Diamante</span><img
+                  src="assets/img/accesorios/reloj-oro-diamante-tipopulsera.jpg" alt="Reloj Pulsera Oro y Diamante"
+                  loading="lazy" style="--fx:50%;--fy:48%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Relojes</span>
+                <h3 class="product-card__title">Reloj Pulsera Oro y Diamante</h3><span
+                  class="product-card__price">145,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorio-reloj-oro-diamante-tipopulsera">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Reloj Pulsera Oro y Diamante al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorio-reloj-rojo-oro-esferairegular" data-kind="accesorio"
+              data-category="relojes" data-subcategory="relojes" data-material="mixto" data-stone="ninguna"
+              data-color="rojo" data-collection="" data-set="false" data-price="140" data-name="Reloj Rojo y Oro"
+              data-image="assets/img/accesorios/reloj-rojo-oro-esferairegular.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Reloj</span><img
+                  src="assets/img/accesorios/reloj-rojo-oro-esferairegular.jpg" alt="Reloj Rojo y Oro" loading="lazy"
+                  style="--fx:50%;--fy:48%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Relojes</span>
+                <h3 class="product-card__title">Reloj Rojo y Oro</h3><span class="product-card__price">140,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorio-reloj-rojo-oro-esferairegular">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Reloj Rojo y Oro al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorio-reloj-rojo-rubi-hojas-esferaroja" data-kind="accesorio"
+              data-category="relojes" data-subcategory="relojes" data-material="mixto" data-stone="rubi"
+              data-color="rojo" data-collection="" data-set="false" data-price="160" data-name="Reloj Rubí con Hojas"
+              data-image="assets/img/accesorios/reloj-rojo-rubi-hojas-esferaroja.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Rubí</span><img
+                  src="assets/img/accesorios/reloj-rojo-rubi-hojas-esferaroja.jpg" alt="Reloj Rubí con Hojas"
+                  loading="lazy" style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Relojes</span>
+                <h3 class="product-card__title">Reloj Rubí con Hojas</h3><span class="product-card__price">160,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorio-reloj-rojo-rubi-hojas-esferaroja">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Reloj Rubí con Hojas al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesrorio-reloj-zafiro-esferaobalada" data-kind="accesorio"
+              data-category="relojes" data-subcategory="relojes" data-material="mixto" data-stone="zafiro"
+              data-color="mixto" data-collection="" data-set="false" data-price="140"
+              data-name="Reloj Zafiro Esfera Ovalada" data-image="assets/img/accesorios/reloj-zafiro-esferaobalada.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Zafiro</span><img
+                  src="assets/img/accesorios/reloj-zafiro-esferaobalada.jpg" alt="Reloj Zafiro Esfera Ovalada"
+                  loading="lazy" style="--fx:50%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Relojes</span>
+                <h3 class="product-card__title">Reloj Zafiro Esfera Ovalada</h3><span class="product-card__price">140,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesrorio-reloj-zafiro-esferaobalada">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Reloj Zafiro Esfera Ovalada al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-debolso-rojo-rubi-cerezas" data-kind="accesorio"
+              data-category="charms" data-subcategory="charms" data-material="mixto" data-stone="rubi" data-color="rojo"
+              data-collection="" data-set="false" data-price="60" data-name="Charm Cerezas con Rubí"
+              data-image="assets/img/accesorios/charm-debolso-rojo-rubi-cerezas.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Rubí</span><img
+                  src="assets/img/accesorios/charm-debolso-rojo-rubi-cerezas.jpg" alt="Charm Cerezas con Rubí"
+                  loading="lazy" style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Charms de bolso</span>
+                <h3 class="product-card__title">Charm Cerezas con Rubí</h3><span class="product-card__price">60,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-debolso-rojo-rubi-cerezas">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Charm Cerezas con Rubí al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorio-debolso-flor-roja-lazorojo-perla" data-kind="accesorio"
+              data-category="charms" data-subcategory="charms" data-material="mixto" data-stone="perla"
+              data-color="rojo" data-collection="" data-set="false" data-price="40"
+              data-name="Charm Flor Roja con Perla"
+              data-image="assets/img/accesorios/charm-debolso-flor-roja-lazorojo-perla.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Perla</span><img
+                  src="assets/img/accesorios/charm-debolso-flor-roja-lazorojo-perla.jpg" alt="Charm Flor Roja con Perla"
+                  loading="lazy" style="--fx:50%;--fy:48%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Charms de bolso</span>
+                <h3 class="product-card__title">Charm Flor Roja con Perla</h3><span class="product-card__price">40,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorio-debolso-flor-roja-lazorojo-perla">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Charm Flor Roja con Perla al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-debolso-flor-rosa-perla" data-kind="accesorio"
+              data-category="charms" data-subcategory="charms" data-material="mixto" data-stone="perla"
+              data-color="rosa" data-collection="" data-set="false" data-price="35"
+              data-name="Charm Flor Rosa con Perla"
+              data-image="assets/img/accesorios/charm-debolso-flor-rosa-perla.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Perla</span><img
+                  src="assets/img/accesorios/charm-debolso-flor-rosa-perla.jpg" alt="Charm Flor Rosa con Perla"
+                  loading="lazy" style="--fx:50%;--fy:48%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Charms de bolso</span>
+                <h3 class="product-card__title">Charm Flor Rosa con Perla</h3><span class="product-card__price">35,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-debolso-flor-rosa-perla">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Charm Flor Rosa con Perla al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-debolso-floral-verde" data-kind="accesorio"
+              data-category="charms" data-subcategory="charms" data-material="mixto" data-stone="ninguna"
+              data-color="verde" data-collection="" data-set="false" data-price="55" data-name="Charm Floral Verde"
+              data-image="assets/img/accesorios/charm-debolso-floral-verde.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Charm</span><img
+                  src="assets/img/accesorios/charm-debolso-floral-verde.jpg" alt="Charm Floral Verde" loading="lazy"
+                  style="--fx:50%;--fy:48%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Charms de bolso</span>
+                <h3 class="product-card__title">Charm Floral Verde</h3><span class="product-card__price">55,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-debolso-floral-verde">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Charm Floral Verde al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorio-debolso-lazoblanco-cadenaperlas" data-kind="accesorio"
+              data-category="charms" data-subcategory="charms" data-material="mixto" data-stone="perla"
+              data-color="blanco" data-collection="" data-set="false" data-price="50"
+              data-name="Charm Lazo Blanco con Perlas"
+              data-image="assets/img/accesorios/charm-debolso-lazoblanco-cadenaperlas.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Perla</span><img
+                  src="assets/img/accesorios/charm-debolso-lazoblanco-cadenaperlas.jpg"
+                  alt="Charm Lazo Blanco con Perlas" loading="lazy" style="--fx:50%;--fy:43%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Charms de bolso</span>
+                <h3 class="product-card__title">Charm Lazo Blanco con Perlas</h3><span class="product-card__price">50,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorio-debolso-lazoblanco-cadenaperlas">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Charm Lazo Blanco con Perlas al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-debolso-lazo-floral-blancorojo" data-kind="accesorio"
+              data-category="charms" data-subcategory="charms" data-material="mixto" data-stone="ninguna"
+              data-color="rojo" data-collection="" data-set="false" data-price="75" data-name="Charm Lazo Floral"
+              data-image="assets/img/accesorios/charm-debolso-lazo-floral-blancorojo.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Charm</span><img
+                  src="assets/img/accesorios/charm-debolso-lazo-floral-blancorojo.jpg" alt="Charm Lazo Floral"
+                  loading="lazy" style="--fx:48%;--fy:50%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Charms de bolso</span>
+                <h3 class="product-card__title">Charm Lazo Floral</h3><span class="product-card__price">75,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-debolso-lazo-floral-blancorojo">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Charm Lazo Floral al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-debolso-lazonegro-cadenaperlas" data-kind="accesorio"
+              data-category="charms" data-subcategory="charms" data-material="mixto" data-stone="perla"
+              data-color="negro" data-collection="" data-set="false" data-price="55"
+              data-name="Charm Lazo Negro con Perlas"
+              data-image="assets/img/accesorios/charm-debolso-lazonegro-cadenaperlas.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Perla</span><img
+                  src="assets/img/accesorios/charm-debolso-lazonegro-cadenaperlas.jpg" alt="Charm Lazo Negro con Perlas"
+                  loading="lazy" style="--fx:50%;--fy:47%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Charms de bolso</span>
+                <h3 class="product-card__title">Charm Lazo Negro con Perlas</h3><span class="product-card__price">55,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-debolso-lazonegro-cadenaperlas">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Charm Lazo Negro con Perlas al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-debolso-lazorojo-cadenaperlas" data-kind="accesorio"
+              data-category="charms" data-subcategory="charms" data-material="mixto" data-stone="perla"
+              data-color="rojo" data-collection="" data-set="false" data-price="45"
+              data-name="Charm Lazo Rojo con Perlas"
+              data-image="assets/img/accesorios/charm-debolso-lazorojo-cadenaperlas.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Perla</span><img
+                  src="assets/img/accesorios/charm-debolso-lazorojo-cadenaperlas.jpg" alt="Charm Lazo Rojo con Perlas"
+                  loading="lazy" style="--fx:50%;--fy:47%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Charms de bolso</span>
+                <h3 class="product-card__title">Charm Lazo Rojo con Perlas</h3><span class="product-card__price">45,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-debolso-lazorojo-cadenaperlas">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Charm Lazo Rojo con Perlas al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-debolso-lazorojo-diamante" data-kind="accesorio"
+              data-category="charms" data-subcategory="charms" data-material="mixto" data-stone="diamante"
+              data-color="rojo" data-collection="" data-set="false" data-price="60"
+              data-name="Charm Lazo Rojo y Diamante"
+              data-image="assets/img/accesorios/charm-debolso-lazorojo-diamante.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Diamante</span><img
+                  src="assets/img/accesorios/charm-debolso-lazorojo-diamante.jpg" alt="Charm Lazo Rojo y Diamante"
+                  loading="lazy" style="--fx:50%;--fy:47%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Charms de bolso</span>
+                <h3 class="product-card__title">Charm Lazo Rojo y Diamante</h3><span class="product-card__price">60,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-debolso-lazorojo-diamante">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Charm Lazo Rojo y Diamante al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorio-debolso-lazorosa-cadenaperlas" data-kind="accesorio"
+              data-category="charms" data-subcategory="charms" data-material="mixto" data-stone="perla"
+              data-color="rosa" data-collection="" data-set="false" data-price="45"
+              data-name="Charm Lazo Rosa con Perlas"
+              data-image="assets/img/accesorios/charm-debolso-lazorosa-cadenaperlas.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Perla</span><img
+                  src="assets/img/accesorios/charm-debolso-lazorosa-cadenaperlas.jpg" alt="Charm Lazo Rosa con Perlas"
+                  loading="lazy" style="--fx:50%;--fy:48%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Charms de bolso</span>
+                <h3 class="product-card__title">Charm Lazo Rosa con Perlas</h3><span class="product-card__price">45,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorio-debolso-lazorosa-cadenaperlas">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Charm Lazo Rosa con Perlas al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-debolso-lazoperlas-blanco" data-kind="accesorio"
+              data-category="charms" data-subcategory="charms" data-material="mixto" data-stone="perla"
+              data-color="blanco" data-collection="" data-set="false" data-price="55"
+              data-name="Charm Lazo con Perlas Blancas"
+              data-image="assets/img/accesorios/charm-debolso-lazoperlas-blanco.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Perla</span><img
+                  src="assets/img/accesorios/charm-debolso-lazoperlas-blanco.jpg" alt="Charm Lazo con Perlas Blancas"
+                  loading="lazy" style="--fx:50%;--fy:46%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Charms de bolso</span>
+                <h3 class="product-card__title">Charm Lazo con Perlas Blancas</h3><span
+                  class="product-card__price">55,00 €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-debolso-lazoperlas-blanco">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Charm Lazo con Perlas Blancas al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-debolso-panuelo-blancoazul" data-kind="accesorio"
+              data-category="charms" data-subcategory="charms" data-material="mixto" data-stone="ninguna"
+              data-color="azul" data-collection="" data-set="false" data-price="35"
+              data-name="Charm Pañuelo Azul y Blanco"
+              data-image="assets/img/accesorios/charm-debolso-panuelo-blancoazul.jpg">
+              <div class="product-card__media"><span class="badge badge--accent">Charm</span><img
+                  src="assets/img/accesorios/charm-debolso-panuelo-blancoazul.jpg" alt="Charm Pañuelo Azul y Blanco"
+                  loading="lazy" style="--fx:50%;--fy:49%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Charms de bolso</span>
+                <h3 class="product-card__title">Charm Pañuelo Azul y Blanco</h3><span class="product-card__price">35,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-debolso-panuelo-blancoazul">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Charm Pañuelo Azul y Blanco al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+            <article class="product-card" data-id="accesorios-debolso-panuelo-rojo-lazoperla" data-kind="accesorio"
+              data-category="charms" data-subcategory="charms" data-material="mixto" data-stone="perla"
+              data-color="rojo" data-collection="" data-set="false" data-price="35"
+              data-name="Charm Pañuelo Rojo y Perla"
+              data-image="assets/img/accesorios/charm-debolso-panuelo-rojo-lazoperla.jpg">
+              <div class="product-card__media"><span class="badge badge--stone">Perla</span><img
+                  src="assets/img/accesorios/charm-debolso-panuelo-rojo-lazoperla.jpg" alt="Charm Pañuelo Rojo y Perla"
+                  loading="lazy" style="--fx:50%;--fy:47%"></div>
+              <div class="product-card__body"><span class="product-card__category">Accesorios · Charms de bolso</span>
+                <h3 class="product-card__title">Charm Pañuelo Rojo y Perla</h3><span class="product-card__price">35,00
+                  €</span>
+                <div class="product-card__actions"><a class="btn btn--link"
+                    href="producto.html?prod=accesorios-debolso-panuelo-rojo-lazoperla">Ver detalles</a><button
+                    class="btn btn--mini" type="button" data-add-to-cart
+                    aria-label="Añadir Charm Pañuelo Rojo y Perla al carrito">Añadir al carrito</button></div>
+              </div>
+            </article>
+          </div>
+          <p class="shop-status" id="shop-empty" hidden>No hay productos con estos filtros. Prueba con otra combinación.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container">
+        <span class="eyebrow">¿Necesitas ayuda?</span>
+        <h2>Encuentra la pieza perfecta</h2>
+        <p>Nuestro equipo te ayuda a elegir materiales, tallas y cuidados. Escríbenos y te respondemos en menos de 24
+          horas.</p>
+        <a class="btn btn--primary" href="contacto.html">Escríbenos</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand" href="index.html" aria-label="Joyería Rubí - Inicio">
+            <img class="brand__logo" src="assets/img/ui/logo-rubi.svg" alt="Joyería Rubí">
+            <span class="brand__sub">Joyería &amp; Accesorios</span>
+          </a>
+          <p>Joyería artesanal y accesorios de autor. Piezas creadas para perdurar con el tiempo y acompañar tus
+            momentos especiales.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Ayuda</h3>
+          <ul>
+            <li><a href="contacto.html#envios">Envíos y Devoluciones</a></li>
+            <li><a href="contacto.html#tallas">Guía de tallas</a></li>
+            <li><a href="contacto.html#cuidados">Cuidado de joyas</a></li>
+            <li><a href="contacto.html#faq">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contacto</h3>
+          <ul>
+            <li><a href="contacto.html">Escríbenos</a></li>
+            <li><a href="cuenta.html">Mi cuenta y pedidos</a></li>
+            <li><a href="contacto.html#whatsapp">WhatsApp</a></li>
+            <li><a href="contacto.html#tiendas">Tiendas físicas</a></li>
+            <li><a href="contacto.html#prensa">Prensa</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Newsletter</h3>
+          <p class="newsletter-text">Suscríbete para recibir noticias sobre nuevas colecciones y eventos exclusivos.</p>
+          <form class="newsletter-form" data-newsletter novalidate>
+            <label class="sr-only" for="newsletter-email-tienda">Tu email</label>
+            <input id="newsletter-email-tienda" type="email" placeholder="Tu email" required>
+            <button class="btn btn--primary btn--small" type="submit">Unirse</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <ul>
+          <li><a href="contacto.html#legal">Aviso Legal</a></li>
+          <li><a href="contacto.html#privacidad">Política de Privacidad</a></li>
+          <li><a href="contacto.html#cookies">Política de Cookies</a></li>
+          <li><a href="contacto.html#venta">Condiciones de Venta</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Joyería Rubí. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+
+</html>

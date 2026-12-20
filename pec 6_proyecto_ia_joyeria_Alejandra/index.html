@@ -1,0 +1,406 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Joyería Rubí: joyas y accesorios de autor. Elegancia artesanal en oro, plata y piedras preciosas.">
+  <title>Joyería Rubí | Inicio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/catalog-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ===================== CABECERA ===================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" data-nav="inicio" aria-label="Joyería Rubí - Inicio" aria-current="page">
+        <img class="brand__logo" src="assets/img/ui/logo-rubi.svg" alt="Joyería Rubí">
+        <span class="brand__sub">Joyería &amp; Accesorios</span>
+      </a>
+
+      <button class="hamburger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="tienda.html" data-nav="joyeria">Joyería</a></li>
+          <li><a class="nav-link" href="tienda.html?cat=accesorios" data-nav="accesorios">Accesorios</a></li>
+          <li><a class="nav-link" href="sobre-nosotros.html" data-nav="sobre-nosotros">Sobre nosotros</a></li>
+          <li><a class="nav-link" href="contacto.html" data-nav="ayuda">Ayuda</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" type="button" aria-label="Buscar productos" data-search-trigger>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
+        </button>
+        <a class="icon-btn account-button" href="cuenta.html" aria-label="Mi cuenta">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="8" r="4" />
+            <path d="M4 21c0-4 3.6-6 8-6s8 2 8 6" />
+          </svg>
+        </a>
+
+        <a class="icon-btn cart-button" href="carrito.html" aria-label="Carrito de compra, 0 artículos">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M6 8h12l-1 12H7L6 8Z" />
+            <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span class="cart-count" hidden>0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__inner">
+        <span class="eyebrow" style="color: rgba(255,255,255,0.88);">Colección 2026</span>
+        <h1 id="hero-title">Elegancia en cada detalle</h1>
+        <p>Joyas y accesorios creados para acompañarte con luz propia, desde lo esencial hasta lo extraordinario.</p>
+        <a class="btn btn--light" href="tienda.html">Descubrir colección</a>
+      </div>
+    </section>
+
+    <!-- ===================== CATEGORÍAS DESTACADAS ===================== -->
+    <section class="section" aria-labelledby="categorias-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Nuestra selección</span>
+          <h2 class="section-title" id="categorias-title">Encuentra tu pieza</h2>
+          <p>Diseños atemporales en oro, plata y piedras preciosas, creados para perdurar y contar tu historia.</p>
+        </div>
+        <div class="category-grid">
+          <article class="category-card">
+            <img src="assets/img/productos/anillo-rubi-diamante.png" alt="Anillo de oro con rubí y diamantes"
+              loading="lazy">
+            <div class="category-card__content">
+              <p class="eyebrow">Joyería</p>
+              <h3>Joyas con Rubí</h3>
+              <p>El rojo que define nuestra casa, en piezas únicas.</p>
+              <a class="btn btn--link" href="tienda.html?cat=joyas&sub=rubi">Ver colección</a>
+            </div>
+          </article>
+          <article class="category-card">
+            <img src="assets/img/productos/pendientes-plata-corazon.png" alt="Pendientes de plata con diamante"
+              loading="lazy">
+            <div class="category-card__content">
+              <p class="eyebrow">Joyería</p>
+              <h3>Joyas de Plata</h3>
+              <p>Líneas puras y brillo sereno para cada día.</p>
+              <a class="btn btn--link" href="tienda.html?cat=joyas&sub=plata">Ver colección</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PRODUCTOS DESTACADOS ===================== -->
+    <section class="section section--light" aria-labelledby="destacados-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Selección Rubí</span>
+          <h2 class="section-title" id="destacados-title">Productos Destacados</h2>
+          <p>Piezas seleccionadas con esmero para hacerte brillar en cualquier ocasión especial.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card" data-id="anillo-plata-minimalista" data-name="Anillo Plata Minimalista"
+            data-price="90" data-image="assets/img/productos/anillo-plata-minimal.png">
+            <div class="product-card__media">
+              <a href="producto.html?prod=anillo-plata-minimalista"><img
+                  src="assets/img/productos/anillo-plata-minimal.png" alt="Anillo minimalista de plata"
+                  loading="lazy"></a>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__category">Anillos</span>
+              <h3 class="product-card__title">Anillo Plata Minimalista</h3>
+              <span class="product-card__price">90,00 €</span>
+              <div class="product-card__actions"><a class="btn btn--link"
+                  href="producto.html?prod=anillo-plata-minimalista">Ver detalles</a><button class="btn btn--mini"
+                  type="button" data-add-to-cart>Añadir al carrito</button></div>
+            </div>
+          </article>
+          <article class="product-card" data-id="collar-oro-rombominimalista" data-name="Collar Oro Rombo Minimalista"
+            data-price="110" data-image="assets/img/productos/collar-oro-rombo-minimal.png">
+            <div class="product-card__media">
+              <a href="producto.html?prod=collar-oro-rombominimalista"><img
+                  src="assets/img/productos/collar-oro-rombo-minimal.png"
+                  alt="Collar de oro con colgante rombo minimalista" loading="lazy"></a>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__category">Collares</span>
+              <h3 class="product-card__title">Collar Oro Rombo Minimalista</h3>
+              <span class="product-card__price">110,00 €</span>
+              <div class="product-card__actions"><a class="btn btn--link"
+                  href="producto.html?prod=collar-oro-rombominimalista">Ver detalles</a><button class="btn btn--mini"
+                  type="button" data-add-to-cart>Añadir al carrito</button></div>
+            </div>
+          </article>
+          <article class="product-card" data-id="brazalete-plata-diamenterubi" data-name="Brazalete Plata con Rubí"
+            data-price="110" data-image="assets/img/productos/brazalete-plata-rubi.png">
+            <div class="product-card__media">
+              <a href="producto.html?prod=brazalete-plata-diamenterubi"><img
+                  src="assets/img/productos/brazalete-plata-rubi.png" alt="Brazalete de plata con rubí"
+                  loading="lazy"></a>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__category">Pulseras</span>
+              <h3 class="product-card__title">Brazalete Plata con Rubí</h3>
+              <span class="product-card__price">110,00 €</span>
+              <div class="product-card__actions"><a class="btn btn--link"
+                  href="producto.html?prod=brazalete-plata-diamenterubi">Ver detalles</a><button class="btn btn--mini"
+                  type="button" data-add-to-cart>Añadir al carrito</button></div>
+            </div>
+          </article>
+          <article class="product-card" data-id="pendiente-delunas-zafiro-diamante-oro"
+            data-name="Pendientes Luna, Zafiro y Diamante" data-price="100"
+            data-image="assets/img/productos/pendientes-luna-plata.png">
+            <div class="product-card__media">
+              <a href="producto.html?prod=pendiente-delunas-zafiro-diamante-oro"><img
+                  src="assets/img/productos/pendientes-luna-plata.png"
+                  alt="Pendientes de oro con luna, zafiro y diamantes" loading="lazy"></a>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__category">Pendientes</span>
+              <h3 class="product-card__title">Pendientes Luna, Zafiro y Diamante</h3>
+              <span class="product-card__price">100,00 €</span>
+              <div class="product-card__actions"><a class="btn btn--link"
+                  href="producto.html?prod=pendiente-delunas-zafiro-diamante-oro">Ver detalles</a><button
+                  class="btn btn--mini" type="button" data-add-to-cart>Añadir al carrito</button></div>
+            </div>
+          </article>
+        </div>
+        <div style="text-align:center; margin-top:3rem;">
+          <a class="btn btn--outline" href="tienda.html">Ver todos los productos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== NUEVA COLECCIÓN ===================== -->
+    <section class="section" aria-labelledby="coleccion-title">
+      <div class="container collection-banner">
+        <div class="collection-banner__content">
+          <span class="eyebrow">Colección de la casa</span>
+          <h2 class="section-title" id="coleccion-title">Colección Floral Rubí</h2>
+          <p>Rosas, hojas y formas orgánicas donde el rubí —nuestra piedra emblemática— florece junto al oro, la plata y
+            el diamante. Una colección que celebra la fuerza y la belleza que perdura.</p>
+          <a class="btn btn--primary" href="tienda.html?collection=floral-rubi">Descubrir colección</a>
+        </div>
+        <div class="collection-banner__media">
+          <img src="assets/img/colecciones/floral-collar-rubi-derosa.jpg"
+            alt="Pieza de la Colección Floral Rubí con motivos de rosa" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== NUESTRA ESENCIA ===================== -->
+    <section class="section section--light" aria-labelledby="esencia-title">
+      <div class="container">
+        <div class="essence-quote">
+          <span class="eyebrow">Nuestra esencia</span>
+          <h2 class="section-title" id="esencia-title">Más que joyas</h2>
+          <p class="text-italic">«En Rubí creemos que cada joya cuenta una historia. Seleccionamos materiales de la más
+            alta calidad para crear piezas que trasciendan el tiempo, combinando la artesanía tradicional con un diseño
+            contemporáneo que celebra la individualidad de quien las viste.»</p>
+          <a class="btn btn--outline" href="sobre-nosotros.html">Conoce nuestra historia</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ACCESORIOS ===================== -->
+    <section class="section" aria-labelledby="accesorios-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Complementos de estilo</span>
+          <h2 class="section-title" id="accesorios-title">Accesorios</h2>
+          <p>Piezas pensadas para completar tu look con la misma delicadeza que nuestras joyas.</p>
+        </div>
+        <div class="accessories-grid">
+          <article class="category-card">
+            <img src="assets/img/accesorios/panuelo-hero.png"
+              alt="Pañuelo de seda con estampado artístico en tonos rubí" loading="lazy">
+            <div class="category-card__content">
+              <h3>Esencia en Seda</h3>
+              <p>Pañuelos artesanales</p>
+              <a class="btn btn--link" href="tienda.html?cat=accesorios&sub=panuelos">Ver pañuelos</a>
+            </div>
+          </article>
+          <article class="category-card">
+            <img src="assets/img/accesorios/cabello-hero.png" alt="Accesorio de cabello dorado con detalle rubí"
+              loading="lazy">
+            <div class="category-card__content">
+              <h3>Destellos Capilares</h3>
+              <p>Accesorios de cabello</p>
+              <a class="btn btn--link" href="tienda.html?cat=accesorios&sub=cabello">Ver accesorios</a>
+            </div>
+          </article>
+        </div>
+        <div style="text-align:center; margin-top:3rem;">
+          <a class="btn btn--outline" href="tienda.html?cat=accesorios">Ver todos los accesorios</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ATAJOS POR CATEGORÍA ===================== -->
+    <section class="section section--soft" aria-labelledby="atajos-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Explora Rubí</span>
+          <h2 class="section-title" id="atajos-title">Compra por categoría</h2>
+          <p>Accede directamente a nuestras líneas de joyería, colecciones y complementos.</p>
+        </div>
+        <div class="quick-links-grid">
+          <a class="quick-link-card" href="tienda.html?collection=floral-rubi">
+            <img src="assets/img/colecciones/floral-collar-rubi-derosa.jpg" alt="Joyas florales con rubí"
+              loading="lazy">
+            <span class="quick-link-card__body">
+              <span class="eyebrow">Colección Floral</span>
+              <h3>Colección Floral Rubí</h3>
+            </span>
+          </a>
+          <a class="quick-link-card" href="tienda.html?cat=conjuntos">
+            <img src="assets/img/colecciones/conjunto-oro-rubi.jpg" alt="Piezas pensadas para lucir juntas"
+              loading="lazy">
+            <span class="quick-link-card__body">
+              <span class="eyebrow">Conjuntos</span>
+              <h3>Conjuntos y packs</h3>
+            </span>
+          </a>
+          <a class="quick-link-card" href="tienda.html?cat=joyas&sub=rubi">
+            <img src="assets/img/productos/anillo-rubi-diamante.png" alt="El rojo que define la casa" loading="lazy">
+            <span class="quick-link-card__body">
+              <span class="eyebrow">Rubí</span>
+              <h3>Joyas con Rubí</h3>
+            </span>
+          </a>
+          <a class="quick-link-card" href="tienda.html?cat=joyas&sub=esmeralda">
+            <img src="assets/img/productos/anillo-esmeralda.jpg" alt="Verde intenso y elegancia" loading="lazy">
+            <span class="quick-link-card__body">
+              <span class="eyebrow">Esmeraldas</span>
+              <h3>Esmeraldas</h3>
+            </span>
+          </a>
+          <a class="quick-link-card" href="tienda.html?cat=joyas&sub=zafiro">
+            <img src="assets/img/productos/anillo-zafiro.jpg" alt="Azul profundo en cada corte" loading="lazy">
+            <span class="quick-link-card__body">
+              <span class="eyebrow">Zafiros</span>
+              <h3>Zafiros</h3>
+            </span>
+          </a>
+          <a class="quick-link-card" href="tienda.html?cat=accesorios&sub=panuelos">
+            <img src="assets/img/accesorios/panuelo-hero.png" alt="Seda y estampados artesanales" loading="lazy">
+            <span class="quick-link-card__body">
+              <span class="eyebrow">Pañuelos</span>
+              <h3>Pañuelos</h3>
+            </span>
+          </a>
+          <a class="quick-link-card" href="tienda.html?cat=accesorios&sub=cabello">
+            <img src="assets/img/accesorios/cabello-hero.png" alt="Detalles que capturan la luz" loading="lazy">
+            <span class="quick-link-card__body">
+              <span class="eyebrow">Cabello</span>
+              <h3>Accesorios de cabello</h3>
+            </span>
+          </a>
+          <a class="quick-link-card" href="tienda.html?cat=accesorios&sub=bolsos">
+            <img src="assets/img/accesorios/bolso-demano-rojo-rubi.jpg" alt="Complementos con carácter" loading="lazy">
+            <span class="quick-link-card__body">
+              <span class="eyebrow">Bolsos</span>
+              <h3>Bolsos y carteras</h3>
+            </span>
+          </a>
+          <a class="quick-link-card" href="tienda.html?cat=accesorios&sub=relojes">
+            <img src="assets/img/accesorios/reloj-hero.png" alt="Precisión con estilo Rubí" loading="lazy">
+            <span class="quick-link-card__body">
+              <span class="eyebrow">Relojes</span>
+              <h3>Relojes</h3>
+            </span>
+          </a>
+          <a class="quick-link-card" href="tienda.html?cat=accesorios&sub=charms">
+            <img src="assets/img/accesorios/charm-debolso-flor-roja-lazorojo-perla.jpg"
+              alt="Pequeños detalles, gran personalidad" loading="lazy">
+            <span class="quick-link-card__body">
+              <span class="eyebrow">Charms</span>
+              <h3>Charms de bolso</h3>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== PIE DE PÁGINA ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand" href="index.html" aria-label="Joyería Rubí - Inicio">
+            <img class="brand__logo" src="assets/img/ui/logo-rubi.svg" alt="Joyería Rubí">
+            <span class="brand__sub">Joyería &amp; Accesorios</span>
+          </a>
+          <p>Joyería artesanal y accesorios de autor. Piezas creadas para perdurar con el tiempo y acompañar tus
+            momentos especiales.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Ayuda</h3>
+          <ul>
+            <li><a href="contacto.html#envios">Envíos y Devoluciones</a></li>
+            <li><a href="contacto.html#tallas">Guía de tallas</a></li>
+            <li><a href="contacto.html#cuidados">Cuidado de joyas</a></li>
+            <li><a href="contacto.html#faq">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contacto</h3>
+          <ul>
+            <li><a href="contacto.html#formulario">Escríbenos</a></li>
+            <li><a href="cuenta.html">Mi cuenta y pedidos</a></li>
+            <li><a href="contacto.html#whatsapp">WhatsApp</a></li>
+            <li><a href="contacto.html#tiendas">Tiendas físicas</a></li>
+            <li><a href="contacto.html#prensa">Prensa</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Newsletter</h3>
+          <p class="newsletter-text">Suscríbete para recibir novedades sobre nuevas colecciones y eventos exclusivos.
+          </p>
+          <form class="newsletter-form" data-newsletter novalidate>
+            <label class="sr-only" for="email-index">Tu email</label>
+            <input id="email-index" type="email" name="email" placeholder="Tu email" required>
+            <button class="btn btn--primary btn--small" type="submit">Unirse</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <ul>
+          <li><a href="contacto.html#legal">Aviso Legal</a></li>
+          <li><a href="contacto.html#privacidad">Política de Privacidad</a></li>
+          <li><a href="contacto.html#cookies">Política de Cookies</a></li>
+          <li><a href="contacto.html#venta">Condiciones de Venta</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Joyería Rubí. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+
+</html>

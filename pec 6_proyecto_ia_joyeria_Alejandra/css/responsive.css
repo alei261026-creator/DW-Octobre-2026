@@ -1,0 +1,176 @@
+/* ==========================================================================
+   JOYERÍA RUBÍ - RESPONSIVE
+   Se carga después de styles.css. Orden: tablet (1024px) y móvil (640px).
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   TABLET (hasta 1024px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+  :root { --header-height: 76px; }
+
+  .section { padding: 4rem 0; }
+
+  /* Navegación: se sustituye por hamburguesa */
+  .hamburger { display: flex; }
+  .site-nav {
+    position: absolute;
+    top: 100%; right: 0; left: 0;
+    display: none;
+    padding: 1rem 1rem 1.5rem;
+    border-bottom: 1px solid var(--color-border);
+    background: var(--color-header-bg);
+    box-shadow: 0 12px 24px rgba(44, 44, 44, 0.1);
+  }
+  .site-nav.is-open { display: block; }
+  .nav-list { flex-direction: column; align-items: stretch; gap: 0; }
+  .nav-link { display: block; padding: 0.85rem 0; border-bottom: 1px solid var(--color-border); }
+  .nav-link::after { display: none; }
+
+  /* Rejillas */
+  .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
+  .shop-layout { grid-template-columns: 1fr; gap: 1.5rem; }
+  .shop-filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+  .filter-group { padding-bottom: 0; border-bottom: 0; }
+  .filter-group + .filter-group { padding-top: 0; }
+  .product-detail { grid-template-columns: 1fr; gap: 2rem; }
+  .about-hero { grid-template-columns: 1fr; }
+  .collection-banner { grid-template-columns: 1fr; gap: 1.5rem; }
+  .collection-banner__content { padding: 2rem; }
+  .collection-banner__media { min-height: 320px; }
+  .pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  /* Ajustes finales de cabecera */
+  .header-inner { gap: 1rem; }
+  .brand { order: 1; }
+  .header-actions { order: 2; margin-left: auto; }
+  .hamburger { order: 3; }
+  .header-actions .icon-btn:first-child { display: none; }
+  .quick-links-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .contact-layout { grid-template-columns: 1fr; }
+}
+
+/* --------------------------------------------------------------------------
+   MÓVIL (hasta 640px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 640px) {
+  :root { --header-height: 68px; }
+
+  .container { width: min(100% - 1.5rem, var(--container)); }
+  .section { padding: 3.2rem 0; }
+  .section-head { margin-bottom: 2rem; }
+  .lead { font-size: 1.05rem; }
+
+  /* Cabecera compacta */
+  .brand__name { font-size: 1.7rem; }
+  .brand__sub { font-size: 0.44rem; letter-spacing: 0.32em; }
+  .header-inner { gap: 0.5rem; }
+  .brand__logo { width: 106px; }
+  .brand__sub { display: none; }
+  .header-actions { gap: .35rem; }
+  .about-gallery { grid-template-columns: 1fr; gap: 1rem; }
+  .footer-grid { gap: 1.8rem; }
+  .icon-btn, .hamburger { width: 38px; height: 38px; }
+
+  /* Botones a ancho completo cuando son acción principal */
+  .hero .btn,
+  .purchase-row .btn,
+  .contact-form .btn,
+  .cta-band .btn { width: 100%; }
+
+  /* Inicio */
+  .hero { min-height: 520px; padding: 4.5rem 1rem; }
+  .hero h1 { font-size: 2.25rem; line-height: 1.35; }
+  .category-grid,
+  .accessories-grid { grid-template-columns: 1fr; }
+  .category-card { min-height: 280px; }
+  .quick-links-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.8rem; }
+  .quick-link-card { min-height: 210px; }
+  .quick-link-card__body { padding: 1rem; }
+  .quick-link-card__body h3 { font-size: 1.15rem; }
+  .category-card__content { padding: 1.5rem; }
+  .collection-banner__content { padding: 1.5rem; }
+
+  /* Tienda */
+  .page-hero, .support-hero { padding: 3rem 0 2rem; }
+  .shop-filters { grid-template-columns: 1fr; }
+  .product-grid { grid-template-columns: 1fr; gap: 1.2rem; }
+  .shop-toolbar { flex-direction: column; align-items: flex-start; }
+  .filter-list { gap: 0.4rem; }
+  .chip { padding: 0.45rem 0.7rem; font-size: 0.65rem; }
+
+  /* Producto */
+  .gallery__thumb { width: 60px; height: 70px; }
+  .tab-list { gap: 1rem; }
+  .purchase-row { flex-direction: column; align-items: stretch; }
+  .purchase-actions { flex-direction: column; }
+  .purchase-actions .btn { width: 100%; }
+  .qty-field, .size-field { width: 100%; }
+  .size-field .form-select { width: 100%; }
+  .benefits { flex-direction: column; gap: 0.6rem; }
+
+  /* Sobre nosotros */
+  .pillars { grid-template-columns: 1fr; }
+
+  /* Contacto */
+  .support-search { flex-direction: column; }
+  .support-search input { border-right: 1px solid var(--color-border); border-radius: var(--radius); }
+  .support-search .btn { border-radius: var(--radius); width: 100%; }
+  .faq-question { font-size: 1.05rem; }
+  .contact-form { padding: 1.5rem; }
+  .shipping-grid { grid-template-columns: 1fr; }
+
+  /* Pie de página */
+  .site-footer { padding-top: 3rem; }
+  .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .footer-bottom { margin-top: 2.5rem; }
+  .newsletter-form { flex-direction: column; gap: 0.6rem; }
+  .newsletter-form input { border-right: 1px solid rgba(241, 241, 241, 0.25); border-radius: var(--radius); }
+  .newsletter-form .btn { border-radius: var(--radius); }
+
+  /* Aviso flotante */
+  .toast { right: 1rem; left: 1rem; bottom: 1rem; max-width: none; }
+}
+
+/* --------------------------------------------------------------------------
+   PREFERENCIA DE MOVIMIENTO REDUCIDO
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* --- Buscador y carrito en pantallas estrechas --- */
+@media (max-width: 1024px) {
+  .cart-layout { grid-template-columns: 1fr; }
+  .cart-summary { position: static; }
+}
+@media (max-width: 640px) {
+  .search-overlay { padding: 3.6rem .75rem .75rem; }
+  .search-dialog { padding: 1.2rem; }
+  .search-form { flex-direction: column; }
+  .search-result { grid-template-columns: 44px minmax(0, 1fr) auto; }
+  .search-result .btn--link { grid-column: 2 / -1; justify-self: start; }
+  .cart-item { grid-template-columns: 64px minmax(0, 1fr) auto; gap: .8rem; }
+  .cart-item img { width: 64px; height: 72px; }
+  .cart-item strong { grid-column: 2; }
+  .cart-item__remove { grid-column: 3; grid-row: 1; }
+}
+
+
+/* --- Cuenta y compra en pantallas estrechas --- */
+@media (max-width: 1024px) {
+  .account-layout { grid-template-columns: 1fr; }
+  .account-stats, .info-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .account-stats, .info-grid { grid-template-columns: 1fr; }
+  .order-steps { grid-template-columns: repeat(2, 1fr); }
+  .order-item { grid-template-columns: 42px minmax(0, 1fr); }
+  .order-item > strong { grid-column: 2; }
+  .checkout-steps { gap: .25rem; }
+  .checkout-step { font-size: .6rem; padding: .3rem .5rem; }
+}

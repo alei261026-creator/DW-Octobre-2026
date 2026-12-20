@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Collar Minimalista de Joyería Rubí: una pieza esencial de nuestra colección de autor, hecha a mano con metales nobles.">
+  <title>Collar Minimalista | Joyería Rubí</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/catalog-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!-- CABECERA COMPARTIDA -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" data-nav="inicio" aria-label="Joyería Rubí - Inicio">
+          <img class="brand__logo" src="assets/img/ui/logo-rubi.svg" alt="Joyería Rubí">
+          <span class="brand__sub">Joyería &amp; Accesorios</span>
+        </a>
+
+      <button class="hamburger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="tienda.html" data-nav="joyeria">Joyería</a></li>
+          <li><a class="nav-link" href="tienda.html?cat=accesorios" data-nav="accesorios">Accesorios</a></li>
+          <li><a class="nav-link" href="sobre-nosotros.html" data-nav="sobre-nosotros">Sobre nosotros</a></li>
+          <li><a class="nav-link" href="contacto.html" data-nav="ayuda">Ayuda</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" type="button" aria-label="Buscar productos" data-search-trigger>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <a class="icon-btn account-button" href="cuenta.html" aria-label="Mi cuenta">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>
+        </a>
+
+        <a class="icon-btn cart-button" href="carrito.html" aria-label="Carrito de compra, 0 artículos">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count" hidden>0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section section--white">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <a href="index.html">Inicio</a><span aria-hidden="true">/</span>
+          <a href="tienda.html">Tienda</a><span aria-hidden="true">/</span>
+          <span aria-current="page">Collar Minimalista</span>
+        </nav>
+
+        <div class="product-detail">
+          <!-- GALERÍA: imágenes de detalle del prototipo -->
+          <div class="gallery">
+            <div class="gallery__main">
+              <img id="main-product-image" src="assets/img/productos/collar-rubi-detalle-1.png" alt="Collar Minimalista, vista principal">
+            </div>
+            <div class="gallery__thumbs" aria-label="Imágenes del producto">
+              <button class="gallery__thumb is-active" type="button" data-src="assets/img/productos/collar-rubi-detalle-1.png" aria-label="Ver imagen 1">
+                <img src="assets/img/productos/collar-rubi-detalle-1.png" alt="Vista 1 del Collar Minimalista">
+              </button>
+              <button class="gallery__thumb" type="button" data-src="assets/img/productos/collar-rubi-detalle-2.png" aria-label="Ver imagen 2">
+                <img src="assets/img/productos/collar-rubi-detalle-2.png" alt="Vista 2 del Collar Minimalista">
+              </button>
+            </div>
+          </div>
+
+          <!-- INFORMACIÓN DEL PRODUCTO -->
+          <div class="product-info">
+            <span class="eyebrow">Colección de autor</span>
+            <h1 id="product-name">Collar Minimalista</h1>
+            <p class="product-info__price" id="product-price">45,00 €</p>
+            <p class="product-info__description" id="product-description">Una pieza esencial de nuestra colección de autor. Diseñado para elevar tu estilo diario con una sencillez sofisticada. Fabricado a mano con metales nobles de origen sostenible.</p>
+
+            <div class="tabs">
+              <div class="tab-list" role="tablist" aria-label="Información del producto">
+                <button class="tab-button is-active" type="button" role="tab" aria-selected="true" data-tab="tab-materiales">Materiales</button>
+                <button class="tab-button" type="button" role="tab" aria-selected="false" data-tab="tab-medidas">Medidas</button>
+                <button class="tab-button" type="button" role="tab" aria-selected="false" data-tab="tab-cuidados">Cuidados</button>
+              </div>
+              <div class="tab-panel is-active" id="tab-materiales" role="tabpanel">Metal noble de origen sostenible con un delicado detalle de rubí. Cada pieza se funde y pule a mano en nuestro taller.</div>
+              <div class="tab-panel" id="tab-medidas" role="tabpanel">Disponible en 45 cm y 50 cm de longitud. Cierre adjustable para adaptarse a tu cuello con comodidad.</div>
+              <div class="tab-panel" id="tab-cuidados" role="tabpanel">Guarda la pieza en su estuche cuando no la uses. Evita el contacto con perfumes, cremas y productos de limpieza. Límpiala con un paño suave y seco.</div>
+            </div>
+
+            <div class="purchase-row">
+              <div class="qty-field">
+                <label for="qty-value">Cantidad</label>
+                <div class="qty-control">
+                  <button id="qty-minus" type="button" aria-label="Reducir cantidad">−</button>
+                  <input id="qty-value" type="number" value="1" min="1" max="10" readonly>
+                  <button id="qty-plus" type="button" aria-label="Aumentar cantidad">+</button>
+                </div>
+              </div>
+              <div class="size-field">
+                <label for="product-size" id="size-label">Talla</label>
+                <select class="form-select" id="product-size" title="Selecciona la medida disponible">
+                  <option value="45 cm">45 cm</option>
+                  <option value="50 cm">50 cm</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="purchase-actions">
+              <button class="btn btn--primary" id="add-to-cart" type="button" data-id="collar-minimalista" data-name="Collar Minimalista" data-price="45" data-image="assets/img/productos/collar-rubi-detalle-1.png">Añadir al carrito</button>
+              <button class="btn btn--outline" id="buy-now" type="button" data-id="collar-minimalista" data-name="Collar Minimalista" data-price="45" data-image="assets/img/productos/collar-rubi-detalle-1.png">Comprar ahora</button>
+            </div>
+
+            <ul class="benefits">
+              <li>Envío 24/48 h</li>
+              <li>Devoluciones 30 días</li>
+              <li>Hecho a mano</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RECOMENDACIONES DEL PROTOTIPO -->
+    <section class="section section--light" id="recomendados">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Selección para ti</span>
+          <h2 class="section-title">También te puede gustar</h2>
+          <p>Completa tu look con piezas seleccionadas por nuestros estilistas.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card" data-id="brazalete-plata-diamenterubi" data-name="Brazalete Plata con Rubí" data-price="110" data-image="assets/img/productos/brazalete-plata-rubi.png">
+            <div class="product-card__media"><span class="badge badge--stone">Rubí</span><img src="assets/img/productos/brazalete-plata-rubi.png" alt="Brazalete Plata con Rubí" loading="lazy"></div>
+            <div class="product-card__body"><span class="product-card__category">Pulseras</span><h3 class="product-card__title">Brazalete Plata con Rubí</h3><span class="product-card__price">110,00 €</span><div class="product-card__actions"><a class="btn btn--link" href="producto.html?prod=brazalete-plata-diamenterubi">Ver detalles</a><button class="btn btn--mini" type="button" data-add-to-cart>Añadir al carrito</button></div></div>
+          </article>
+          <article class="product-card" data-id="pendientes-oro-configuritaspez-rosa" data-name="Pendientes Oro con Piedra Rosa" data-price="85" data-image="assets/img/productos/pendientes-oro-configuritaspez-rosa.jpg">
+            <div class="product-card__media"><span class="badge badge--stone">Diamante</span><img src="assets/img/productos/pendientes-oro-configuritaspez-rosa.jpg" alt="Pendientes Oro con Piedra Rosa" loading="lazy"></div>
+            <div class="product-card__body"><span class="product-card__category">Pendientes</span><h3 class="product-card__title">Pendientes Oro con Piedra Rosa</h3><span class="product-card__price">85,00 €</span><div class="product-card__actions"><a class="btn btn--link" href="producto.html?prod=pendientes-oro-configuritaspez-rosa">Ver detalles</a><button class="btn btn--mini" type="button" data-add-to-cart>Añadir al carrito</button></div></div>
+          </article>
+          <article class="product-card" data-id="anillo-plata-minimalista" data-name="Anillo Plata Minimalista" data-price="90" data-image="assets/img/productos/anillo-plata-minimal.png">
+            <div class="product-card__media"><span class="badge badge--accent">Plata</span><img src="assets/img/productos/anillo-plata-minimal.png" alt="Anillo Plata Minimalista" loading="lazy"></div>
+            <div class="product-card__body"><span class="product-card__category">Anillos</span><h3 class="product-card__title">Anillo Plata Minimalista</h3><span class="product-card__price">90,00 €</span><div class="product-card__actions"><a class="btn btn--link" href="producto.html?prod=anillo-plata-minimalista">Ver detalles</a><button class="btn btn--mini" type="button" data-add-to-cart>Añadir al carrito</button></div></div>
+          </article>
+          <article class="product-card" data-id="collar-oro-rombominimalista" data-name="Collar Oro Rombo Minimalista" data-price="110" data-image="assets/img/productos/collar-oro-rombo-minimal.png">
+            <div class="product-card__media"><span class="badge badge--accent">Oro</span><img src="assets/img/productos/collar-oro-rombo-minimal.png" alt="Collar Oro Rombo Minimalista" loading="lazy"></div>
+            <div class="product-card__body"><span class="product-card__category">Collares</span><h3 class="product-card__title">Collar Oro Rombo Minimalista</h3><span class="product-card__price">110,00 €</span><div class="product-card__actions"><a class="btn btn--link" href="producto.html?prod=collar-oro-rombominimalista">Ver detalles</a><button class="btn btn--mini" type="button" data-add-to-cart>Añadir al carrito</button></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE COMPARTIDO -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand" href="index.html" aria-label="Joyería Rubí - Inicio">
+        <img class="brand__logo" src="assets/img/ui/logo-rubi.svg" alt="Joyería Rubí">
+        <span class="brand__sub">Joyería &amp; Accesorios</span>
+      </a>
+          <p>Joyería artesanal y accesorios de autor. Piezas creadas para perdurar con el tiempo y acompañar tus momentos especiales.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Ayuda</h3>
+          <ul>
+            <li><a href="contacto.html#envios">Envíos y Devoluciones</a></li>
+            <li><a href="contacto.html#tallas">Guía de tallas</a></li>
+            <li><a href="contacto.html#cuidados">Cuidado de joyas</a></li>
+            <li><a href="contacto.html#faq">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contacto</h3>
+          <ul>
+            <li><a href="contacto.html">Escríbenos</a></li>
+            <li><a href="cuenta.html">Mi cuenta y pedidos</a></li>
+            <li><a href="contacto.html#whatsapp">WhatsApp</a></li>
+            <li><a href="contacto.html#tiendas">Tiendas físicas</a></li>
+            <li><a href="contacto.html#prensa">Prensa</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Newsletter</h3>
+          <p class="newsletter-text">Suscríbete para recibir noticias sobre nuevas colecciones y eventos exclusivos.</p>
+          <form class="newsletter-form" data-newsletter novalidate>
+            <label class="sr-only" for="newsletter-email-producto">Tu email</label>
+            <input id="newsletter-email-producto" type="email" placeholder="Tu email" required>
+            <button class="btn btn--primary btn--small" type="submit">Unirse</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <ul>
+          <li><a href="contacto.html#legal">Aviso Legal</a></li>
+          <li><a href="contacto.html#privacidad">Política de Privacidad</a></li>
+          <li><a href="contacto.html#cookies">Política de Cookies</a></li>
+          <li><a href="contacto.html#venta">Condiciones de Venta</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Joyería Rubí. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
