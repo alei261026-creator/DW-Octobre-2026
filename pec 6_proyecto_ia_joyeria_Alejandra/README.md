@@ -83,7 +83,7 @@ Los valores están centralizados en `:root` dentro de `css/styles.css`:
 
 - Busqué, seleccioné y fui **renombrando una y otra vez todas las imágenes** de los productos y accesorios para que la IA entendiera bien qué era cada pieza (por ejemplo, diferenciar si "rosa" se refería a flor o a color, o cuándo una pieza llevaba cuarzo rosa, amatista o efecto nacarado).
 - **Cambié a mano el texto en gris de las cards de los productos** (el que indica el tipo de producto a modo de etiqueta), porque la IA no acababa de escribirlo bien o lo dejaba inconsistente.
-- **Recoloqué manualmente las imágenes que faltaban** y revisé los huecos que se quedaron vacíos cuando la herramienta se interrumpió a mitad de tarea.
+
 - Aregle espacios en el footer (espacio de logo al texto porque no habia manera que lo haga la ia)
 - Revisé los prototipos y el resultado en el navegador comparándolos con Figma para ir corrigiendo detalles visuales.
 
